@@ -111,14 +111,21 @@ const translations = {
     startAria: 'BAZARA, tohizo ny fampisehoana',
   },
 };
-const slides = [...document.querySelectorAll('[data-slide]')];
 const presentation = document.getElementById('presentation');
 const tabs = [...document.querySelectorAll('[data-panel]')];
-const panels = [...document.querySelectorAll('.panel')];
 const drawer = document.getElementById('drawer');
 const sidebar = document.getElementById('sidebar');
 const menuToggle = document.getElementById('menuToggle');
-const stage = document.getElementById('stage');
+const intro = document.querySelector('.intro');
+const introTrack = document.getElementById('intro-track');
+const header = document.querySelector('.site-header');
+const slogan = document.getElementById('slogan');
+const pageTargets = {
+  about: document.getElementById('panel-about'),
+  responsables: document.getElementById('team'),
+  details: document.getElementById('panel-details'),
+  contacts: document.getElementById('panel-contacts'),
+};
 let lang = 'fr',
   current = 0,
   selected = 'about',
@@ -150,6 +157,7 @@ function applyLanguage(code) {
     .forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.lang === code)));
   document.title = 'BAZARA — ' + tr('slogan');
   updateLabels();
+  scheduleScrollState();
   try {
     localStorage.setItem('bazara-language', code);
   } catch {}
@@ -204,166 +212,58 @@ function activate(name) {
     else t.removeAttribute('aria-current');
   });
 }
-function selectPanel(name) {
-  selected = name;
-  const panelName = name === 'responsables' ? 'about' : name;
-  panels.forEach((p) => (p.hidden = p.id !== 'panel-' + panelName));
-  activate(name);
-  if (name === 'responsables')
-    requestAnimationFrame(() =>
-      document.getElementById('team').scrollIntoView({ block: 'start', behavior: 'smooth' }),
-    );
-  else window.scrollTo({ top: 0, behavior: 'instant' });
-  updateLabels();
-}
-function show(n, panel = 'about') {
-  current = Math.max(0, Math.min(2, n));
-  slides.forEach((s) => (s.hidden = Number(s.dataset.slide) !== (current === 1 ? 0 : current)));
-  document.getElementById('slogan').setAttribute('aria-hidden', current !== 1);
-  presentation.dataset.step = current;
-  if (current === 2) selectPanel(panel);
-  else {
-    activate('home');
-    window.scrollTo({ top: 0, behavior: 'instant' });
+// Navigation never intercepts wheel, touch or keyboard scrolling. All sections
+// remain in the document; the menu simply scrolls to the corresponding anchor.
+function updateScrollState() {
+  const marker = header.getBoundingClientRect().bottom + 32;
+  let page = 'home';
+  Object.entries(pageTargets).forEach(([name, target]) => {
+    if (target.getBoundingClientRect().top <= marker) page = name;
+  });
+  const step = page !== 'home' ? 2 : window.scrollY > 8 ? 1 : 0;
+  const changed = step !== current || page !== selected;
+  current = step;
+  selected = page;
+  presentation.dataset.step = String(step);
+  // The slogan fades in on the first small scroll and out when returning to zero.
+  slogan.setAttribute('aria-hidden', String(step === 0));
+  if (changed) {
+    activate(page);
     updateLabels();
   }
 }
-// The team is part of the about page, which keeps its natural vertical scroll.
-const contentPages = ['about', 'details', 'contacts'];
-function contentPageIndex() {
-  return contentPages.indexOf(selected === 'responsables' ? 'about' : selected);
+let scrollFrame = 0;
+function scheduleScrollState() {
+  if (scrollFrame) return;
+  scrollFrame = requestAnimationFrame(() => {
+    scrollFrame = 0;
+    updateScrollState();
+  });
 }
-function atScrollBoundary(direction) {
-  if (current < 2) return true;
-  const scroller = document.scrollingElement;
-  const top = scroller.scrollTop;
-  const remaining = scroller.scrollHeight - scroller.clientHeight - top;
-  return direction < 0 ? top <= 2 : remaining <= 2;
+window.addEventListener('scroll', scheduleScrollState, { passive: true });
+window.addEventListener('resize', scheduleScrollState, { passive: true });
+function scrollBehavior() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
 }
-function movePage(direction) {
-  if (current < 2) {
-    if (current + direction < 0) return false;
-    show(current + direction);
-    return true;
-  }
-  const index = contentPageIndex() + direction;
-  if (index < 0) {
-    show(1);
-    return true;
-  }
-  if (index >= contentPages.length) return false;
-  show(2, contentPages[index]);
-  // When returning to a longer previous page, resume at its end.
-  if (direction < 0) {
-    window.scrollTo({ top: document.scrollingElement.scrollHeight, behavior: 'instant' });
-  }
-  return true;
+function goToPage(name) {
+  closeMenu();
+  if (name === 'home') window.scrollTo({ top: 0, behavior: scrollBehavior() });
+  else pageTargets[name]?.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
 }
-function advance() {
-  if (current < 2) movePage(1);
-}
-tabs.forEach((t) =>
-  t.addEventListener('click', () => {
-    const name = t.dataset.panel;
-    closeMenu();
-    if (name === 'home') show(0);
-    else show(2, name);
-  }),
-);
-document.getElementById('start').addEventListener('click', (e) => {
-  e.stopPropagation();
-  advance();
-});
-stage.addEventListener('click', () => {
-  if (current < 2 && !window.getSelection()?.toString()) advance();
-});
-document.addEventListener('keydown', (e) => {
-  if (drawer.contains(e.target) || e.target.closest('.site-header')) return;
-  if (e.key === 'Home') {
-    e.preventDefault();
-    show(0);
-    return;
-  }
-  const next = ['ArrowRight', 'ArrowDown', 'PageDown'].includes(e.key);
-  const previous = ['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key);
-  if (!next && !previous) return;
-  const direction = next ? 1 : -1;
-  const sideways = e.key === 'ArrowRight' || e.key === 'ArrowLeft';
-  if (sideways || atScrollBoundary(direction)) {
-    e.preventDefault();
-    movePage(direction);
+tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.panel)));
+intro.addEventListener('click', (e) => {
+  if (window.getSelection()?.toString()) return;
+  if (window.scrollY <= 8) {
+    const pause = Math.max(16, (introTrack.offsetHeight - intro.offsetHeight) * 0.35);
+    window.scrollTo({ top: pause, behavior: scrollBehavior() });
+  } else {
+    goToPage('about');
   }
 });
-let wheelDone = false,
-  wheelTotal = 0,
-  wheelTimer;
-window.addEventListener(
-  'wheel',
-  (e) => {
-    if (drawer.contains(e.target) || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-    const delta = e.deltaMode === 1 ? e.deltaY * 18 : e.deltaMode === 2 ? e.deltaY * 500 : e.deltaY;
-    if (!delta) return;
-    clearTimeout(wheelTimer);
-    wheelTimer = setTimeout(() => {
-      wheelDone = false;
-      wheelTotal = 0;
-    }, 210);
-    // One transition per gesture: momentum cannot skip a slide.
-    if (wheelDone) {
-      e.preventDefault();
-      return;
-    }
-    const direction = Math.sign(delta);
-    // Read a long content page with native scrolling before moving to the next.
-    if (!atScrollBoundary(direction)) {
-      wheelTotal = 0;
-      return;
-    }
-    e.preventDefault();
-    if (wheelTotal && Math.sign(wheelTotal) !== direction) wheelTotal = 0;
-    wheelTotal += delta;
-    if (Math.abs(wheelTotal) < (current < 2 ? 6 : 22)) return;
-    wheelDone = movePage(direction);
-    wheelTotal = 0;
-  },
-  { passive: false },
-);
-let touchStart = null;
-stage.addEventListener(
-  'touchstart',
-  (e) => {
-    if (e.touches.length !== 1) {
-      touchStart = null;
-      return;
-    }
-    touchStart = {
-      x: e.changedTouches[0].clientX,
-      y: e.changedTouches[0].clientY,
-      top: atScrollBoundary(-1),
-      bottom: atScrollBoundary(1),
-    };
-  },
-  { passive: true },
-);
-stage.addEventListener(
-  'touchend',
-  (e) => {
-    if (!touchStart) return;
-    const { x, y, top, bottom } = touchStart;
-    touchStart = null;
-    const delta = y - e.changedTouches[0].clientY;
-    const horizontal = x - e.changedTouches[0].clientX;
-    if (Math.abs(delta) <= 35 || Math.abs(delta) <= Math.abs(horizontal)) return;
-    const direction = Math.sign(delta);
-    // Only switch if the swipe began at the appropriate edge of the page.
-    if ((direction > 0 ? bottom : top) && atScrollBoundary(direction)) movePage(direction);
-  },
-  { passive: true },
-);
-stage.addEventListener('touchcancel', () => (touchStart = null), { passive: true });
 try {
   const saved = localStorage.getItem('bazara-language');
   if (saved && translations[saved]) lang = saved;
 } catch {}
 applyLanguage(lang);
 syncMenu();
+updateScrollState();

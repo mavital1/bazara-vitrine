@@ -183,11 +183,14 @@ a:focus-visible {
 }
 .stage {
   flex: 1;
-  display: grid;
-  place-items: center;
-  min-height: 0;
-  padding: 40px 28px 25px;
-  cursor: pointer;
+  display: block;
+  min-width: 0;
+  padding: 0;
+}
+/* A short sticky introduction, followed by ordinary document scrolling. */
+.intro-track {
+  min-height: calc(160vh - var(--header-height));
+  min-height: calc(160dvh - var(--header-height));
 }
 .slide {
   width: min(880px, 100%);
@@ -205,8 +208,15 @@ a:focus-visible {
   }
 }
 .intro {
+  position: sticky;
+  top: var(--header-height);
+  height: calc(100vh - var(--header-height));
+  height: calc(100dvh - var(--header-height));
+  width: 100%;
   display: grid;
   place-items: center;
+  padding: 32px 28px 57px;
+  cursor: pointer;
 }
 .intro-lockup {
   position: relative;
@@ -250,19 +260,10 @@ a:focus-visible {
     opacity 0.65s ease,
     top 0.65s ease;
 }
-.presentation[data-step='1'] .slogan {
+.presentation[data-step='1'] .slogan,
+.presentation[data-step='2'] .slogan {
   top: calc(50% + clamp(3.5rem, 8vw, 6.1rem));
   opacity: 1;
-}
-.presentation[data-step='0'] .stage,
-.presentation[data-step='1'] .stage {
-  padding-top: 32px;
-  padding-bottom: 57px;
-}
-.presentation[data-step='2'] .stage {
-  cursor: default;
-  padding: 0;
-  display: block;
 }
 .slide.info {
   width: 100%;
@@ -271,28 +272,23 @@ a:focus-visible {
   background: #fff;
   color: #161616;
   display: block;
-  animation: site-in 0.4s ease both;
-}
-@keyframes site-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  animation: none;
 }
 .content-area {
   min-width: 0;
-  padding: 56px var(--gutter) 66px;
+  padding: 0 var(--gutter);
   max-width: 1090px;
   width: 100%;
   margin: 0 auto;
 }
 .panel {
-  animation: appear 0.32s ease both;
   width: 100%;
   max-width: 880px;
   margin: 0 auto;
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100dvh - var(--header-height));
+  padding: 56px 0 66px;
+  scroll-margin-top: var(--header-height);
   color: #161616;
 }
 .panel h2 {
@@ -466,18 +462,11 @@ a:focus-visible {
   .lang-button {
     font-size: 0.88rem;
   }
-  .stage {
-    padding-inline: 23px;
-    padding-top: 30px;
-    padding-bottom: 15px;
+  .intro {
+    padding: 26px 23px 46px;
   }
-  .presentation[data-step='0'] .stage,
-  .presentation[data-step='1'] .stage {
-    padding-top: 26px;
-    padding-bottom: 46px;
-  }
-  .content-area {
-    padding: 42px var(--gutter);
+  .panel {
+    padding: 42px 0;
   }
   .panel h2 {
     font-size: 2.05rem;

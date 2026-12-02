@@ -11,7 +11,7 @@
     />
     <title>BAZARA — Pour l’Afrique, par l’Afrique</title>
     <link rel="icon" type="image/jpeg" href="bazara-b.jpg" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=native-scroll-3" />
   </head>
   <body>
     <div class="presentation" data-step="0" id="presentation">
@@ -91,19 +91,21 @@
         </aside>
       </div>
       <main class="stage" id="stage" aria-label="Présentation de BAZARA">
-        <section class="slide intro" data-slide="0" aria-label="BAZARA">
-          <div class="intro-lockup">
-            <h1>
-              <button class="brand" id="start" type="button" aria-label="BAZARA, continuer la présentation">
-                BAZARA
-              </button>
-            </h1>
-            <p class="slogan" id="slogan" data-i18n="slogan" aria-hidden="true">
-              Pour l’Afrique, par l’Afrique.
-            </p>
-          </div>
-        </section>
-        <section class="slide info" data-slide="2" hidden aria-label="Site BAZARA">
+        <div class="intro-track" id="intro-track">
+          <section class="slide intro" data-slide="0" aria-label="BAZARA">
+            <div class="intro-lockup">
+              <h1>
+                <button class="brand" id="start" type="button" aria-label="BAZARA, continuer la présentation">
+                  BAZARA
+                </button>
+              </h1>
+              <p class="slogan" id="slogan" data-i18n="slogan" aria-hidden="true">
+                Pour l’Afrique, par l’Afrique.
+              </p>
+            </div>
+          </section>
+        </div>
+        <section class="slide info" data-slide="2" aria-label="Site BAZARA">
           <div class="content-area">
             <section class="panel" id="panel-about" aria-labelledby="about-title">
               <header class="about-lead">
@@ -154,7 +156,7 @@
                 </div>
               </section>
             </section>
-            <section class="panel" id="panel-details" hidden aria-labelledby="details-title">
+            <section class="panel" id="panel-details" aria-labelledby="details-title">
               <h2 id="details-title" data-i18n="details">Détails</h2>
               <dl class="details-list">
                 <div class="detail-row">
@@ -190,7 +192,7 @@
                 </div>
               </dl>
             </section>
-            <section class="panel" id="panel-contacts" hidden aria-labelledby="contact-title">
+            <section class="panel" id="panel-contacts" aria-labelledby="contact-title">
               <h2 id="contact-title" data-i18n="contacts">Contacts</h2>
               <p class="panel-copy" data-i18n="contactCopy">
                 Les coordonnées de contact de BAZARA seront bientôt disponibles.
@@ -201,6 +203,6 @@
       </main>
       <div class="sr-only" aria-live="polite" id="status"></div>
     </div>
-    <script src="script.js?v=scroll-2"></script>
+    <script src="script.js?v=native-scroll-3"></script>
   </body>
 </html>

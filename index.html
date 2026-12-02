@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="BAZARA — Pour l’Afrique, par l’Afrique. Découvrez le projet et son équipe."
+    />
+    <title>BAZARA — Pour l’Afrique, par l’Afrique</title>
+    <link rel="icon" type="image/jpeg" href="bazara-b.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="presentation" data-step="0" id="presentation">
+      <header class="site-header">
+        <button
+          class="logo-toggle"
+          id="menuToggle"
+          aria-label="Ouvrir ou fermer le menu"
+          aria-controls="sidebar"
+          aria-expanded="false"
+          type="button"
+          title="Menu BAZARA"
+        >
+          <img src="bazara-b.jpg" alt="BAZARA" />
+        </button>
+        <nav class="lang-nav" aria-label="Langues">
+          <button
+            class="lang-button"
+            type="button"
+            data-lang="mg"
+            lang="mg"
+            aria-label="Malagasy"
+            aria-pressed="false"
+            title="Malagasy"
+          >
+            MG
+          </button>
+          <button
+            class="lang-button"
+            type="button"
+            data-lang="en"
+            lang="en"
+            aria-label="English"
+            aria-pressed="false"
+            title="English"
+          >
+            EN
+          </button>
+          <button
+            class="lang-button"
+            type="button"
+            data-lang="fr"
+            lang="fr"
+            aria-label="Français"
+            aria-pressed="true"
+            title="Français"
+          >
+            FR
+          </button>
+        </nav>
+      </header>
+      <div class="drawer-region" id="drawer" data-expanded="false">
+        <aside class="sidebar" id="sidebar" aria-hidden="true" inert>
+          <nav class="side-nav" aria-label="Navigation du site">
+            <button class="side-link" data-panel="home" aria-current="page" type="button">
+              <svg viewBox="696 741 205 208" aria-hidden="true">
+                <path
+                  d="M783 755 L758 758 L745 762 L738 760 L732 770 L723 777 L718 788 L714 803 L717 813 L713 819 L723 829 L732 835 L744 837 L758 833 L768 836 L775 841 L782 841 L780 854 L786 863 L792 877 L787 893 L793 906 L799 923 L804 937 L820 936 L834 927 L839 920 L846 914 L847 902 L860 890 L856 873 L862 859 L874 846 L883 832 L887 820 L881 820 L876 830 L867 825 L863 815 L855 808 L849 793 L842 783 L845 773 L837 770 L823 771 L810 767 L808 774 L794 770 L786 764 Z M882 881 L885 890 L880 906 L875 914 L869 914 L868 904 L873 891 Z"
+                  fill="currentColor"
+                  stroke="none"
+                /></svg
+              ><span>BAZARA</span>
+            </button>
+            <button class="side-link" data-panel="about" type="button">
+              <span data-i18n="mission">Notre but</span>
+            </button>
+            <button class="side-link" data-panel="responsables" type="button">
+              <span data-i18n="teamNav">Responsables</span>
+            </button>
+            <button class="side-link" data-panel="details" type="button">
+              <span data-i18n="details">Détails</span>
+            </button>
+            <button class="side-link" data-panel="contacts" type="button">
+              <span data-i18n="contacts">Contacts</span>
+            </button>
+          </nav>
+        </aside>
+      </div>
+      <main class="stage" id="stage" aria-label="Présentation de BAZARA">
+        <section class="slide intro" data-slide="0" aria-label="BAZARA">
+          <div class="intro-lockup">
+            <h1>
+              <button class="brand" id="start" type="button" aria-label="BAZARA, continuer la présentation">
+                BAZARA
+              </button>
+            </h1>
+            <p class="slogan" id="slogan" data-i18n="slogan" aria-hidden="true">
+              Pour l’Afrique, par l’Afrique.
+            </p>
+          </div>
+        </section>
+        <section class="slide info" data-slide="2" hidden aria-label="Site BAZARA">
+          <div class="content-area">
+            <section class="panel" id="panel-about" aria-labelledby="about-title">
+              <header class="about-lead">
+                <h2 id="about-title" data-i18n="mission">Notre but</h2>
+                <p class="panel-copy" data-i18n="missionCopy">
+                  Accompagner l’Afrique dans son essor en facilitant les échanges commerciaux à Madagascar. À
+                  terme, nous souhaitons étendre BAZARA à d’autres pays du continent et favoriser les échanges
+                  entre les pays africains eux-mêmes.
+                </p>
+              </header>
+              <section class="mission" aria-labelledby="what-title">
+                <h3 id="what-title" data-i18n="whatWeDo">Ce que nous faisons</h3>
+                <p class="panel-copy" data-i18n="whatWeDoCopy">
+                  Nous développons une plateforme d’achat et de vente entre particuliers et petits
+                  commerçants, pour leur permettre de publier des annonces, de se rencontrer et d’échanger
+                  plus facilement.
+                </p>
+              </section>
+              <section class="team-section" id="team" aria-labelledby="team-title">
+                <h3 id="team-title" data-i18n="about">Qui sommes-nous ?</h3>
+                <p class="panel-copy" data-i18n="identity">
+                  BAZARA est une initiative africaine née à Madagascar, portée par une équipe qui croit au
+                  potentiel du continent.
+                </p>
+                <p class="founders-title" data-i18n="founders">Les cofondateurs</p>
+                <div class="founders">
+                  <article class="founder">
+                    <div
+                      class="portrait-placeholder"
+                      role="img"
+                      aria-label="Emplacement réservé à la photo de Tiana Kenny Randriambololotsoa"
+                    ></div>
+                    <h4>Tiana Kenny Randriambololotsoa</h4>
+                    <p data-i18n="ceo">Cofondateur · CEO</p>
+                  </article>
+                  <article class="founder">
+                    <div
+                      class="portrait-placeholder"
+                      role="img"
+                      aria-label="Emplacement réservé à la photo de Michael Lukas Avital"
+                    ></div>
+                    <h4>Michael Lukas Avital</h4>
+                    <p data-i18n="architect">Cofondateur · Chief Architect</p>
+                  </article>
+                </div>
+                <div class="associate-row">
+                  <strong>Kais</strong><span data-i18n="associate">Associé</span>
+                </div>
+              </section>
+            </section>
+            <section class="panel" id="panel-details" hidden aria-labelledby="details-title">
+              <h2 id="details-title" data-i18n="details">Détails</h2>
+              <dl class="details-list">
+                <div class="detail-row">
+                  <dt data-i18n="market">Marché</dt>
+                  <dd data-i18n="marketCopy">
+                    Achat et vente entre particuliers et petits commerçants. Publication d’annonces,
+                    messagerie, négociation et remise des articles.
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt data-i18n="payment">Paiement</dt>
+                  <dd data-i18n="paymentCopy">
+                    Intégration prévue de moyens de paiement locaux, notamment le Mobile Money, avec
+                    l’objectif de protéger les transactions jusqu’à la confirmation de la remise.
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt data-i18n="app">Application</dt>
+                  <dd>
+                    <span data-i18n="inProgress">En préparation.</span>
+                    <a
+                      data-i18n="demo"
+                      href="https://bazara-staging.onrender.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Découvrir la version de démonstration.</a
+                    >
+                  </dd>
+                </div>
+                <div class="detail-row">
+                  <dt data-i18n="drop">Date de drop</dt>
+                  <dd data-i18n="announced">À annoncer.</dd>
+                </div>
+              </dl>
+            </section>
+            <section class="panel" id="panel-contacts" hidden aria-labelledby="contact-title">
+              <h2 id="contact-title" data-i18n="contacts">Contacts</h2>
+              <p class="panel-copy" data-i18n="contactCopy">
+                Les coordonnées de contact de BAZARA seront bientôt disponibles.
+              </p>
+            </section>
+          </div>
+        </section>
+      </main>
+      <div class="sr-only" aria-live="polite" id="status"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

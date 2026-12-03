@@ -582,8 +582,8 @@ a:focus-visible {
 }
 .hero-demo img {
   display: block;
-  width: 42px;
-  height: 42px;
+  width: 84px;
+  height: 84px;
   clip-path: inset(8% round 23%);
 }
 .hero-demo:hover, .hero-demo:focus-visible { color: #171717; }
@@ -594,5 +594,5 @@ a:focus-visible {
 .portrait-michael img { object-position: center 5%; }
 @media (max-height: 560px) {
   .hero-demo { bottom: 12px; left: auto; right: 21px; transform: none; flex-direction: row; }
-  .hero-demo img { width: 32px; height: 32px; }
+  .hero-demo img { width: 60px; height: 60px; }
 }

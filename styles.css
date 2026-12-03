@@ -229,11 +229,11 @@ a:focus-visible {
 }
 .brand {
   font-family: Arial, Helvetica, sans-serif;
-  font-style: normal;
+  font-style: italic;
   font-weight: 900;
   color: var(--orange);
   font-size: inherit;
-  letter-spacing: -0.045em;
+  letter-spacing: 0.045em;
   line-height: 1;
   margin: 0;
   padding: 0;
@@ -570,6 +570,7 @@ a:focus-visible {
   left: 50%;
   transform: translate(-50%, 4px);
   font-size: clamp(.9rem, 1.5vw, 1.125rem);
+  font-style: normal;
   font-weight: 700;
   letter-spacing: 0;
   line-height: 1.3;

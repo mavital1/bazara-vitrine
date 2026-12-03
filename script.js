@@ -204,7 +204,6 @@ const drawer = document.getElementById('drawer');
 const sidebar = document.getElementById('sidebar');
 const menuToggle = document.getElementById('menuToggle');
 const intro = document.querySelector('.intro');
-const introTrack = document.getElementById('intro-track');
 const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),
@@ -338,12 +337,7 @@ tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.p
 intro.addEventListener('click', (e) => {
   if (e.target.closest('a')) return;
   if (window.getSelection()?.toString()) return;
-  if (window.scrollY <= 8) {
-    const pause = Math.max(16, (introTrack.offsetHeight - intro.offsetHeight) * 0.35);
-    window.scrollTo({ top: pause, behavior: scrollBehavior() });
-  } else {
-    goToPage('about');
-  }
+  goToPage('about');
 });
 try {
   const saved = localStorage.getItem('bazara-language');

@@ -186,11 +186,7 @@ a:focus-visible {
   min-width: 0;
   padding: 0;
 }
-/* A short sticky introduction, followed by ordinary document scrolling. */
-.intro-track {
-  min-height: calc(160vh - var(--header-height));
-  min-height: calc(160dvh - var(--header-height));
-}
+/* The introduction scrolls naturally with the rest of the document. */
 .slide {
   width: min(880px, 100%);
   text-align: center;
@@ -207,10 +203,8 @@ a:focus-visible {
   }
 }
 .intro {
-  position: sticky;
-  top: var(--header-height);
-  height: calc(100vh - var(--header-height));
-  height: calc(100dvh - var(--header-height));
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
   width: 100%;
   display: grid;
   place-items: center;
@@ -235,14 +229,14 @@ a:focus-visible {
 }
 .brand {
   font-family: Arial, Helvetica, sans-serif;
-  font-style: italic;
+  font-style: normal;
   font-weight: 900;
   color: var(--orange);
   font-size: inherit;
   letter-spacing: -0.045em;
   line-height: 1;
   margin: 0;
-  padding: 0 0.09em 0 0;
+  padding: 0;
   white-space: nowrap;
   transition: opacity 0.2s;
 }
@@ -552,12 +546,15 @@ a:focus-visible {
 .associate-card { max-width: 460px; padding-top: 25px; border-top: 1px solid #efefef; }
 .detail-row dd p { margin: 0; }
 .detail-row dd p + p { margin-top: 10px; }
+.category-section { margin-top: 48px; padding-top: 28px; }
+.categories-list .detail-row { padding-block: 16px; }
+.categories-list { margin-top: 24px; }
 .launch-list { margin-top: 8px; }
 .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 17px; margin: 28px 0; }
 .site-footer { display: flex; gap: 10px 24px; flex-wrap: wrap; align-items: center; border-top: 1px solid #ececec; margin-top: 80px; padding-top: 24px; font-size: .85rem; color: #777; }
 .site-footer strong { color: var(--orange); font-style: italic; font-size: 1rem; }
 @media (max-width: 800px) { .founders { gap: 14px; } .founder { row-gap: 12px; } }
-@media (max-width: 620px) { .founder { row-gap: 12px; } .site-footer { margin-top: 48px; } }
+@media (max-width: 620px) { .category-section { margin-top: 35px; } .founder { row-gap: 12px; } .site-footer { margin-top: 48px; } }
 
 /* The original logo replaces the B and opens the demo. */
 .hero-demo {
@@ -653,75 +650,4 @@ a:focus-visible {
   .mission-vision .vision-section { padding: 38px 0; }
   .vision-section .subheading { margin-bottom: 23px; }
   .mission-vision .panel-copy + .panel-copy { margin-top: 17px; }
-}
-
-
-/* Product categories: the same yellow band as the vision, with compact line icons. */
-.category-section {
-  margin: clamp(32px, 5vw, 48px) 0;
-  padding: clamp(38px, 5vw, 62px) 0;
-  background: #fdc926;
-  box-shadow: 0 0 0 100vmax #fdc926;
-  clip-path: inset(0 -100vmax);
-}
-.category-section h3 {
-  margin: 0 0 14px;
-  font-size: clamp(1.65rem, 3vw, 2.25rem);
-  font-weight: 700;
-  letter-spacing: -.04em;
-  line-height: 1.15;
-}
-.categories-list {
-  margin: 28px 0 0;
-}
-.categories-list .detail-row {
-  position: relative;
-  grid-template-columns: minmax(0, .66fr) minmax(0, 1.34fr);
-  column-gap: clamp(18px, 3vw, 32px);
-  align-items: start;
-  border-color: rgba(22, 22, 22, .17);
-  padding: 18px 0 18px 52px;
-}
-.categories-list .detail-row:last-child {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-.categories-list .detail-row dt,
-.categories-list .detail-row dd {
-  line-height: 1.55;
-}
-.categories-list .detail-row dd {
-  color: #302717;
-}
-.category-icon {
-  position: absolute;
-  top: 16px;
-  left: 3px;
-  width: 28px;
-  height: 28px;
-  color: #302717;
-}
-@media (max-width: 620px) {
-  .category-section {
-    margin: 30px 0;
-    padding: 36px 0;
-  }
-  .categories-list {
-    margin-top: 23px;
-  }
-  .categories-list .detail-row {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 5px;
-    padding: 16px 0 16px 42px;
-  }
-  .categories-list .detail-row dd {
-    font-size: .96rem;
-    line-height: 1.55;
-  }
-  .category-icon {
-    top: 15px;
-    left: 1px;
-    width: 25px;
-    height: 25px;
-  }
 }

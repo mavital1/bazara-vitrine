@@ -72,9 +72,8 @@ a:focus-visible {
 }
 .logo-toggle img {
   display: block;
-  width: 72px;
-  height: 72px;
-  clip-path: inset(8% round 23%);
+  width: 84%;
+  height: 84%;
 }
 .lang-nav {
   display: flex;
@@ -223,13 +222,13 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(17px, 3.4vh, 37px);
+  gap: clamp(28px, 5.7vh, 62px);
   max-width: 100%;
 }
 .intro-lockup h1 {
   display: flex;
   align-items: center;
-  gap: .075em;
+  gap: .065em;
   margin: 0;
   font-size: clamp(2.7rem, 13vw, 10rem);
   line-height: 1;
@@ -250,17 +249,17 @@ a:focus-visible {
 .brand:hover { opacity: 0.82; }
 .hero-tagline {
   margin: 0;
-  color: #242424;
+  color: var(--orange);
   max-width: 31em;
   font-size: clamp(1.08rem, 2.8vw, 2.05rem);
-  line-height: 1.35;
+  line-height: 1.45;
   letter-spacing: -.025em;
   font-weight: 500;
   text-wrap: balance;
 }
 .slogan {
   margin: 0;
-  line-height: 1.35;
+  line-height: 1.45;
   font-size: clamp(.85rem, 1.65vw, 1.4rem);
   letter-spacing: -.015em;
   color: var(--orange);
@@ -453,8 +452,7 @@ a:focus-visible {
     --header-height: 73px;
     --gutter: 23px;
   }
-  .logo-toggle,
-  .logo-toggle img {
+  .logo-toggle {
     width: 60px;
     height: 60px;
   }
@@ -576,10 +574,8 @@ a:focus-visible {
 }
 .hero-demo img {
   display: block;
-  width: 1.05em;
-  height: 1.05em;
-  margin: -.08em;
-  clip-path: inset(8% round 23%);
+  width: 1.04em;
+  height: 1.04em;
   transition: transform .2s ease;
 }
 .hero-demo span {
@@ -617,7 +613,7 @@ a:focus-visible {
 .portrait-michael img { object-position: center 5%; }
 @media (max-height: 560px) {
   .intro { padding-block: 14px; }
-  .intro-lockup { gap: clamp(9px, 2.4vh, 20px); }
+  .intro-lockup { gap: clamp(16px, 3.8vh, 32px); }
   .intro-lockup h1 { font-size: clamp(2.7rem, min(13vw, 20vh), 8.5rem); }
   .hero-tagline { font-size: clamp(1rem, 2.6vw, 1.6rem); }
   .slogan { font-size: clamp(.8rem, 1.9vw, 1.2rem); }

@@ -58,6 +58,7 @@ const translations = {
     "app": "Version de démonstration",
     "inProgress": "En préparation.",
     "demo": "Découvrir la version de démonstration",
+    "heroDemo": "Découvrir la démo",
     "drop": "Date de lancement",
     "announced": "À annoncer.",
     "contactCopy": "Les coordonnées de contact de BAZARA seront bientôt disponibles. Retrouvez les membres de notre équipe sur LinkedIn.",
@@ -123,6 +124,7 @@ const translations = {
     "app": "Demo version",
     "inProgress": "In development.",
     "demo": "Explore the demonstration version",
+    "heroDemo": "Explore the demo",
     "drop": "Launch date",
     "announced": "To be announced.",
     "contactCopy": "BAZARA’s contact details will be available soon. Find our team members on LinkedIn.",
@@ -188,6 +190,7 @@ const translations = {
     "app": "Dika fanandramana",
     "inProgress": "Eo am-pamolavolana.",
     "demo": "Jereo ny dika fanandramana",
+    "heroDemo": "Jereo ny dika fanandramana",
     "drop": "Daty fanombohana",
     "announced": "Hambara.",
     "contactCopy": "Hampahafantarina eto ny fomba hifandraisana amin’i BAZARA. Jereo ao amin’ny LinkedIn ireo mpikambana ao amin’ny ekipanay.",
@@ -336,6 +339,7 @@ function goToPage(name) {
 }
 tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.panel)));
 intro.addEventListener('click', (e) => {
+  if (e.target.closest('a')) return;
   if (window.getSelection()?.toString()) return;
   if (window.scrollY <= 8) {
     const pause = Math.max(16, (introTrack.offsetHeight - intro.offsetHeight) * 0.35);

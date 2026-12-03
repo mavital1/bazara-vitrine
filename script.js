@@ -1,8 +1,8 @@
 const translations = {
   "fr": {
     "slogan": "Par l’Afrique, pour l’Afrique",
-    "heroSlogan": "Pour l’Afrique, par l’Afrique",
-    "heroTagline": "Centraliser numériquement le commerce à Madagascar",
+    "heroSlogan": "pour l’Afrique, par l’Afrique",
+    "heroTagline": "Marché numérique de Madagascar",
     "home": "BAZARA",
     "about": "Qui sommes-nous ?",
     "teamNav": "Responsables",
@@ -63,12 +63,12 @@ const translations = {
     "announced": "À annoncer.",
     "contactCopy": "Les coordonnées de contact de BAZARA seront bientôt disponibles. Retrouvez les membres de notre équipe sur LinkedIn.",
     "menu": "Ouvrir ou fermer le menu",
-    "startAria": "BAZARA, continuer la présentation"
+    "startAria": "BAZARA — Découvrir la démo"
   },
   "en": {
     "slogan": "By Africa, for Africa",
     "heroSlogan": "For Africa, by Africa",
-    "heroTagline": "Digitally centralising commerce in Madagascar",
+    "heroTagline": "Madagascar’s digital marketplace",
     "home": "BAZARA",
     "about": "Who are we?",
     "teamNav": "Team",
@@ -129,12 +129,12 @@ const translations = {
     "announced": "To be announced.",
     "contactCopy": "BAZARA’s contact details will be available soon. Find our team members on LinkedIn.",
     "menu": "Open or close the menu",
-    "startAria": "BAZARA, continue the presentation"
+    "startAria": "BAZARA — Explore the demo"
   },
   "mg": {
     "slogan": "Ataon’i Afrika, ho an’i Afrika",
     "heroSlogan": "Ho an’i Afrika, ataon’i Afrika",
-    "heroTagline": "Mampivondrona ny varotra eto Madagasikara amin’ny alalan’ny teknolojia nomerika",
+    "heroTagline": "Tsena nomerikan’i Madagasikara",
     "home": "BAZARA",
     "about": "Iza moa izahay?",
     "teamNav": "Tompon’andraikitra",
@@ -195,7 +195,7 @@ const translations = {
     "announced": "Hambara.",
     "contactCopy": "Hampahafantarina eto ny fomba hifandraisana amin’i BAZARA. Jereo ao amin’ny LinkedIn ireo mpikambana ao amin’ny ekipanay.",
     "menu": "Sokafy na akatona ny menio",
-    "startAria": "BAZARA, tohizo ny fampisehoana"
+    "startAria": "BAZARA — Jereo ny dika fanandramana"
   }
 };
 const presentation = document.getElementById('presentation');

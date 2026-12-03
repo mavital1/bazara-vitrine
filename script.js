@@ -1,6 +1,8 @@
 const translations = {
   "fr": {
     "slogan": "Par l’Afrique, pour l’Afrique",
+    "heroSlogan": "Pour l’Afrique, par l’Afrique",
+    "heroTagline": "Centraliser numériquement le commerce à Madagascar",
     "home": "BAZARA",
     "about": "Qui sommes-nous ?",
     "teamNav": "Responsables",
@@ -65,6 +67,8 @@ const translations = {
   },
   "en": {
     "slogan": "By Africa, for Africa",
+    "heroSlogan": "For Africa, by Africa",
+    "heroTagline": "Digitally centralising commerce in Madagascar",
     "home": "BAZARA",
     "about": "Who are we?",
     "teamNav": "Team",
@@ -129,6 +133,8 @@ const translations = {
   },
   "mg": {
     "slogan": "Ataon’i Afrika, ho an’i Afrika",
+    "heroSlogan": "Ho an’i Afrika, ataon’i Afrika",
+    "heroTagline": "Mampivondrona ny varotra eto Madagasikara amin’ny alalan’ny teknolojia nomerika",
     "home": "BAZARA",
     "about": "Iza moa izahay?",
     "teamNav": "Tompon’andraikitra",
@@ -200,7 +206,6 @@ const menuToggle = document.getElementById('menuToggle');
 const intro = document.querySelector('.intro');
 const introTrack = document.getElementById('intro-track');
 const header = document.querySelector('.site-header');
-const slogan = document.getElementById('slogan');
 const pageTargets = {
   about: document.getElementById('panel-about'),
   responsables: document.getElementById('team'),
@@ -222,7 +227,7 @@ function updateLabels() {
     current === 0
       ? 'BAZARA'
       : current === 1
-        ? tr('slogan')
+        ? tr('heroSlogan')
         : tr(selected === 'responsables' ? 'teamNav' : selected === 'about' ? 'mission' : selected);
   document.getElementById('status').textContent = label;
 }
@@ -306,8 +311,6 @@ function updateScrollState() {
   current = step;
   selected = page;
   presentation.dataset.step = String(step);
-  // The slogan fades in on the first small scroll and out when returning to zero.
-  slogan.setAttribute('aria-hidden', String(step === 0));
   if (changed) {
     activate(page);
     updateLabels();

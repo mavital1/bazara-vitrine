@@ -623,12 +623,10 @@ a:focus-visible {
   .slogan { font-size: clamp(.8rem, 1.9vw, 1.2rem); }
 }
 
-/* Mission and vision share one full-width BAZARA yellow section. */
+/* Mission stays white; vision keeps the full-width BAZARA yellow. */
 #panel-about { padding-top: 0; }
-.mission-vision {
-  background: #fdc926;
-  box-shadow: 0 0 0 100vmax #fdc926;
-  clip-path: inset(0 -100vmax);
+.mission-vision .mission-section {
+  background: #fff;
 }
 .mission-vision .mission-section,
 .mission-vision .vision-section {
@@ -636,6 +634,9 @@ a:focus-visible {
   scroll-margin-top: var(--header-height);
 }
 .mission-vision .vision-section {
+  background: #fdc926;
+  box-shadow: 0 0 0 100vmax #fdc926;
+  clip-path: inset(0 -100vmax);
   border-top: 1px solid rgba(22, 22, 22, .18);
 }
 .mission-vision h2,

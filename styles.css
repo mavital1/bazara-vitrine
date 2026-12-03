@@ -566,19 +566,24 @@ a:focus-visible {
 .hero-demo span {
   position: absolute;
   z-index: 1;
-  bottom: calc(100% + .55rem);
+  bottom: calc(100% + .65rem);
   left: 50%;
   transform: translate(-50%, 4px);
-  font-size: clamp(.72rem, 1.25vw, .95rem);
-  font-weight: 500;
+  font-size: clamp(.9rem, 1.5vw, 1.125rem);
+  font-weight: 700;
+  letter-spacing: 0;
   line-height: 1.3;
-  color: #595959;
+  color: #fdc926;
+  background: #302717;
+  padding: .5em .9em;
+  border-radius: 999px;
   white-space: nowrap;
   opacity: 0;
   pointer-events: none;
   transition: opacity .2s ease, transform .2s ease;
 }
-.hero-demo:hover span, .hero-demo:focus-visible span {
+.hero-demo:hover { opacity: 1; }
+.hero-demo:hover span, .hero-demo:focus-visible span, .hero-demo:active span {
   opacity: 1;
   transform: translate(-50%, 0);
 }

@@ -58,12 +58,12 @@ const translations = {
     "app": "Version de démonstration",
     "inProgress": "En préparation.",
     "demo": "Découvrir la version de démonstration",
-    "heroDemo": "Découvrir la démo",
+    "heroDemo": "Voir la démo",
     "drop": "Date de lancement",
     "announced": "À annoncer.",
     "contactCopy": "Les coordonnées de contact de BAZARA seront bientôt disponibles. Retrouvez les membres de notre équipe sur LinkedIn.",
     "menu": "Ouvrir ou fermer le menu",
-    "startAria": "BAZARA — Découvrir la démo"
+    "startAria": "BAZARA — Voir la démo"
   },
   "en": {
     "slogan": "By Africa, for Africa",
@@ -124,12 +124,12 @@ const translations = {
     "app": "Demo version",
     "inProgress": "In development.",
     "demo": "Explore the demonstration version",
-    "heroDemo": "Explore the demo",
+    "heroDemo": "View the demo",
     "drop": "Launch date",
     "announced": "To be announced.",
     "contactCopy": "BAZARA’s contact details will be available soon. Find our team members on LinkedIn.",
     "menu": "Open or close the menu",
-    "startAria": "BAZARA — Explore the demo"
+    "startAria": "BAZARA — View the demo"
   },
   "mg": {
     "slogan": "Ataon’i Afrika, ho an’i Afrika",

@@ -595,3 +595,33 @@ a:focus-visible {
   .slogan { font-size: clamp(.95rem, 2.4vw, 1.4rem); }
   .hero-demo img { width: 60px; height: 60px; }
 }
+
+/* The vision gets the original BAZARA yellow; all other sections stay white. */
+.vision-section {
+  background: #fdc926;
+  box-shadow: 0 0 0 100vmax #fdc926;
+  clip-path: inset(0 -100vmax);
+  border-top: 0;
+  padding: clamp(42px, 5.4vw, 72px) 0;
+  scroll-margin-top: var(--header-height);
+}
+.vision-section h3 {
+  font-size: .88rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+.vision-section .subheading {
+  font-size: clamp(1.8rem, 3.6vw, 2.65rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  margin: 0 0 30px;
+}
+.vision-section .panel-copy + .panel-copy { margin-top: 21px; }
+@media (max-width: 620px) {
+  .vision-section { padding: 38px 0; }
+  .vision-section .subheading { margin-bottom: 23px; }
+  .vision-section .panel-copy + .panel-copy { margin-top: 17px; }
+}

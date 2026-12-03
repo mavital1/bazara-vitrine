@@ -220,12 +220,16 @@ a:focus-visible {
 }
 .intro-lockup {
   position: relative;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(24px, 4.2vh, 46px);
   max-width: 100%;
 }
 .intro-lockup h1 {
-  margin: 0.67em 0;
+  display: flex;
+  margin: 0;
+  line-height: 1;
 }
 .brand {
   font-family: Arial, Helvetica, sans-serif;
@@ -244,10 +248,8 @@ a:focus-visible {
   opacity: 0.82;
 }
 .slogan {
-  position: absolute;
-  top: calc(50% + clamp(2.9rem, 7.5vw, 5.6rem));
-  left: 50%;
-  transform: translateX(-50%);
+  position: static;
+  margin: 0;
   white-space: nowrap;
   line-height: 1.2;
   font-size: clamp(1.05rem, 3vw, 2.1rem);
@@ -256,13 +258,10 @@ a:focus-visible {
   font-weight: 500;
   opacity: 0;
   pointer-events: none;
-  transition:
-    opacity 0.65s ease,
-    top 0.65s ease;
+  transition: opacity 0.65s ease;
 }
 .presentation[data-step='1'] .slogan,
 .presentation[data-step='2'] .slogan {
-  top: calc(50% + clamp(3.5rem, 8vw, 6.1rem));
   opacity: 1;
 }
 .slide.info {
@@ -562,12 +561,9 @@ a:focus-visible {
 @media (max-width: 800px) { .founders { gap: 14px; } .founder { row-gap: 12px; } }
 @media (max-width: 620px) { .category-section { margin-top: 35px; } .founder { row-gap: 12px; } .site-footer { margin-top: 48px; } }
 
-/* Discreet entrance to the demo; the original home wordmark and menu stay unchanged. */
+/* The demo sits between the wordmark and the slogan, with equal vertical gaps. */
 .hero-demo {
-  position: absolute;
-  bottom: clamp(24px, 5vh, 48px);
-  left: 50%;
-  transform: translateX(-50%);
+  position: static;
   display: inline-flex;
   flex-direction: column;
   align-items: center;
@@ -593,6 +589,9 @@ a:focus-visible {
 .portrait-kenny img { object-position: center 12%; transform: scale(1.22); transform-origin: 50% 30%; }
 .portrait-michael img { object-position: center 5%; }
 @media (max-height: 560px) {
-  .hero-demo { bottom: 12px; left: auto; right: 21px; transform: none; flex-direction: row; }
+  .intro { padding-block: 14px; }
+  .intro-lockup { gap: clamp(9px, 2.4vh, 20px); }
+  .intro .brand { font-size: clamp(3.2rem, min(13vw, 20vh), 8.5rem); }
+  .slogan { font-size: clamp(.95rem, 2.4vw, 1.4rem); }
   .hero-demo img { width: 60px; height: 60px; }
 }

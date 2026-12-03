@@ -1,6 +1,6 @@
 const translations = {
   "fr": {
-    "slogan": "Pour l’Afrique, par l’Afrique.",
+    "slogan": "Par l’Afrique, pour l’Afrique.",
     "home": "BAZARA",
     "about": "Qui sommes-nous ?",
     "teamNav": "Responsables",
@@ -67,7 +67,7 @@ const translations = {
     "startAria": "BAZARA, continuer la présentation"
   },
   "en": {
-    "slogan": "For Africa, by Africa.",
+    "slogan": "By Africa, for Africa.",
     "home": "BAZARA",
     "about": "Who are we?",
     "teamNav": "Team",
@@ -134,7 +134,7 @@ const translations = {
     "startAria": "BAZARA, continue the presentation"
   },
   "mg": {
-    "slogan": "Ho an’i Afrika, ataon’i Afrika.",
+    "slogan": "Ataon’i Afrika, ho an’i Afrika.",
     "home": "BAZARA",
     "about": "Iza moa izahay?",
     "teamNav": "Tompon’andraikitra",

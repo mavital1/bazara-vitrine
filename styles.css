@@ -537,3 +537,27 @@ a:focus-visible {
     transition: none !important;
   }
 }
+
+/* Extended content: same monochrome typography, spacing and fine dividers. */
+.panel-copy + .panel-copy { margin-top: 14px; }
+.subheading { font-size: 1.05rem; font-weight: 650; margin: 0 0 14px; }
+.founders { gap: 28px; align-items: start; }
+.founder { grid-template-rows: auto auto; align-items: center; row-gap: 16px; }
+.founder .portrait-placeholder { grid-row: 1; align-self: start; }
+.member-title { min-width: 0; align-self: center; }
+.member-info { grid-column: 1 / -1; }
+.member-info p + p { margin-top: 12px; }
+.member-info .member-school { font-size: .85rem; color: #777; }
+.member-info a, .contact-links a { color: inherit; text-decoration: underline; text-underline-offset: 4px; font-size: .9rem; }
+.associate-card { max-width: 460px; padding-top: 25px; border-top: 1px solid #efefef; }
+.detail-row dd p { margin: 0; }
+.detail-row dd p + p { margin-top: 10px; }
+.category-section { margin-top: 48px; padding-top: 28px; }
+.categories-list .detail-row { padding-block: 16px; }
+.categories-list { margin-top: 24px; }
+.launch-list { margin-top: 8px; }
+.contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 17px; margin: 28px 0; }
+.site-footer { display: flex; gap: 10px 24px; flex-wrap: wrap; align-items: center; border-top: 1px solid #ececec; margin-top: 80px; padding-top: 24px; font-size: .85rem; color: #777; }
+.site-footer strong { color: var(--orange); font-style: italic; font-size: 1rem; }
+@media (max-width: 800px) { .founders { gap: 14px; } .founder { row-gap: 12px; } }
+@media (max-width: 620px) { .category-section { margin-top: 35px; } .founder { row-gap: 12px; } .site-footer { margin-top: 48px; } }

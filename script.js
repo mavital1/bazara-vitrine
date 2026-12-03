@@ -204,6 +204,30 @@ const drawer = document.getElementById('drawer');
 const sidebar = document.getElementById('sidebar');
 const menuToggle = document.getElementById('menuToggle');
 const intro = document.querySelector('.intro');
+const heroDemo = document.getElementById('start');
+// A touch reveals the label; a second touch opens the demo. Mouse and keyboard
+// activation retain the link's normal behaviour.
+let demoPointerType = '';
+heroDemo.addEventListener('pointerdown', (event) => {
+  demoPointerType = event.pointerType;
+});
+heroDemo.addEventListener('click', (event) => {
+  const touch = event.detail !== 0 && (event.pointerType === 'touch' || demoPointerType === 'touch');
+  demoPointerType = '';
+  if (touch && !heroDemo.classList.contains('is-previewed')) {
+    event.preventDefault();
+    heroDemo.classList.add('is-previewed');
+  } else {
+    heroDemo.classList.remove('is-previewed');
+  }
+});
+document.addEventListener('pointerdown', (event) => {
+  if (!heroDemo.contains(event.target)) heroDemo.classList.remove('is-previewed');
+});
+window.addEventListener('scroll', () => heroDemo.classList.remove('is-previewed'), { passive: true });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') heroDemo.classList.remove('is-previewed');
+});
 const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),

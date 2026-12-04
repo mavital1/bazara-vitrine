@@ -199,6 +199,7 @@ const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),
   details: document.getElementById('panel-details'),
+  categories: document.getElementById('panel-categories'),
   application: document.getElementById('panel-application'),
   responsables: document.getElementById('team'),
   contacts: document.getElementById('panel-contacts'),

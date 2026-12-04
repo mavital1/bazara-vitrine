@@ -1,7 +1,7 @@
 const translations = {
   "fr": {
     "slogan": "Par l’Afrique, pour l’Afrique",
-    "heroSlogan": "pour l’Afrique, par l’Afrique",
+    "heroSlogan": "Pour l’Afrique, par l’Afrique",
     "heroTagline": "Le marché unifié de Madagascar",
     "home": "BAZARA",
     "about": "Qui sommes-nous ?",

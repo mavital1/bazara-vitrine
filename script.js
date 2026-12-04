@@ -58,7 +58,7 @@ const translations = {
     "demo": "Découvrir la version de démonstration",
     "drop": "Date de lancement",
     "announced": "À annoncer.",
-    "contactCopy": "Les coordonnées de contact de BAZARA seront bientôt disponibles. Retrouvez les membres de notre équipe sur LinkedIn.",
+    "contactCopy": "Contactez-nous par e-mail ou retrouvez les membres de notre équipe sur LinkedIn.",
     "menu": "Ouvrir ou fermer le menu"
   },
   "en": {
@@ -120,7 +120,7 @@ const translations = {
     "demo": "Explore the demonstration version",
     "drop": "Launch date",
     "announced": "To be announced.",
-    "contactCopy": "BAZARA’s contact details will be available soon. Find our team members on LinkedIn.",
+    "contactCopy": "Contact us by email or find our team members on LinkedIn.",
     "menu": "Open or close the menu"
   },
   "mg": {
@@ -182,7 +182,7 @@ const translations = {
     "demo": "Jereo ny dika fanandramana",
     "drop": "Daty fanombohana",
     "announced": "Hambara.",
-    "contactCopy": "Hampahafantarina eto ny fomba hifandraisana amin’i BAZARA. Jereo ao amin’ny LinkedIn ireo mpikambana ao amin’ny ekipanay.",
+    "contactCopy": "Mifandraisa aminay amin’ny alalan’ny mailaka na jereo ao amin’ny LinkedIn ireo mpikambana ao amin’ny ekipanay.",
     "menu": "Sokafy na akatona ny menio"
   }
 };

@@ -819,3 +819,9 @@ a:focus-visible {
     }
   }
 }
+
+
+/* Centrer les titres encadrés sans déplacer les paragraphes. */
+#panel-details .details-list:not(.categories-list) > .detail-row > dt {
+  text-align: center;
+}

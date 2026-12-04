@@ -552,13 +552,17 @@ a:focus-visible {
 @media (max-width: 800px) { .founders { gap: 14px; } .founder { row-gap: 12px; } }
 @media (max-width: 620px) { .founder { row-gap: 12px; } .site-footer { margin-top: 48px; } }
 
-/* Static BAZARA wordmark. */
+/* Static transparent vector wordmark, sized to keep its proportions on every screen. */
+.intro-lockup .hero-title {
+  width: min(730px, 84vw, 130vh);
+  width: min(730px, 84vw, 130svh);
+  max-width: 100%;
+  cursor: default;
+}
 .hero-wordmark {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
-  color: #e9500b;
+  display: block;
+  width: 100%;
+  height: auto;
   cursor: default;
 }
 @media (max-width: 620px) {

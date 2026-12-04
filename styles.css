@@ -268,8 +268,9 @@ a:focus-visible {
   max-width: calc(100% - 2 * var(--gutter));
   margin: 0;
   line-height: 1.4;
-  font-size: clamp(1rem, 1.45vw, 1.22rem);
-  word-spacing: .26em;
+  font-size: clamp(1.125rem, 2vw, 1.65rem);
+  word-spacing: .4em;
+  letter-spacing: .075em;
   color: var(--orange);
   font-weight: 400;
   text-align: right;

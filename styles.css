@@ -836,3 +836,16 @@ a:focus-visible {
 #panel-details .details-list:not(.categories-list) > .detail-row > dd {
   grid-column: 1;
 }
+
+/* Application : une section plus compacte et équilibrée verticalement. */
+#panel-application {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: clamp(340px, 52vh, 470px);
+  min-height: clamp(340px, 52svh, 470px);
+  padding-block: clamp(42px, 6vh, 64px);
+}
+#panel-application .launch-list {
+  margin-bottom: 0;
+}

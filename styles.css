@@ -1,5 +1,6 @@
 :root {
   --orange: #f56600;
+  --page-bg: #fffdf2;
   --ink: #141414;
   --muted: #777;
   --header-height: 92px;
@@ -19,7 +20,7 @@ html {
   scroll-margin-top: var(--header-height);
 }
 body {
-  background: #fff;
+  background: var(--page-bg);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
 }
@@ -62,7 +63,7 @@ a:focus-visible {
   justify-content: space-between;
   padding: 0 var(--gutter);
   border-bottom: 1px solid #222;
-  background: #fff;
+  background: var(--page-bg);
 }
 .logo-toggle {
   width: 72px;
@@ -116,7 +117,7 @@ a:focus-visible {
   width: var(--drawer-width);
   display: flex;
   flex-direction: column;
-  background: #fff;
+  background: var(--page-bg);
   padding: 36px 25px 24px;
   color: #444;
   border-right: 1px solid #e8e8e8;
@@ -178,7 +179,7 @@ a:focus-visible {
 }
 .side-link:hover {
   color: #111;
-  background: #f6f6f6;
+  background: #faf6df;
 }
 .stage {
   flex: 1;
@@ -264,7 +265,7 @@ a:focus-visible {
   width: 100%;
   min-height: calc(100dvh - var(--header-height));
   text-align: left;
-  background: #fff;
+  background: var(--page-bg);
   color: #161616;
   display: block;
   animation: none;
@@ -608,10 +609,10 @@ a:focus-visible {
   .slogan { font-size: clamp(.8rem, 1.9vw, 1.2rem); }
 }
 
-/* Mission stays white; vision keeps the full-width BAZARA yellow. */
+/* Mission and vision share the subtle cream-yellow page background. */
 #panel-about { padding-top: 0; }
 .mission-vision .mission-section {
-  background: #fff;
+  background: var(--page-bg);
 }
 .mission-vision .mission-section,
 .mission-vision .vision-section {
@@ -619,8 +620,8 @@ a:focus-visible {
   scroll-margin-top: var(--header-height);
 }
 .mission-vision .vision-section {
-  background: #fdc926;
-  box-shadow: 0 0 0 100vmax #fdc926;
+  background: var(--page-bg);
+  box-shadow: 0 0 0 100vmax var(--page-bg);
   clip-path: inset(0 -100vmax);
   border-top: 1px solid rgba(22, 22, 22, .18);
 }
@@ -648,12 +649,12 @@ a:focus-visible {
 }
 
 
-/* Product categories: the same yellow band as the vision, with compact line icons. */
+/* Product categories share the page background, with compact line icons. */
 .category-section {
   margin: clamp(32px, 5vw, 48px) 0;
   padding: clamp(38px, 5vw, 62px) 0;
-  background: #fdc926;
-  box-shadow: 0 0 0 100vmax #fdc926;
+  background: var(--page-bg);
+  box-shadow: 0 0 0 100vmax var(--page-bg);
   clip-path: inset(0 -100vmax);
 }
 .category-section h3 {

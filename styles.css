@@ -221,7 +221,8 @@ a:focus-visible {
 }
 .intro-lockup {
   position: relative;
-  right: clamp(0px, calc(16vw - 100px), 120px);
+  --hero-offset-x: clamp(0px, calc(16vw - 100px), 120px);
+  right: var(--hero-offset-x);
   top: clamp(15px, 3.8vh, 34px);
   display: flex;
   flex-direction: column;
@@ -250,6 +251,8 @@ a:focus-visible {
   white-space: nowrap;
 }
 .hero-tagline {
+  position: relative;
+  left: var(--hero-offset-x, 0px);
   margin: 0;
   color: var(--orange);
   max-width: 31em;
@@ -711,8 +714,8 @@ a:focus-visible {
 
 /* Séparateurs BAZARA : sections principales et filets internes. */
 :root {
-  --divider-color: #ffc000;
-  --page-divider-extension: min(clamp(14px, 5.5vw, 80px), calc(var(--gutter) - 7px + max(0px, (100vw - 1090px) / 2)));
+  --divider-color: #f5a000;
+  --page-divider-extension: clamp(8px, 2.4vw, 36px);
 }
 
 /* Filets fins à l'intérieur des rubriques. */

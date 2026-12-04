@@ -231,8 +231,8 @@ document.addEventListener('keydown', (event) => {
 const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),
-  responsables: document.getElementById('team'),
   details: document.getElementById('panel-details'),
+  responsables: document.getElementById('team'),
   contacts: document.getElementById('panel-contacts'),
 };
 let lang = 'fr',

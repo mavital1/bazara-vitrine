@@ -1,7 +1,7 @@
 const translations = {
   "fr": {
     "slogan": "Par l’Afrique, pour l’Afrique",
-    "heroSlogan": "Pour l’Afrique, par l’Afrique",
+    "heroSlogan": "Par l’Afrique pour l’Afrique",
     "heroTagline": "Le marché unifié de Madagascar",
     "home": "BAZARA",
     "about": "Qui sommes-nous ?",
@@ -64,7 +64,7 @@ const translations = {
   },
   "en": {
     "slogan": "By Africa, for Africa",
-    "heroSlogan": "For Africa, by Africa",
+    "heroSlogan": "By Africa, for Africa",
     "heroTagline": "Madagascar’s unified marketplace",
     "home": "BAZARA",
     "about": "Who are we?",
@@ -127,7 +127,7 @@ const translations = {
   },
   "mg": {
     "slogan": "Ataon’i Afrika, ho an’i Afrika",
-    "heroSlogan": "Ho an’i Afrika, ataon’i Afrika",
+    "heroSlogan": "Ataon’i Afrika, ho an’i Afrika",
     "heroTagline": "Ny tsena iraisana eto Madagasikara",
     "home": "BAZARA",
     "about": "Iza moa izahay?",

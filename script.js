@@ -7,6 +7,7 @@ const translations = {
     "about": "Qui sommes-nous ?",
     "teamNav": "Responsables",
     "details": "Détails",
+    "application": "Application",
     "contacts": "Contacts",
     "mission": "Notre mission",
     "missionCopy": "L’économie africaine a longtemps été dominée par de grandes entreprises internationales, laissant souvent de côté les petits acteurs du commerce local. BAZARA se concentre précisément sur cette partie de la population en lui donnant la possibilité d’interagir au sein d’un marché qui lui est dédié.",
@@ -68,6 +69,7 @@ const translations = {
     "about": "Who are we?",
     "teamNav": "Team",
     "details": "Details",
+    "application": "App",
     "contacts": "Contact",
     "mission": "Our mission",
     "missionCopy": "Africa’s economy has long been dominated by large international companies, often leaving smaller local traders behind. BAZARA focuses specifically on this part of the population, giving them the opportunity to interact in a marketplace dedicated to them.",
@@ -129,6 +131,7 @@ const translations = {
     "about": "Iza moa izahay?",
     "teamNav": "Tompon’andraikitra",
     "details": "Antsipiriany",
+    "application": "Fampiharana",
     "contacts": "Fifandraisana",
     "mission": "Ny iraka ataonay",
     "missionCopy": "Efa ela no nanjakan’ny orinasa iraisam-pirenena lehibe ny toekaren’i Afrika, ka matetika ireo mpisehatra madinika amin’ny varotra eo an-toerana no tavela. Ireo olona ireo indrindra no ifantohan’i BAZARA, amin’ny fanomezana azy ireo fahafahana hifandray ao anatin’ny tsena natokana ho azy ireo.",
@@ -193,6 +196,7 @@ const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),
   details: document.getElementById('panel-details'),
+  application: document.getElementById('panel-application'),
   responsables: document.getElementById('team'),
   contacts: document.getElementById('panel-contacts'),
 };

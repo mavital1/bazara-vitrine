@@ -61,8 +61,7 @@ const translations = {
     "drop": "Date de lancement",
     "announced": "À annoncer.",
     "contactCopy": "Les coordonnées de contact de BAZARA seront bientôt disponibles. Retrouvez les membres de notre équipe sur LinkedIn.",
-    "menu": "Ouvrir ou fermer le menu",
-    "startAria": "BAZARA — Voir la démo"
+    "menu": "Ouvrir ou fermer le menu"
   },
   "en": {
     "slogan": "By Africa, for Africa",
@@ -126,8 +125,7 @@ const translations = {
     "drop": "Launch date",
     "announced": "To be announced.",
     "contactCopy": "BAZARA’s contact details will be available soon. Find our team members on LinkedIn.",
-    "menu": "Open or close the menu",
-    "startAria": "BAZARA — View the demo"
+    "menu": "Open or close the menu"
   },
   "mg": {
     "slogan": "Ataon’i Afrika, ho an’i Afrika",
@@ -191,8 +189,7 @@ const translations = {
     "drop": "Daty fanombohana",
     "announced": "Hambara.",
     "contactCopy": "Hampahafantarina eto ny fomba hifandraisana amin’i BAZARA. Jereo ao amin’ny LinkedIn ireo mpikambana ao amin’ny ekipanay.",
-    "menu": "Sokafy na akatona ny menio",
-    "startAria": "BAZARA — Jereo ny dika fanandramana"
+    "menu": "Sokafy na akatona ny menio"
   }
 };
 const presentation = document.getElementById('presentation');
@@ -217,7 +214,6 @@ function tr(key) {
   return translations[lang][key] || translations.fr[key] || key;
 }
 function updateLabels() {
-  document.getElementById('start').setAttribute('aria-label', tr('startAria'));
   menuToggle.setAttribute('aria-label', tr('menu'));
   const label =
     current === 0
@@ -332,7 +328,7 @@ function goToPage(name) {
 }
 tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.panel)));
 intro.addEventListener('click', (e) => {
-  if (e.target.closest('a')) return;
+  if (e.target.closest('a, .hero-title')) return;
   if (window.getSelection()?.toString()) return;
   goToPage('about');
 });

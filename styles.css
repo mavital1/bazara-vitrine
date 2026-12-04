@@ -837,14 +837,20 @@ a:focus-visible {
   grid-column: 1;
 }
 
-/* Application : une section plus compacte et équilibrée verticalement. */
-#panel-application {
+/* Hauteur d'écran commune : centrage vertical si le contenu est court,
+   défilement naturel si le contenu exige davantage de place. */
+.content-area > .panel:not(#panel-about),
+.mission-vision .mission-section,
+.mission-vision .vision-section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: clamp(340px, 52vh, 470px);
-  min-height: clamp(340px, 52svh, 470px);
-  padding-block: clamp(42px, 6vh, 64px);
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100dvh - var(--header-height));
+  padding-block: clamp(42px, 5.4vw, 66px);
+}
+#panel-about {
+  padding-block: 0;
 }
 #panel-application .launch-list {
   margin-bottom: 0;

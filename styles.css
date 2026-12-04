@@ -704,3 +704,16 @@ a:focus-visible {
     height: 25px;
   }
 }
+
+
+/* Séparateurs de contenu — jaune orangé BAZARA. */
+.mission,
+.team-section,
+.associate-row,
+.detail-row,
+.categories-list .detail-row,
+.associate-card,
+.site-footer,
+.mission-vision .vision-section {
+  border-color: #f5a000;
+}

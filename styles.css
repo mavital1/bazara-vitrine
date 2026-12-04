@@ -821,7 +821,15 @@ a:focus-visible {
 }
 
 
-/* Centrer les titres encadrés sans déplacer les paragraphes. */
+/* Détails : titres à gauche et colonne réservée aux icônes. */
+#panel-details .details-list:not(.categories-list) > .detail-row {
+  grid-template-columns: minmax(0, 1fr) clamp(56px, 17%, 150px);
+  column-gap: clamp(12px, 2.2vw, 24px);
+}
 #panel-details .details-list:not(.categories-list) > .detail-row > dt {
-  text-align: center;
+  grid-column: 1 / -1;
+  text-align: left;
+}
+#panel-details .details-list:not(.categories-list) > .detail-row > dd {
+  grid-column: 1;
 }

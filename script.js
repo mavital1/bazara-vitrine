@@ -58,7 +58,6 @@ const translations = {
     "app": "Version de démonstration",
     "inProgress": "En préparation.",
     "demo": "Découvrir la version de démonstration",
-    "heroDemo": "Voir la démo",
     "drop": "Date de lancement",
     "announced": "À annoncer.",
     "contactCopy": "Les coordonnées de contact de BAZARA seront bientôt disponibles. Retrouvez les membres de notre équipe sur LinkedIn.",
@@ -124,7 +123,6 @@ const translations = {
     "app": "Demo version",
     "inProgress": "In development.",
     "demo": "Explore the demonstration version",
-    "heroDemo": "View the demo",
     "drop": "Launch date",
     "announced": "To be announced.",
     "contactCopy": "BAZARA’s contact details will be available soon. Find our team members on LinkedIn.",
@@ -190,7 +188,6 @@ const translations = {
     "app": "Dika fanandramana",
     "inProgress": "Eo am-pamolavolana.",
     "demo": "Jereo ny dika fanandramana",
-    "heroDemo": "Jereo ny dika fanandramana",
     "drop": "Daty fanombohana",
     "announced": "Hambara.",
     "contactCopy": "Hampahafantarina eto ny fomba hifandraisana amin’i BAZARA. Jereo ao amin’ny LinkedIn ireo mpikambana ao amin’ny ekipanay.",
@@ -204,30 +201,6 @@ const drawer = document.getElementById('drawer');
 const sidebar = document.getElementById('sidebar');
 const menuToggle = document.getElementById('menuToggle');
 const intro = document.querySelector('.intro');
-const heroDemo = document.getElementById('start');
-// A touch reveals the label; a second touch opens the demo. Mouse and keyboard
-// activation retain the link's normal behaviour.
-let demoPointerType = '';
-heroDemo.addEventListener('pointerdown', (event) => {
-  demoPointerType = event.pointerType;
-});
-heroDemo.addEventListener('click', (event) => {
-  const touch = event.detail !== 0 && (event.pointerType === 'touch' || demoPointerType === 'touch');
-  demoPointerType = '';
-  if (touch && !heroDemo.classList.contains('is-previewed')) {
-    event.preventDefault();
-    heroDemo.classList.add('is-previewed');
-  } else {
-    heroDemo.classList.remove('is-previewed');
-  }
-});
-document.addEventListener('pointerdown', (event) => {
-  if (!heroDemo.contains(event.target)) heroDemo.classList.remove('is-previewed');
-});
-window.addEventListener('scroll', () => heroDemo.classList.remove('is-previewed'), { passive: true });
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') heroDemo.classList.remove('is-previewed');
-});
 const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),

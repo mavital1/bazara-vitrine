@@ -708,14 +708,35 @@ a:focus-visible {
 }
 
 
-/* Séparateurs de contenu — jaune orangé BAZARA. */
+/* Séparateurs BAZARA : sections principales et filets internes. */
+:root {
+  --divider-color: #f5a000;
+  --page-divider-extension: clamp(8px, 2.4vw, 36px);
+}
+
+/* Filets fins à l'intérieur des rubriques. */
 .mission,
-.team-section,
 .associate-row,
 .detail-row,
 .categories-list .detail-row,
 .associate-card,
-.site-footer,
+.site-footer {
+  border-color: var(--divider-color);
+}
+
+/* Divisions de pages : traits de 3 px, légèrement plus longs que le contenu. */
+.content-area > .panel,
 .mission-vision .vision-section {
-  border-color: #e68a00;
+  position: relative;
+  border-top: 0;
+}
+.content-area > .panel::before,
+.mission-vision .vision-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  inset-inline: calc(-1 * var(--page-divider-extension));
+  height: 3px;
+  background: var(--divider-color);
+  pointer-events: none;
 }

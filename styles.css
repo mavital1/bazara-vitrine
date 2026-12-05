@@ -293,7 +293,7 @@ a:focus-visible {
 .content-area {
   min-width: 0;
   padding: 0 var(--gutter);
-  max-width: 1090px;
+  max-width: 1240px;
   width: 100%;
   margin: 0 auto;
 }
@@ -857,4 +857,25 @@ a:focus-visible {
 }
 #panel-application .launch-list {
   margin-bottom: 0;
+}
+
+/* Nous : une grille plus généreuse, sans changer la largeur des autres pages. */
+@media (min-width: 801px) {
+  #team {
+    max-width: 1040px;
+  }
+  #team::before {
+    inset-inline: calc(max(0px, calc(100% - 880px)) / 2 - var(--page-divider-extension));
+  }
+  #team > .panel-copy {
+    max-width: 100%;
+  }
+  #team .associate-card {
+    max-width: calc((100% - 28px) / 2);
+  }
+  /* Le nom et le poste restent ensemble ; les biographies restent synchronisées. */
+  #team .founders > .founder .member-title {
+    display: block;
+    align-self: start;
+  }
 }

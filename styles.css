@@ -678,8 +678,11 @@ a:focus-visible {
 .categories-list .detail-row dd {
   line-height: 1.55;
 }
+.categories-list .detail-row dt {
+  color: #fc6602; /* Orange du mot-symbole BAZARA sur l’accueil. */
+}
 .categories-list .detail-row dd {
-  color: #302717;
+  color: var(--ink);
 }
 .category-icon {
   position: absolute;
@@ -687,7 +690,7 @@ a:focus-visible {
   left: 3px;
   width: 28px;
   height: 28px;
-  color: #302717;
+  color: #fc6602;
 }
 @media (max-width: 620px) {
   .category-section {

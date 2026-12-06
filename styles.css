@@ -1,5 +1,5 @@
 :root {
-  --orange: #ff5000;
+  --orange: #ff3700;
   --page-bg: #f9d16b;
   --ink: #141414;
   --muted: #777;
@@ -722,7 +722,7 @@ a:focus-visible {
 
 /* Séparateurs BAZARA : sections principales et filets internes. */
 :root {
-  --divider-color: #ffc000;
+  --divider-color: #ffffff;
   --page-divider-extension: min(clamp(14px, 5.5vw, 80px), calc(var(--gutter) - 7px + max(0px, (100vw - 1090px) / 2)));
 }
 

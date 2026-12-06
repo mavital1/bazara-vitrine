@@ -256,7 +256,7 @@ a:focus-visible {
   position: relative;
   left: var(--hero-offset-x, 0px);
   margin: 0;
-  color: var(--orange);
+  color: #f20d18;
   max-width: 31em;
   font-size: clamp(1.08rem, 2.8vw, 2.05rem);
   line-height: 1.45;
@@ -278,7 +278,7 @@ a:focus-visible {
   font-size: clamp(1.125rem, 2vw, 1.65rem);
   word-spacing: .37em;
   letter-spacing: .075em;
-  color: var(--orange);
+  color: #f20d18;
   font-weight: 400;
   text-align: right;
   text-wrap: balance;

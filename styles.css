@@ -723,7 +723,7 @@ a:focus-visible {
 /* Séparateurs BAZARA : sections principales et filets internes. */
 :root {
   --divider-color: #ffffff;
-  --page-divider-extension: min(clamp(14px, 5.5vw, 80px), calc(var(--gutter) - 7px + max(0px, (100vw - 1090px) / 2)));
+  --page-divider-width: calc(100vw - clamp(32px, 4vw, 72px));
 }
 
 /* Filets fins à l'intérieur des rubriques. */
@@ -736,7 +736,7 @@ a:focus-visible {
   border-color: var(--divider-color);
 }
 
-/* Divisions de pages : traits de 3 px, légèrement plus longs que le contenu. */
+/* Divisions de pages : traits de 3 px presque sur toute la largeur de l’écran. */
 .content-area > .panel,
 .mission-vision .vision-section {
   position: relative;
@@ -747,7 +747,9 @@ a:focus-visible {
   content: '';
   position: absolute;
   top: 0;
-  inset-inline: calc(-1 * var(--page-divider-extension));
+  left: 50%;
+  width: var(--page-divider-width);
+  transform: translateX(-50%);
   height: 3px;
   background: var(--divider-color);
   pointer-events: none;
@@ -842,7 +844,7 @@ a:focus-visible {
   grid-column: 1;
 }
 
-/* Hauteur d'écran commune : centrage vertical si le contenu est court,
+/* Hauteur de section plus généreuse : centrage vertical si le contenu est court,
    défilement naturel si le contenu exige davantage de place. */
 .content-area > .panel:not(#panel-about),
 .mission-vision .mission-section,
@@ -850,9 +852,18 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: calc(100vh - var(--header-height));
-  min-height: calc(100dvh - var(--header-height));
-  padding-block: clamp(42px, 5.4vw, 66px);
+  min-height: calc(118vh - var(--header-height));
+  min-height: calc(118dvh - var(--header-height));
+  padding-block: clamp(72px, 8vw, 112px);
+}
+@media (max-width: 620px) {
+  .content-area > .panel:not(#panel-about),
+  .mission-vision .mission-section,
+  .mission-vision .vision-section {
+    min-height: calc(112vh - var(--header-height));
+    min-height: calc(112dvh - var(--header-height));
+    padding-block: clamp(60px, 10vw, 85px);
+  }
 }
 #panel-about {
   padding-block: 0;
@@ -865,9 +876,6 @@ a:focus-visible {
 @media (min-width: 801px) {
   #team {
     max-width: 1040px;
-  }
-  #team::before {
-    inset-inline: calc(max(0px, calc(100% - 880px)) / 2 - var(--page-divider-extension));
   }
   #team > .panel-copy {
     max-width: 100%;

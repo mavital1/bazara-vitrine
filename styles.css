@@ -564,7 +564,7 @@ a:focus-visible {
 .member-title { min-width: 0; align-self: center; }
 .member-info { grid-column: 1 / -1; }
 .member-info p + p { margin-top: 12px; }
-.member-info .member-school { font-size: .85rem; color: #777; }
+.member-info .member-school { font-size: .85rem; color: #fff9e6; }
 .member-info a, .contact-links a { color: inherit; text-decoration: underline; text-underline-offset: 4px; font-size: .9rem; }
 .associate-card { max-width: 460px; padding-top: 25px; border-top: 1px solid #efefef; }
 .detail-row dd p { margin: 0; }

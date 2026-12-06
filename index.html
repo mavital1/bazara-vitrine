@@ -32,6 +32,10 @@
         <filter id="bazara-detail-tint" color-interpolation-filters="sRGB">
           <feColorMatrix type="matrix" values="0 0 .011765 0 .988235  0 0 .705882 0 .294118  0 0 .992157 0 .007843  0 0 0 1 0" />
         </filter>
+        <filter id="bazara-home-orange" color-interpolation-filters="sRGB">
+          <feFlood flood-color="#FF7300" result="orange" />
+          <feComposite in="orange" in2="SourceAlpha" operator="in" />
+        </filter>
       </defs>
     </svg>
     <div class="presentation" data-step="0" id="presentation">
@@ -120,13 +124,13 @@
       </div>
       <main class="stage" id="stage" aria-label="Présentation de BAZARA">
         <div class="intro-track" id="intro-track">
-          <p class="slogan home-slogan" id="slogan" data-i18n="heroSlogan" style="color: #FF4500;">Par l’Afrique pour l’Afrique</p>
+          <p class="slogan home-slogan" id="slogan" data-i18n="heroSlogan" style="color: #FF7300;">Par l’Afrique pour l’Afrique</p>
           <section class="slide intro" data-slide="0" aria-label="BAZARA">
             <div class="intro-lockup">
               <h1 class="hero-title">
-                <img class="hero-wordmark" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
+                <img class="hero-wordmark" style="filter: url(#bazara-home-orange);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
               </h1>
-              <p class="hero-tagline" data-i18n="heroTagline" style="color: #FF4500;">Le marché unifié de Madagascar</p>
+              <p class="hero-tagline" data-i18n="heroTagline" style="color: #FF7300;">Le marché unifié de Madagascar</p>
             </div>
           </section>
         </div>

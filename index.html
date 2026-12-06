@@ -12,6 +12,17 @@
     <title>BAZARA — Par l’Afrique, pour l’Afrique</title>
     <link rel="icon" type="image/svg+xml" href="bazara-b.svg?v=2" />
     <link rel="stylesheet" href="styles.css?v=separateurs-espacement-1" />
+    <style>
+      /* Fonds crème des portraits, sans modifier les couleurs sombres des photos. */
+      #team .portrait-placeholder {
+        background: #fff6e6;
+        border-color: #fff6e6;
+        isolation: isolate;
+      }
+      #team .portrait-placeholder img {
+        mix-blend-mode: darken;
+      }
+    </style>
   </head>
   <body>
     <!-- Teinte commune des quatre illustrations : orange BAZARA plus rouge.
@@ -176,12 +187,12 @@
               <p class="founders-title" data-i18n="founders">Les cofondateurs</p>
               <div class="founders">
                 <article class="founder">
-      <div class="portrait-placeholder portrait portrait-kenny"><img src="kenny-profile.webp?v=white-20261203" style="object-position:50% 2%;background:#fff" alt="Tiana Kenny Randriambololotsoa" loading="lazy" decoding="async" /></div>
+      <div class="portrait-placeholder portrait portrait-kenny"><img src="kenny-profile.webp?v=white-20261203" style="object-position:50% 2%" alt="Tiana Kenny Randriambololotsoa" loading="lazy" decoding="async" /></div>
       <div class="member-title"><h4>Tiana Kenny Randriambololotsoa</h4><p data-i18n="ceo">Cofondateur · CEO (Chief Executive Officer)</p></div>
       <div class="member-info"><p data-i18n="ceoBio">Responsable de la vision stratégique et du développement global de BAZARA. Il pilote la stratégie de l’entreprise, son positionnement et sa croissance.</p><p class="member-school">Université Paris 1 Panthéon-Sorbonne</p><a href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
     </article>
                 <article class="founder">
-      <div class="portrait-placeholder portrait portrait-michael"><img src="michael-profile.webp?v=white-20261203" style="object-fit:contain;object-position:center;transform:scale(1.28) translateY(8%);background:#fff" alt="Michael Lukas Avital" loading="lazy" decoding="async" /></div>
+      <div class="portrait-placeholder portrait portrait-michael"><img src="michael-profile.webp?v=white-20261203" style="object-fit:contain;object-position:center;transform:scale(1.28) translateY(8%)" alt="Michael Lukas Avital" loading="lazy" decoding="async" /></div>
       <div class="member-title"><h4>Michael Lukas Avital</h4><p data-i18n="architect">Cofondateur · Chief Architect</p></div>
       <div class="member-info"><p data-i18n="architectBio">Responsable de l’architecture technique et de la conception de l’écosystème numérique de BAZARA. Il supervise les choix technologiques et la structuration de la plateforme.</p><p class="member-school">Université Paris 1 Panthéon-Sorbonne</p><a href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
     </article>

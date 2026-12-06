@@ -889,3 +889,20 @@ a:focus-visible {
     align-self: start;
   }
 }
+
+
+/* Vitrine : texte blanc hors accueil, dont les titres, liens et établissements. */
+.slide.info,
+.slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer) {
+  color: #fff;
+}
+.lang-nav .lang-button,
+.lang-nav .lang-button[aria-pressed='true'],
+.lang-nav .lang-button:hover,
+.side-nav .side-link span {
+  color: #fff;
+}
+/* L’accueil conserve son orange vif, y compris les langues dans son en-tête. */
+body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-button {
+  color: #ff4500;
+}

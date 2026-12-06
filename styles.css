@@ -906,3 +906,32 @@ a:focus-visible {
 body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-button {
   color: #ff4500;
 }
+
+
+/* Lisibilité des textes blancs et séparateurs noirs. */
+:root { --divider-color: #111; }
+.site-header { border-bottom-color: var(--divider-color); }
+.lang-nav .lang-button,
+.lang-nav .lang-button[aria-pressed='true'],
+.lang-nav .lang-button:hover,
+body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-button {
+  color: #111;
+}
+.slide.info .panel-copy {
+  font-size: clamp(1.16rem, 1.58vw, 1.28rem);
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.slide.info .detail-row dd:not(.detail-illustration) {
+  font-size: clamp(1.1rem, 1.38vw, 1.2rem);
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.slide.info .detail-row dt { font-size: 1.12rem; font-weight: 700; }
+.slide.info .founder p { font-size: 1.08rem; font-weight: 600; letter-spacing: .01em; }
+.slide.info .founder h4 { font-size: clamp(1.1rem, 1.55vw, 1.26rem); }
+.slide.info .member-info .member-school { font-size: 1rem; font-weight: 700; }
+.slide.info .member-info a, .slide.info .contact-links a { font-size: 1.05rem; font-weight: 600; }
+.slide.info .contact-links .contact-email { font-size: 1.18rem; }
+.slide.info .contact-group-title, .slide.info .founders-title { font-size: 1.08rem; font-weight: 700; }
+.slide.info .site-footer { font-size: .96rem; font-weight: 600; }

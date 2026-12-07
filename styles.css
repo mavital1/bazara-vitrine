@@ -949,3 +949,8 @@ body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-but
 .content-area { max-width: 1480px; }
 .content-area > .panel, #team { max-width: 1200px; }
 .slide.info .panel-copy { max-width: 100%; }
+
+
+/* Séparateurs de pages : filets blancs fins, sans changer leur longueur. */
+.content-area > .panel::before,
+.mission-vision .vision-section::before { height: 1px; }

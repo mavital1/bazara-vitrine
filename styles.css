@@ -1,6 +1,6 @@
 :root {
   --orange: #ff3700;
-    --page-bg: #faf3e5;
+    --page-bg: #f8edd7;
   --ink: #141414;
   --muted: #777;
   --header-height: 92px;
@@ -66,12 +66,14 @@ a:focus-visible {
   background: var(--page-bg);
 }
 .logo-toggle {
+  border-radius: 23%;
   width: 72px;
   height: 72px;
   display: grid;
   place-items: center;
   overflow: hidden;
 }
+.logo-toggle:focus-visible { border-radius: 23%; }
 .logo-toggle img {
   display: block;
   width: 84%;
@@ -98,7 +100,7 @@ a:focus-visible {
   color: #6b6b6b;
 }
 .lang-button[aria-pressed='true'] {
-  font-weight: 700;
+  font-weight: 600;
   color: #111;
 }
 .lang-button:hover {
@@ -919,22 +921,22 @@ body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-but
 }
 .slide.info .panel-copy {
   font-size: clamp(1.16rem, 1.58vw, 1.28rem);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: .01em;
 }
 .slide.info .detail-row dd:not(.detail-illustration) {
   font-size: clamp(1.1rem, 1.38vw, 1.2rem);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: .01em;
 }
-.slide.info .detail-row dt { font-size: 1.12rem; font-weight: 700; }
-.slide.info .founder p { font-size: 1.08rem; font-weight: 600; letter-spacing: .01em; }
+.slide.info .detail-row dt { font-size: 1.12rem; font-weight: 500; }
+.slide.info .founder p { font-size: 1.08rem; font-weight: 400; letter-spacing: .01em; }
 .slide.info .founder h4 { font-size: clamp(1.1rem, 1.55vw, 1.26rem); }
-.slide.info .member-info .member-school { font-size: 1rem; font-weight: 700; }
-.slide.info .member-info a, .slide.info .contact-links a { font-size: 1.05rem; font-weight: 600; }
+.slide.info .member-info .member-school { font-size: 1rem; font-weight: 500; }
+.slide.info .member-info a, .slide.info .contact-links a { font-size: 1.05rem; font-weight: 400; }
 .slide.info .contact-links .contact-email { font-size: 1.18rem; }
-.slide.info .contact-group-title, .slide.info .founders-title { font-size: 1.08rem; font-weight: 700; }
-.slide.info .site-footer { font-size: .96rem; font-weight: 600; }
+.slide.info .contact-group-title, .slide.info .founders-title { font-size: 1.08rem; font-weight: 500; }
+.slide.info .site-footer { font-size: .96rem; font-weight: 400; }
 
 
 /* Vitrine : Calibri, texte noir et contenu plus large hors accueil. */
@@ -954,3 +956,9 @@ body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-but
 /* Séparateurs de pages : filets blancs fins, sans changer leur longueur. */
 .content-area > .panel::before,
 .mission-vision .vision-section::before { height: 1px; }
+
+/* Typographie noire plus fine, avec une hiérarchie visuelle conservée. */
+.slide.info :is(h2,h3,h4) { font-weight: 600; }
+.slide.info .vision-section .subheading { font-weight: 500; }
+.slide.info .contact-group-title { font-weight: 500; }
+.side-link[aria-current='page'] { font-weight: 600; }

@@ -935,3 +935,17 @@ body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-but
 .slide.info .contact-links .contact-email { font-size: 1.18rem; }
 .slide.info .contact-group-title, .slide.info .founders-title { font-size: 1.08rem; font-weight: 700; }
 .slide.info .site-footer { font-size: .96rem; font-weight: 600; }
+
+
+/* Vitrine : Calibri, texte noir et contenu plus large hors accueil. */
+:root { --divider-color: #fff; }
+.slide.info,
+.slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
+.side-nav .side-link span {
+  color: #111;
+  font-family: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
+}
+/* L’en-tête et le mot-symbole gardent leur police ; les langues restent noires. */
+.content-area { max-width: 1480px; }
+.content-area > .panel, #team { max-width: 1200px; }
+.slide.info .panel-copy { max-width: 100%; }

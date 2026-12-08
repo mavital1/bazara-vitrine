@@ -13,23 +13,23 @@
     <link rel="icon" type="image/svg+xml" href="bazara-b.svg?v=2" />
         <link rel="stylesheet" href="styles.css?v=jaune-creme-vif-1" />
     <style>
-      /* Petite signature BAZARAI en bas à droite de chaque page. */
+      /* Logo d’origine sans yeux et petite signature Afrique à droite des langues. */
       .mission-section { position: relative; }
-      .intro-track::after,
-      .mission-section::after,
-      #vision::after,
-      .content-area > .panel:not(#panel-about)::after {
-        content: "";
-        position: absolute;
-        right: 0;
-        bottom: clamp(14px, 1.6vw, 22px);
-        width: clamp(26px, 2.7vw, 36px);
-        aspect-ratio: 1;
-        background: url("bazarai-icon.webp") center / contain no-repeat;
-        filter: url(#bazara-detail-tint);
-        pointer-events: none;
+      .site-header .logo-toggle img { transform: none; }
+      .site-header .header-right {
+        flex-direction: row;
+        align-items: center;
+        gap: clamp(14px, 1.8vw, 24px);
       }
-      .intro-track::after { right: clamp(24px, 5vw, 74px); }
+      .site-header .header-africa {
+        display: block;
+        width: clamp(23px, 2.1vw, 30px);
+        height: auto;
+        aspect-ratio: 1;
+        flex: 0 0 auto;
+        object-fit: contain;
+        filter: url(#bazara-detail-tint);
+      }
 
       /* Fonds crème des portraits, sans modifier les couleurs sombres des photos. */
       #team .portrait-placeholder {
@@ -110,7 +110,7 @@
           type="button"
           title="Menu BAZARA"
         >
-          <img src="logo-entete-bazara.webp" alt="BAZARA" style="border-radius: 22%;" />
+          <img src="bazara-b.svg?v=2" alt="BAZARA" />
         </button>
         <div class="header-right">
           <nav class="lang-nav" aria-label="Langues">
@@ -148,6 +148,7 @@
               FR
             </button>
           </nav>
+          <img class="header-africa" src="bazarai-icon.webp" alt="" aria-hidden="true" />
         </div>
       </header>
       <div class="drawer-region" id="drawer" data-expanded="false">

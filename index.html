@@ -84,6 +84,71 @@
       @media (max-width: 620px) {
         #team .founder { --portrait-size: 98px; column-gap: 15px; }
       }
+
+      /* Pied de page BAZARA : une signature pleine largeur, responsive. */
+      .bazara-footer {
+        --footer-ink: #602600;
+        background: #ffce42;
+        color: var(--footer-ink);
+        padding: clamp(36px, 5vw, 72px) clamp(22px, 3.6vw, 64px) 25px;
+      }
+      .bazara-footer__links {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.3fr);
+        gap: clamp(22px, 5vw, 80px);
+        align-items: start;
+      }
+      .bazara-footer__group {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        min-width: 0;
+      }
+      .bazara-footer__group h2 {
+        margin: 0 0 6px;
+        font-size: .79rem;
+        line-height: 1.4;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .10em;
+      }
+      .bazara-footer__group a {
+        color: inherit;
+        text-decoration: none;
+        font-size: clamp(.92rem, 1.15vw, 1.08rem);
+        line-height: 1.45;
+        overflow-wrap: anywhere;
+      }
+      .bazara-footer__group a:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .bazara-footer__group .bazara-footer__email { font-weight: 600; }
+      .bazara-footer__brand {
+        display: block;
+        margin: clamp(52px, 7vw, 110px) 0 clamp(20px, 3vw, 44px);
+      }
+      .bazara-footer__brand img {
+        display: block;
+        width: 100%;
+        height: auto;
+        filter: url(#bazara-home-orange);
+      }
+      .bazara-footer__bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+        border-top: 1px solid rgba(96, 38, 0, .35);
+        padding-top: 19px;
+        font-size: .87rem;
+        line-height: 1.45;
+      }
+      @media (max-width: 680px) {
+        .bazara-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 29px 20px; }
+        .bazara-footer__group:last-child { grid-column: 1 / -1; }
+        .bazara-footer__brand { margin-top: 45px; }
+        .bazara-footer__bottom { font-size: .78rem; }
+      }
     </style>
   </head>
   <body>
@@ -284,11 +349,38 @@
                   <a href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer">Kais Bentaybi · LinkedIn</a>
                 </div>
               </div>
-              <footer class="site-footer"><strong>BAZARA</strong><span data-i18n="slogan">Par l’Afrique, pour l’Afrique</span><span>© 2026</span></footer>
             </section>
           </div>
         </section>
       </main>
+      <footer class="bazara-footer">
+        <nav class="bazara-footer__links">
+          <div class="bazara-footer__group">
+            <h2>BAZARA</h2>
+            <a href="#panel-about" data-i18n="mission">Notre mission</a>
+            <a href="#panel-details" data-i18n="details">Notre solution</a>
+            <a href="#panel-categories" data-i18n="categories">Catégories de produits</a>
+          </div>
+          <div class="bazara-footer__group">
+            <h2 data-i18n="application">Application</h2>
+            <a href="#panel-application" data-i18n="app">Version de démonstration</a>
+            <a id="footer-demo" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer" data-i18n="demo">Découvrir la version de démonstration</a>
+            <a href="#team" data-i18n="teamNav">Nous</a>
+          </div>
+          <div class="bazara-footer__group">
+            <h2 data-i18n="contacts">Contacts</h2>
+            <a class="bazara-footer__email" href="mailto:bazar.a.contact@gmail.com">bazar.a.contact@gmail.com</a>
+            <a href="#panel-contacts" data-i18n="contactTeamLabel">Notre équipe sur LinkedIn</a>
+          </div>
+        </nav>
+        <a class="bazara-footer__brand" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer" aria-describedby="footer-demo">
+          <img src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" loading="lazy" decoding="async" />
+        </a>
+        <div class="bazara-footer__bottom">
+          <span>© 2026, BAZARA</span>
+          <span data-i18n="slogan">Par l’Afrique, pour l’Afrique</span>
+        </div>
+      </footer>
       <div class="sr-only" aria-live="polite" id="status"></div>
     </div>
     <script src="script.js?v=kais-cbo-1"></script>

@@ -13,15 +13,23 @@
     <link rel="icon" type="image/svg+xml" href="bazara-b.svg?v=2" />
         <link rel="stylesheet" href="styles.css?v=jaune-creme-vif-1" />
     <style>
-      /* Icône BAZARAI dans l’en-tête, alignée sur les langues. */
-      .lang-nav .header-bazarai-icon {
-        display: block;
-        width: clamp(34px, 3.7vw, 48px);
-        height: clamp(34px, 3.7vw, 48px);
-        flex: 0 0 auto;
-        object-fit: contain;
+      /* Petite signature BAZARAI en bas à droite de chaque page. */
+      .mission-section { position: relative; }
+      .intro-track::after,
+      .mission-section::after,
+      #vision::after,
+      .content-area > .panel:not(#panel-about)::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: clamp(14px, 1.6vw, 22px);
+        width: clamp(26px, 2.7vw, 36px);
+        aspect-ratio: 1;
+        background: url("bazarai-icon.webp") center / contain no-repeat;
         filter: url(#bazara-detail-tint);
+        pointer-events: none;
       }
+      .intro-track::after { right: clamp(24px, 5vw, 74px); }
 
       /* Fonds crème des portraits, sans modifier les couleurs sombres des photos. */
       #team .portrait-placeholder {
@@ -106,7 +114,6 @@
         </button>
         <div class="header-right">
           <nav class="lang-nav" aria-label="Langues">
-            <img class="header-bazarai-icon" src="bazarai-icon.webp" alt="BAZARAI" width="48" height="48" decoding="async" />
             <button
               class="lang-button"
               type="button"

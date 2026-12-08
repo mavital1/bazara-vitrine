@@ -22,6 +22,49 @@
       #team .portrait-placeholder img {
         mix-blend-mode: darken;
       }
+
+      /* Portraits agrandis et blocs de présentation alignés sur leur centre. */
+      #team .founder {
+        --portrait-size: clamp(104px, 11vw, 132px);
+        grid-template-columns: var(--portrait-size) minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        grid-template-areas: "portrait title" "info info";
+        grid-row: auto;
+        column-gap: 22px;
+        row-gap: 14px;
+        align-items: center;
+        align-content: center;
+      }
+      #team .founder .portrait-placeholder {
+        grid-area: portrait;
+        width: var(--portrait-size);
+        height: var(--portrait-size);
+        align-self: center;
+      }
+      #team .founder .member-title,
+      #team .founders > .founder .member-title {
+        grid-area: title;
+        display: block;
+        align-self: center;
+      }
+      #team .founder .member-info {
+        grid-area: info;
+        display: block;
+        padding-top: 0;
+        min-width: 0;
+      }
+      @media (min-width: 1050px) {
+        #team .founder {
+          grid-template-areas: "portrait title" "portrait info";
+          row-gap: 10px;
+        }
+        #team .founder .member-title,
+        #team .founders > .founder .member-title { align-self: end; }
+        #team .founder .member-info { align-self: start; }
+      }
+      @media (max-width: 620px) {
+        #team .founder { --portrait-size: 98px; column-gap: 15px; }
+      }
     </style>
   </head>
   <body>

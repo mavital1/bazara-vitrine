@@ -146,7 +146,7 @@
         display: block;
         width: 100%;
         height: auto;
-        filter: url(#bazara-wordmark-orange);
+        filter: brightness(0) invert(1);
       }
       .bazara-footer__bottom {
         display: flex;
@@ -159,6 +159,10 @@
         font-size: .87rem;
         line-height: 1.45;
       }
+      .bazara-footer__slogan {
+        letter-spacing: .07em;
+        word-spacing: .25em;
+      }
       @media (max-width: 680px) {
         .bazara-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 29px 20px; }
         .bazara-footer__group:last-child { grid-column: 1 / -1; }
@@ -168,7 +172,7 @@
 
       /* Palette des sections éditoriales et du pied de page. */
       :root {
-        --section-cream: #fff6e6;
+        --section-cream: #fff0cf;
         --section-ink: #111;
         --section-heading: var(--brand-orange);
         --section-font: Calibri, Carlito, 'Segoe UI', sans-serif;
@@ -212,7 +216,6 @@
       .bazara-footer a:hover {
         color: var(--section-heading);
       }
-      .bazara-footer__brand img { filter: url(#bazara-wordmark-vermilion); }
     </style>
   </head>
   <body>
@@ -446,7 +449,7 @@
         </a>
         <div class="bazara-footer__bottom">
           <span>© 2026, BAZARA</span>
-          <span data-i18n="slogan">Par l’Afrique, pour l’Afrique</span>
+          <span class="bazara-footer__slogan" data-i18n="slogan">Par l’Afrique, pour l’Afrique</span>
         </div>
       </footer>
       <div class="sr-only" aria-live="polite" id="status"></div>

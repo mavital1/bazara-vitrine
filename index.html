@@ -14,11 +14,11 @@
         <link rel="stylesheet" href="styles.css?v=jaune-creme-vif-1" />
     <style>
       :root {
-        --page-bg: #d81010;
-        --cream-yellow: #ffe478;
-        --ink: var(--cream-yellow);
-        --orange: var(--cream-yellow);
-        --divider-color: var(--cream-yellow);
+        --page-bg: var(--section-cream);
+        --brand-orange: #fa4616;
+        --ink: var(--section-ink);
+        --orange: var(--section-heading);
+        --divider-color: #efc7b5;
       }
       .slide.info,
       .slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
@@ -27,11 +27,11 @@
       .lang-nav .lang-button[aria-pressed='true'],
       .lang-nav .lang-button:hover,
       body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-button {
-        color: var(--cream-yellow);
+        color: var(--section-heading);
       }
       .side-nav .side-link:hover {
-        color: var(--cream-yellow);
-        background: color-mix(in srgb, var(--cream-yellow) 13%, var(--page-bg));
+        color: var(--section-heading);
+        background: color-mix(in srgb, var(--section-heading) 13%, var(--page-bg));
       }
       /* Logo d’origine sans yeux et petite signature Afrique à droite des langues. */
       .mission-section { position: relative; }
@@ -107,7 +107,7 @@
 
       /* Pied de page BAZARA : une signature pleine largeur, responsive. */
       .bazara-footer {
-        --footer-ink: var(--cream-yellow);
+        --footer-ink: var(--section-heading);
         background: var(--page-bg);
         color: var(--footer-ink);
         padding: clamp(36px, 5vw, 72px) clamp(22px, 3.6vw, 64px) 25px;
@@ -150,7 +150,7 @@
         display: block;
         width: 100%;
         height: auto;
-        filter: url(#bazara-wordmark-yellow);
+        filter: url(#bazara-wordmark-orange);
       }
       .bazara-footer__bottom {
         display: flex;
@@ -172,14 +172,14 @@
 
       /* Palette des sections éditoriales et du pied de page. */
       :root {
-        --section-cream: #fff8e9;
+        --section-cream: #fff6e6;
         --section-ink: #111;
-        --section-heading: #bd350f;
+        --section-heading: #ce310d;
         --section-font: Calibri, Carlito, 'Segoe UI', sans-serif;
       }
       .slide.info,
       .bazara-footer,
-      body:has(.side-link[aria-current='page']:not([data-panel='home'])) :is(.site-header, .side-nav) {
+      :is(.site-header, .side-nav) {
         --page-bg: var(--section-cream);
         --ink: var(--section-ink);
         --orange: var(--section-heading);
@@ -189,7 +189,7 @@
         font-family: var(--section-font);
       }
       .slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
-      body:has(.side-link[aria-current='page']:not([data-panel='home'])) :is(.lang-nav .lang-button, .side-nav .side-link span) {
+      :is(.lang-nav .lang-button, .side-nav .side-link span) {
         color: var(--section-ink);
         font-family: var(--section-font);
       }
@@ -198,20 +198,31 @@
         color: var(--section-heading);
       }
       .bazara-footer { --footer-ink: var(--section-ink); }
+      .logo-toggle:focus-visible,
+      .side-link:focus-visible,
+      .lang-button:focus-visible {
+        outline: 2px solid var(--section-heading);
+        outline-offset: 4px;
+      }
+      .side-nav .side-link:hover span,
+      .side-nav .side-link[aria-current='page'] span,
+      .bazara-footer a:hover {
+        color: var(--section-heading);
+      }
       .bazara-footer__brand img { filter: url(#bazara-wordmark-vermilion); }
     </style>
   </head>
   <body>
-    <!-- Teinte commune des quatre illustrations : jaune crème BAZARA.
+    <!-- Teinte commune des quatre illustrations : orange rouge BAZARA.
          La composante bleue conserve les détails blancs et la transparence. -->
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
       <defs>
         <filter id="bazara-detail-tint" color-interpolation-filters="sRGB">
-          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 .105882 0 .894118  0 0 .529412 0 .470588  0 0 0 1 0" />
+          <feColorMatrix type="matrix" values="0 0 .019608 0 .980392  0 0 .725490 0 .274510  0 0 .913725 0 .086275  0 0 0 1 0" />
         </filter>
-        <filter id="bazara-wordmark-yellow" color-interpolation-filters="sRGB">
-          <feFlood style="flood-color: var(--cream-yellow);" result="yellow" />
-          <feComposite in="yellow" in2="SourceAlpha" operator="in" />
+        <filter id="bazara-wordmark-orange" color-interpolation-filters="sRGB">
+          <feFlood style="flood-color: var(--brand-orange);" result="orange" />
+          <feComposite in="orange" in2="SourceAlpha" operator="in" />
         </filter>
         <filter id="bazara-wordmark-vermilion" color-interpolation-filters="sRGB">
           <feFlood style="flood-color: var(--section-heading);" result="vermilion" />
@@ -306,13 +317,13 @@
       </div>
       <main class="stage" id="stage" aria-label="Présentation de BAZARA">
         <div class="intro-track" id="intro-track">
-          <p class="slogan home-slogan" id="slogan" data-i18n="heroSlogan" style="color: var(--cream-yellow);">Par l’Afrique pour l’Afrique</p>
+          <p class="slogan home-slogan" id="slogan" data-i18n="heroSlogan" style="color: var(--section-heading);">Par l’Afrique pour l’Afrique</p>
           <section class="slide intro" data-slide="0" aria-label="BAZARA">
             <div class="intro-lockup">
               <h1 class="hero-title">
-                <img class="hero-wordmark" style="filter: url(#bazara-wordmark-yellow);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
+                <img class="hero-wordmark" style="filter: url(#bazara-wordmark-orange);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
               </h1>
-              <p class="hero-tagline" data-i18n="heroTagline" style="color: var(--cream-yellow);">Le marché unifié de Madagascar</p>
+              <p class="hero-tagline" data-i18n="heroTagline" style="color: var(--section-heading);">Le marché unifié de Madagascar</p>
             </div>
           </section>
         </div>

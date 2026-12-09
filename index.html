@@ -169,6 +169,36 @@
         .bazara-footer__brand { margin-top: 45px; }
         .bazara-footer__bottom { font-size: .78rem; }
       }
+
+      /* Palette des sections éditoriales et du pied de page. */
+      :root {
+        --section-cream: #fff8e9;
+        --section-ink: #111;
+        --section-heading: #bd350f;
+        --section-font: Calibri, Carlito, 'Segoe UI', sans-serif;
+      }
+      .slide.info,
+      .bazara-footer,
+      body:has(.side-link[aria-current='page']:not([data-panel='home'])) :is(.site-header, .side-nav) {
+        --page-bg: var(--section-cream);
+        --ink: var(--section-ink);
+        --orange: var(--section-heading);
+        --divider-color: #e8d8bc;
+        background: var(--page-bg);
+        color: var(--section-ink);
+        font-family: var(--section-font);
+      }
+      .slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
+      body:has(.side-link[aria-current='page']:not([data-panel='home'])) :is(.lang-nav .lang-button, .side-nav .side-link span) {
+        color: var(--section-ink);
+        font-family: var(--section-font);
+      }
+      .slide.info :is(h1, h2, h3, h4, h5, h6, dt),
+      .bazara-footer__group h2 {
+        color: var(--section-heading);
+      }
+      .bazara-footer { --footer-ink: var(--section-ink); }
+      .bazara-footer__brand img { filter: url(#bazara-wordmark-vermilion); }
     </style>
   </head>
   <body>
@@ -182,6 +212,10 @@
         <filter id="bazara-wordmark-yellow" color-interpolation-filters="sRGB">
           <feFlood style="flood-color: var(--cream-yellow);" result="yellow" />
           <feComposite in="yellow" in2="SourceAlpha" operator="in" />
+        </filter>
+        <filter id="bazara-wordmark-vermilion" color-interpolation-filters="sRGB">
+          <feFlood style="flood-color: var(--section-heading);" result="vermilion" />
+          <feComposite in="vermilion" in2="SourceAlpha" operator="in" />
         </filter>
       </defs>
     </svg>

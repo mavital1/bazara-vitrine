@@ -22,11 +22,7 @@
       }
       .slide.info,
       .slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
-      .side-nav .side-link span,
-      .lang-nav .lang-button,
-      .lang-nav .lang-button[aria-pressed='true'],
-      .lang-nav .lang-button:hover,
-      body:has(.side-link[data-panel='home'][aria-current='page']) .lang-nav .lang-button {
+      .side-nav .side-link span {
         color: var(--section-heading);
       }
       .side-nav .side-link:hover {
@@ -196,6 +192,13 @@
       .slide.info :is(h1, h2, h3, h4, h5, h6, dt),
       .bazara-footer__group h2 {
         color: var(--brand-orange);
+      }
+      header.site-header .lang-nav .lang-button {
+        color: var(--section-ink);
+      }
+      header.site-header .lang-nav .lang-button[aria-pressed='true'] {
+        color: var(--brand-orange);
+        font-weight: 700;
       }
       .bazara-footer { --footer-ink: var(--section-ink); }
       .logo-toggle:focus-visible,

@@ -154,26 +154,25 @@
         filter: brightness(0) invert(1);
       }
       .bazara-footer__bottom {
-        color: #fff;
         display: flex;
         justify-content: space-between;
         align-items: baseline;
         flex-wrap: wrap;
-        gap: 18px 36px;
+        gap: 12px 24px;
         border-top: 1px solid var(--divider-color);
-        padding-top: clamp(24px, 3vw, 44px);
-        font-size: clamp(1rem, 1.45vw, 1.3rem);
-        letter-spacing: .04em;
+        padding-top: 19px;
+        font-size: .87rem;
         line-height: 1.45;
       }
       .bazara-footer__slogan {
         letter-spacing: .07em;
-        word-spacing: .4em;
+        word-spacing: .25em;
       }
       @media (max-width: 680px) {
         .bazara-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 29px 20px; }
         .bazara-footer__group:last-child { grid-column: 1 / -1; }
         .bazara-footer__brand { margin-top: 45px; }
+        .bazara-footer__bottom { font-size: .78rem; }
       }
 
       /* Palette des sections éditoriales et du pied de page. */

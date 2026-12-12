@@ -234,9 +234,12 @@
         <filter id="bazara-detail-tint" color-interpolation-filters="sRGB">
           <feColorMatrix type="matrix" values="0 0 .019608 0 .980392  0 0 .725490 0 .274510  0 0 .913725 0 .086275  0 0 0 1 0" />
         </filter>
-        <filter id="bazara-wordmark-orange" color-interpolation-filters="sRGB">
+        <!-- La limite à 26 % passe dans l’espace entre le B et le A. -->
+        <filter id="bazara-wordmark-home" x="0" y="0" width="1" height="1" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
           <feFlood style="flood-color: var(--brand-orange);" result="orange" />
-          <feComposite in="orange" in2="SourceAlpha" operator="in" />
+          <feFlood x=".26" y="0" width=".74" height="1" flood-color="white" result="white" />
+          <feComposite in="white" in2="orange" operator="over" result="palette" />
+          <feComposite in="palette" in2="SourceAlpha" operator="in" />
         </filter>
         <filter id="bazara-wordmark-vermilion" color-interpolation-filters="sRGB">
           <feFlood style="flood-color: var(--section-heading);" result="vermilion" />
@@ -335,7 +338,7 @@
           <section class="slide intro" data-slide="0" aria-label="BAZARA">
             <div class="intro-lockup">
               <h1 class="hero-title">
-                <img class="hero-wordmark" style="filter: url(#bazara-wordmark-orange);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
+                <img class="hero-wordmark" style="filter: url(#bazara-wordmark-home);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
               </h1>
               <p class="hero-tagline" data-i18n="heroTagline" style="color: var(--section-heading);">Le marché unifié de Madagascar</p>
             </div>

@@ -11,11 +11,11 @@
     />
     <title>BAZARA — Par l’Afrique, pour l’Afrique</title>
     <link rel="icon" type="image/svg+xml" href="bazara-b.svg?v=2" />
-        <link rel="stylesheet" href="styles.css?v=texte-brun-1" />
+        <link rel="stylesheet" href="styles.css?v=palette-restauree-1" />
     <style>
       :root {
         --page-bg: var(--section-cream);
-        --brand-red: #f20d18;
+        --brand-orange: #fa4616;
         --ink: var(--section-ink);
         --orange: var(--section-heading);
       }
@@ -194,8 +194,8 @@
       /* Palette des sections éditoriales et du pied de page. */
       :root {
         --section-cream: #fff0cf;
-        --section-ink: #a63d04;
-        --section-heading: var(--brand-red);
+        --section-ink: #111;
+        --section-heading: var(--brand-orange);
         --section-font: Calibri, Carlito, 'Segoe UI', sans-serif;
       }
       .slide.info,
@@ -215,13 +215,13 @@
       }
       .slide.info :is(h1, h2, h3, h4, h5, h6, dt),
       .bazara-footer__group h2 {
-        color: var(--brand-red);
+        color: var(--brand-orange);
       }
       #presentation .site-header .lang-nav .lang-button {
         color: var(--section-ink);
       }
       #presentation .site-header .lang-nav .lang-button[aria-pressed='true'] {
-        color: var(--brand-red);
+        color: var(--brand-orange);
         font-weight: 700;
       }
       .bazara-footer { --footer-ink: var(--section-ink); }
@@ -237,18 +237,17 @@
         color: var(--section-heading);
       }
       #team .founders-title {
-        color: var(--brand-red);
+        color: var(--brand-orange);
         font-size: 1.24rem;
       }
       #panel-categories .detail-row > dt {
         position: relative;
       }
       #panel-categories .detail-row > dt > span {
-        color: var(--brand-red);
+        color: var(--brand-orange);
         font-size: 1.12em;
       }
       #panel-categories .category-icon {
-        color: var(--brand-red);
         inset: 50% auto auto -49px;
         transform: translateY(-50%);
       }
@@ -277,10 +276,10 @@
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
       <defs>
         <filter id="bazara-detail-tint" color-interpolation-filters="sRGB">
-          <feColorMatrix type="matrix" values="0 0 .050980 0 .949020  0 0 .949020 0 .050980  0 0 .905882 0 .094118  0 0 0 1 0" />
+          <feColorMatrix type="matrix" values="0 0 .019608 0 .980392  0 0 .725490 0 .274510  0 0 .913725 0 .086275  0 0 0 1 0" />
         </filter>
         <filter id="bazara-wordmark-orange" color-interpolation-filters="sRGB">
-          <feFlood style="flood-color: var(--brand-red);" result="orange" />
+          <feFlood style="flood-color: var(--brand-orange);" result="orange" />
           <feComposite in="orange" in2="SourceAlpha" operator="in" />
         </filter>
         <filter id="bazara-wordmark-vermilion" color-interpolation-filters="sRGB">

@@ -107,6 +107,18 @@
         color: var(--footer-ink);
         padding: clamp(36px, 5vw, 72px) clamp(22px, 3.6vw, 64px) 25px;
       }
+      .bazara-footer { position: relative; }
+      .bazara-footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: var(--page-divider-width);
+        height: 1px;
+        transform: translateX(-50%);
+        background: var(--divider-color);
+        pointer-events: none;
+      }
       .bazara-footer__links {
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.3fr);

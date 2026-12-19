@@ -43,11 +43,9 @@
 #panel-details .feature--reverse { grid-template-columns: minmax(190px, 250px) minmax(0, 1fr); }
 #panel-details .feature--reverse > .feature-media { order: -1; }
 #panel-details .feature-media { display: grid; justify-items: center; }
-#panel-details .feature-text { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: clamp(18px, 4vw, 48px); align-content: start; }
-#panel-details .feature-text > * { grid-column: 1 / -1; }
-#panel-details .feature-text > h3,
-#panel-details .feature-text > h3 + p { grid-column: 1; }
-#panel-details .feature-icon { display: block; grid-column: 2; grid-row: 1 / span 2; align-self: center; width: 58px; height: 58px; object-fit: contain; filter: url(#bazara-detail-tint); }
+#panel-details .feature-text { --feature-icon: clamp(84px, 9vw, 124px); display: grid; grid-template-columns: minmax(0, 42rem) minmax(var(--feature-icon), 1fr); column-gap: clamp(20px, 4vw, 56px); align-content: start; }
+#panel-details .feature-text > * { grid-column: 1; }
+#panel-details .feature-icon { display: block; grid-column: 2; grid-row: 1 / span 8; align-self: center; justify-self: center; width: var(--feature-icon); height: var(--feature-icon); object-fit: contain; filter: url(#bazara-detail-tint); }
 #panel-details .feature h3 { margin: 0 0 10px; font-size: clamp(1.55rem, 2.6vw, 2.05rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
 #panel-details .feature-text > p { max-width: 34em; margin: 0; font-size: clamp(1.1rem, 1.4vw, 1.22rem); line-height: 1.55; }
 #panel-details .steps { display: grid; gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; }
@@ -80,6 +78,13 @@
 @keyframes ai-scan {
   from { transform: translateY(-34%); }
   to { transform: translateY(232%); }
+}
+@media (max-width: 560px) {
+  #panel-details .feature-text { --feature-icon: 64px; grid-template-columns: minmax(0, 1fr) var(--feature-icon); }
+  #panel-details .feature-text > * { grid-column: 1 / -1; }
+  #panel-details .feature-text > h3,
+  #panel-details .feature-text > h3 + p { grid-column: 1; }
+  #panel-details .feature-icon { grid-column: 2; grid-row: 1 / span 2; }
 }
 @media (max-width: 760px) {
   #panel-details .feature,

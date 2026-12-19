@@ -1,5 +1,7 @@
 const translations = {
   "fr": {
+    "heroDiscover": "Découvrir BAZARA",
+    "heroPreview": "Aperçu de l’application",
     "slogan": "Par l’Afrique, pour l’Afrique",
     "heroSlogan": "Par l’Afrique pour l’Afrique",
     "heroTagline": "Le marché unifié de Madagascar",
@@ -89,6 +91,8 @@ const translations = {
     "associateTitle": "Associé stratégique"
   },
   "en": {
+    "heroDiscover": "Discover BAZARA",
+    "heroPreview": "App preview",
     "slogan": "By Africa, for Africa",
     "heroSlogan": "By Africa, for Africa",
     "heroTagline": "Madagascar’s unified marketplace",
@@ -178,6 +182,8 @@ const translations = {
     "associateTitle": "Strategic associate"
   },
   "mg": {
+    "heroDiscover": "Fantaro ny BAZARA",
+    "heroPreview": "Topimaso amin’ny rindranasa",
     "slogan": "Ataon’i Afrika, ho an’i Afrika",
     "heroSlogan": "Ataon’i Afrika, ho an’i Afrika",
     "heroTagline": "Ny tsena iraisana eto Madagasikara",
@@ -272,7 +278,9 @@ const tabs = [...document.querySelectorAll('[data-panel]')];
 const drawer = document.getElementById('drawer');
 const sidebar = document.getElementById('sidebar');
 const menuToggle = document.getElementById('menuToggle');
-const intro = document.querySelector('.intro');
+const heroDiscover = document.getElementById('heroDiscover');
+const heroPreview = document.getElementById('hero-preview');
+const heroPreviewTitle = document.getElementById('hero-preview-title');
 const header = document.querySelector('.site-header');
 const pageTargets = {
   about: document.getElementById('panel-about'),
@@ -292,6 +300,7 @@ function tr(key) {
 }
 function updateLabels() {
   menuToggle.setAttribute('aria-label', tr('menu'));
+  heroDiscover?.setAttribute('aria-label', tr('heroDiscover'));
   const label =
     current === 0
       ? 'BAZARA'
@@ -356,9 +365,13 @@ document.addEventListener('pointerdown', (e) => {
   if (!drawer.contains(e.target) && !menuToggle.contains(e.target)) closeMenu();
 });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
+  if (e.key === 'Escape' && (pointerHover || pinned)) {
     closeMenu();
     menuToggle.focus();
+  } else if (e.key === 'Escape' && heroPreview && !heroPreview.hidden) {
+    heroPreview.hidden = true;
+    heroDiscover.setAttribute('aria-expanded', 'false');
+    heroDiscover.focus();
   }
 });
 function activate(name) {
@@ -404,10 +417,14 @@ function goToPage(name) {
   else pageTargets[name]?.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
 }
 tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.panel)));
-intro.addEventListener('click', (e) => {
-  if (e.target.closest('a, .hero-title')) return;
-  if (window.getSelection()?.toString()) return;
-  goToPage('about');
+heroDiscover?.addEventListener('click', () => {
+  const opening = heroPreview.hidden;
+  heroPreview.hidden = !opening;
+  heroDiscover.setAttribute('aria-expanded', String(opening));
+  if (opening) {
+    heroPreviewTitle.focus({ preventScroll: true });
+    heroPreview.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
+  }
 });
 try {
   const saved = localStorage.getItem('bazara-language');

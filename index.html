@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex,nofollow" />
-    <meta name="theme-color" content="#fbe5ae" />
+    <meta name="theme-color" content="#fff0cf" />
     <meta
       name="description"
       content="BAZARA — Par l’Afrique, pour l’Afrique — Centraliser le commerce en ligne à Madagascar."
@@ -269,7 +269,7 @@
       :root:lang(en) #team .associate-title > [lang="en"],
       :root:lang(mg) #team .associate-title > [lang="mg"] { display: inline; }
     </style>
-    <link rel="stylesheet" href="sections.css?v=refonte-4" />
+    <link rel="stylesheet" href="sections.css?v=mobile-20261219" />
   </head>
   <body>
     <!-- Teinte commune des quatre illustrations : orange rouge BAZARA.
@@ -302,6 +302,7 @@
         >
           <img src="bazara-b.svg?v=2" alt="BAZARA" />
         </button>
+        <img class="mobile-header-brand" src="bazara-b.svg?v=2" alt="" width="40" height="40" />
         <div class="header-right">
           <nav class="lang-nav" aria-label="Langues">
             <button
@@ -381,9 +382,14 @@
             <div class="intro-lockup">
               <h1 class="hero-title">
                 <img class="hero-wordmark" style="filter: url(#bazara-wordmark-orange);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
+                <button class="hero-discover" id="heroDiscover" type="button" aria-controls="hero-preview" aria-expanded="false" aria-label="Découvrir BAZARA"></button>
               </h1>
               <p class="hero-tagline" data-i18n="heroTagline" style="color: var(--section-heading);">Le marché unifié de Madagascar</p>
             </div>
+          </section>
+          <section class="hero-preview" id="hero-preview" aria-labelledby="hero-preview-title" hidden>
+            <h2 id="hero-preview-title" data-i18n="heroPreview" tabindex="-1">Aperçu de l’application</h2>
+            <img class="hero-preview-image" src="app-marche.webp" alt="Écran Marché de l’application BAZARA" width="480" height="566" loading="lazy" decoding="async" />
           </section>
         </div>
         <section class="slide info" data-slide="2" aria-label="Site BAZARA">
@@ -462,7 +468,7 @@
                     <p data-i18n="feat1Copy">Publiez une annonce en quelques photos, discutez avec le vendeur et proposez votre prix, comme au marché.</p>
                   </div>
                   <div class="feature-media">
-                    <figure class="phone"><img src="app-marche.webp" alt="Écran Marché de l’application BAZARA" width="488" height="1058" loading="lazy" decoding="async" /></figure>
+                    <figure class="phone"><img src="app-marche.webp" alt="Écran Marché de l’application BAZARA" width="480" height="566" loading="lazy" decoding="async" /></figure>
                   </div>
                 </article>
                 <article class="feature feature--reverse" id="feat-protection">
@@ -539,7 +545,7 @@
               <p class="panel-copy" data-i18n="appIntro">Un aperçu de BAZARA, écran par écran.</p>
               <div class="screens">
                 <div class="screens-track" id="screensTrack" tabindex="0" role="region" aria-label="Captures de l’application">
-                  <figure class="screen"><div class="phone"><img src="app-marche.webp" alt="Écran Marché" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMarket">Marché</figcaption></figure>
+                  <figure class="screen"><div class="phone"><img src="app-marche.webp" alt="Écran Marché" width="480" height="566" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMarket">Marché</figcaption></figure>
                   <figure class="screen"><div class="phone"><img src="app-annonce.webp" alt="Fiche produit" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrListing">Fiche produit</figcaption></figure>
                   <figure class="screen"><div class="phone"><img src="app-suivi.webp" alt="Écran Suivi" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrFollow">Suivi</figcaption></figure>
                   <figure class="screen"><div class="phone"><img src="app-messages.webp" alt="Écran Messages" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMessages">Messages</figcaption></figure>
@@ -656,6 +662,6 @@
       </footer>
       <div class="sr-only" aria-live="polite" id="status"></div>
     </div>
-    <script src="script.js?v=refonte-1"></script>
+    <script src="script.js?v=mobile-20261219"></script>
   </body>
 </html>

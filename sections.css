@@ -128,20 +128,20 @@
 #panel-application .screens-nav button { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--card-line); border-radius: 50%; background: var(--card-bg); color: var(--brand-orange); font-size: 1.3rem; transition: background 0.2s, color 0.2s, opacity 0.2s; }
 #panel-application .screens-nav button:hover:not(:disabled) { background: var(--brand-orange); color: #fff; }
 #panel-application .screens-nav button:disabled { opacity: 0.35; cursor: default; }
-#panel-application .app-actions { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin-top: clamp(26px, 4vw, 44px); padding: clamp(22px, 3vw, 34px); border: 1px solid var(--card-line); border-radius: var(--card-radius); background: var(--card-bg); }
+#panel-application .app-actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 2.4vw, 28px); align-items: stretch; margin-top: clamp(26px, 4vw, 44px); }
 #panel-application .demo-button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 22px 34px; border-radius: 999px; background: var(--brand-orange); box-shadow: 0 14px 30px rgba(250, 70, 22, 0.3); color: #fff; font-size: clamp(1.2rem, 1.8vw, 1.45rem); font-weight: 700; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; }
 #panel-application .demo-button span { color: #fff; }
 #panel-application .demo-button:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(250, 70, 22, 0.38); }
-#panel-application .launch-form { padding: 0; border: 0; background: none; }
+#panel-application .demo-card, #panel-application .launch-form { padding: clamp(22px, 3vw, 34px); border: 1px solid var(--card-line); border-radius: var(--card-radius); background: var(--card-bg); } #panel-application .demo-card { display: flex; align-items: center; justify-content: center; }
 #panel-application .launch-form h3 { margin: 0 0 4px; font-size: 1.28rem; font-weight: 700; }
 #panel-application .launch-form p { margin: 0; font-size: 1.02rem; line-height: 1.45; }
-#panel-application .launch-row { display: flex; align-items: center; gap: 6px; margin-top: 14px; padding: 5px; border: 1px solid var(--card-line); border-radius: 999px; background: #fff; }
+#panel-application .launch-row { display: flex; align-items: center; gap: 6px; margin-top: 14px; padding: 5px; border: 1px solid rgba(230, 79, 122, 0.4); border-radius: 999px; background: #fff; }
 #panel-application .launch-row input { flex: 1 1 auto; min-width: 0; padding: 10px 14px; border: 0; border-radius: 999px; background: transparent; color: #111; font: inherit; font-size: 1.04rem; }
 #panel-application .launch-row input:focus { outline: none; } #panel-application .launch-row:focus-within { outline: 2px solid var(--brand-orange); outline-offset: 2px; }
 #panel-application .launch-row:has(input[aria-invalid='true']) { border-color: #c0261a; }
-#panel-application .launch-row button { flex: 0 0 auto; padding: 12px 24px; border-radius: 999px; background: #d19ba2; color: #fff; font-size: 1.04rem; font-weight: 700; transition: background 0.2s; } #panel-application .launch-row button:hover { background: #c4848d; }
+#panel-application .launch-row button { flex: 0 0 auto; padding: 12px 24px; border-radius: 999px; background: #e64f7a; color: #fff; font-size: 1.04rem; font-weight: 700; transition: background 0.2s; } #panel-application .launch-row button:hover { background: #d03d68; }
 #panel-application .launch-form .launch-note { margin-top: 10px; color: #6a5f55; font-size: 0.92rem; }
-@media (max-width: 860px) {
+@media (max-width: 1180px) {
   #panel-application .app-actions { grid-template-columns: minmax(0, 1fr); }
 }
 

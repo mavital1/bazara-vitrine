@@ -178,7 +178,7 @@
 }
 
 /* Sans capture disponible, la fonctionnalité occupe toute la largeur. */
-#panel-details .feature:has(> .feature-media[hidden]) { grid-template-columns: minmax(0, 1fr); }
+#panel-details .feature:has(> .feature-media[hidden]), #panel-details .feature:not(:has(> .feature-media)) { grid-template-columns: minmax(0, 1fr); }
 
 /* Le « B » du mot-symbole révèle l’aperçu directement sur l’accueil. */
 .intro { cursor: default; }

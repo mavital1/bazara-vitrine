@@ -58,14 +58,15 @@
 #panel-details .chips li { padding: 8px 15px; border: 1px solid var(--card-line); border-radius: 999px; background: #fff; font-size: 1rem; font-weight: 600; }
 
 /* BAZARAI interactif : trois étapes, lecture automatique sur demande. */
-#panel-details .ai-steps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+#panel-details .ai-steps { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 22px; }
 #panel-details .ai-step { display: inline-flex; align-items: center; gap: 9px; padding: 8px 16px 8px 8px; border: 1px solid var(--card-line); border-radius: 999px; background: #fff; color: #111; font-size: 1.02rem; font-weight: 600; transition: background 0.2s, color 0.2s, border-color 0.2s; }
 #panel-details .ai-step i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: color-mix(in srgb, var(--brand-orange) 14%, #fff); color: var(--brand-orange); font-size: 0.92rem; font-style: normal; }
 #panel-details .ai-step[aria-pressed='true'] { border-color: var(--brand-orange); background: var(--brand-orange); }
 #panel-details .ai-step[aria-pressed='true'] span { color: #fff; }
 #panel-details .ai-step[aria-pressed='true'] i { background: #fff; }
 #panel-details .feature-text > .ai-caption { min-height: 3.1em; margin-top: 16px; font-size: 1.08rem; }
-#panel-details .ai-play { justify-self: start; margin-top: 6px; padding: 13px 22px; border-radius: 999px; background: #111; color: #fff; font-size: 1.02rem; font-weight: 700; }
+#panel-details .ai-play { margin-left: auto; padding: 13px 22px; border-radius: 999px; background: #e64f7a; color: #fff; font-size: 1.02rem; font-weight: 700; transition: background 0.2s; }
+#panel-details .ai-play:hover:not(:disabled) { background: #cf3f69; }
 #panel-details .ai-play span { color: #fff; }
 #panel-details .ai-play:disabled { opacity: 0.55; cursor: default; }
 .phone--ai .ai-screen { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: 0; transition: opacity 0.45s ease; }

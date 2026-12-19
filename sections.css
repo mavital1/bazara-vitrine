@@ -43,7 +43,11 @@
 #panel-details .feature--reverse { grid-template-columns: minmax(190px, 250px) minmax(0, 1fr); }
 #panel-details .feature--reverse > .feature-media { order: -1; }
 #panel-details .feature-media { display: grid; justify-items: center; }
-#panel-details .feature-icon { display: block; width: 58px; height: 58px; margin-bottom: 14px; object-fit: contain; filter: url(#bazara-detail-tint); }
+#panel-details .feature-text { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: clamp(18px, 4vw, 48px); align-content: start; }
+#panel-details .feature-text > * { grid-column: 1 / -1; }
+#panel-details .feature-text > h3,
+#panel-details .feature-text > h3 + p { grid-column: 1; }
+#panel-details .feature-icon { display: block; grid-column: 2; grid-row: 1 / span 2; align-self: center; width: 58px; height: 58px; object-fit: contain; filter: url(#bazara-detail-tint); }
 #panel-details .feature h3 { margin: 0 0 10px; font-size: clamp(1.55rem, 2.6vw, 2.05rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
 #panel-details .feature-text > p { max-width: 34em; margin: 0; font-size: clamp(1.1rem, 1.4vw, 1.22rem); line-height: 1.55; }
 #panel-details .steps { display: grid; gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; }
@@ -63,7 +67,7 @@
 #panel-details .ai-step[aria-pressed='true'] span { color: #fff; }
 #panel-details .ai-step[aria-pressed='true'] i { background: #fff; }
 #panel-details .feature-text > .ai-caption { min-height: 3.1em; margin-top: 16px; font-size: 1.08rem; }
-#panel-details .ai-play { margin-top: 6px; padding: 13px 22px; border-radius: 999px; background: #111; color: #fff; font-size: 1.02rem; font-weight: 700; }
+#panel-details .ai-play { justify-self: start; margin-top: 6px; padding: 13px 22px; border-radius: 999px; background: #111; color: #fff; font-size: 1.02rem; font-weight: 700; }
 #panel-details .ai-play span { color: #fff; }
 #panel-details .ai-play:disabled { opacity: 0.55; cursor: default; }
 .phone--ai .ai-screen { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: 0; transition: opacity 0.45s ease; }

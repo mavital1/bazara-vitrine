@@ -9,7 +9,7 @@
 #vision .subheading { margin-bottom: clamp(24px, 3vw, 36px); }
 #vision .vision-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
 #vision .ambitions { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
-#vision .ambition { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 16px; align-items: start; padding: 20px 22px; border: 1px solid var(--card-line); border-radius: var(--card-radius); background: var(--card-bg); }
+#vision .ambition { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 14px; align-items: start; padding: 20px 22px; border: 1px solid var(--card-line); border-radius: var(--card-radius); background: var(--card-bg); }
 #vision .ambition-num { padding-top: 2px; color: var(--brand-orange); font-size: 1.55rem; font-weight: 700; line-height: 1; }
 #vision .ambition h4 { margin: 0 0 5px; font-size: clamp(1.2rem, 1.7vw, 1.38rem); font-weight: 700; line-height: 1.2; }
 #vision .ambition p { margin: 0; font-size: clamp(1.02rem, 1.3vw, 1.12rem); line-height: 1.5; }
@@ -65,9 +65,10 @@
 #panel-details .ai-step[aria-pressed='true'] span { color: #fff; }
 #panel-details .ai-step[aria-pressed='true'] i { background: #fff; }
 #panel-details .feature-text > .ai-caption { min-height: 3.1em; margin-top: 16px; font-size: 1.08rem; }
-#panel-details .ai-play { margin-left: auto; padding: 13px 22px; border-radius: 999px; background: #e64f7a; color: #fff; font-size: 1.02rem; font-weight: 700; transition: background 0.2s; }
-#panel-details .ai-play:hover:not(:disabled) { background: #cf3f69; }
-#panel-details .ai-play span { color: #fff; }
+#panel-details .ai-play { margin-left: auto; padding: 11px 22px; border: 2px solid #e64f7a; border-radius: 999px; background: #fff; color: #e64f7a; font-size: 1.02rem; font-weight: 700; transition: background 0.2s, color 0.2s; }
+#panel-details .ai-play:hover:not(:disabled) { background: #e64f7a; }
+#panel-details .ai-play:hover:not(:disabled) span { color: #fff; }
+#panel-details .ai-play span { color: #e64f7a; }
 #panel-details .ai-play:disabled { opacity: 0.55; cursor: default; }
 .phone--ai .ai-screen { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: 0; transition: opacity 0.45s ease; }
 .phone--ai .ai-screen.is-active { opacity: 1; }
@@ -127,11 +128,11 @@
 #panel-application .screens-nav button { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--card-line); border-radius: 50%; background: var(--card-bg); color: var(--brand-orange); font-size: 1.3rem; transition: background 0.2s, color 0.2s, opacity 0.2s; }
 #panel-application .screens-nav button:hover:not(:disabled) { background: var(--brand-orange); color: #fff; }
 #panel-application .screens-nav button:disabled { opacity: 0.35; cursor: default; }
-#panel-application .app-actions { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin-top: clamp(26px, 4vw, 44px); }
+#panel-application .app-actions { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin-top: clamp(26px, 4vw, 44px); padding: clamp(22px, 3vw, 34px); border: 1px solid var(--card-line); border-radius: var(--card-radius); background: var(--card-bg); }
 #panel-application .demo-button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 22px 34px; border-radius: 999px; background: var(--brand-orange); box-shadow: 0 14px 30px rgba(250, 70, 22, 0.3); color: #fff; font-size: clamp(1.2rem, 1.8vw, 1.45rem); font-weight: 700; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; }
 #panel-application .demo-button span { color: #fff; }
 #panel-application .demo-button:hover { transform: translateY(-2px); box-shadow: 0 18px 36px rgba(250, 70, 22, 0.38); }
-#panel-application .launch-form { padding: 22px 24px; border: 1px solid var(--card-line); border-radius: var(--card-radius); background: var(--card-bg); }
+#panel-application .launch-form { padding: 0; border: 0; background: none; }
 #panel-application .launch-form h3 { margin: 0 0 4px; font-size: 1.28rem; font-weight: 700; }
 #panel-application .launch-form p { margin: 0; font-size: 1.02rem; line-height: 1.45; }
 #panel-application .launch-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }

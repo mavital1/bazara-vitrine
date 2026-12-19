@@ -269,6 +269,7 @@
       :root:lang(en) #team .associate-title > [lang="en"],
       :root:lang(mg) #team .associate-title > [lang="mg"] { display: inline; }
     </style>
+    <link rel="stylesheet" href="sections.css?v=refonte-1" />
   </head>
   <body>
     <!-- Teinte commune des quatre illustrations : orange rouge BAZARA.
@@ -392,76 +393,219 @@
               <div class="mission-vision">
                 <header class="about-lead mission-section">
                   <h2 id="about-title" data-i18n="mission">Notre mission</h2>
-                  <p class="panel-copy" data-i18n="missionCopy">L’économie africaine a longtemps été dominée par de grandes entreprises internationales, laissant souvent de côté les petits acteurs du commerce local. BAZARA se concentre précisément sur cette partie de la population en lui donnant la possibilité d’interagir au sein d’un marché qui lui est dédié.</p>
+                  <p class="panel-copy" data-i18n="missionCopy">Les petits commerçants africains restent souvent à l’écart d’une économie dominée par les grandes entreprises internationales. BAZARA leur offre un marché en ligne qui leur est dédié.</p>
                   <p class="panel-copy" data-i18n="whatWeDoCopy">Nous facilitons le commerce en ligne entre particuliers et petits commerçants à Madagascar.</p>
                 </header>
                 <section class="vision-section" id="vision" aria-labelledby="vision-title">
                   <h3 id="vision-title" data-i18n="vision">Notre vision</h3>
-                  <h4 class="subheading" data-i18n="visionTitle">Un marché malgache unifié</h4>
-                  <p class="panel-copy" data-i18n="vision1">Nous ambitionnons de réunir un grand nombre de petits commerçants et de particuliers, déjà présents sur les réseaux sociaux, mais qui restent insuffisamment mis en avant.</p>
-                  <p class="panel-copy" data-i18n="vision3">Les particuliers comme les petits commerçants pourront rejoindre la plateforme pour y proposer leurs produits, contribuant ainsi à la construction d’un marché unifié, représentatif de la richesse et de la diversité du commerce malgache.</p>
-                  <p class="panel-copy" data-i18n="vision4">Notre ambition est de commencer à Madagascar, puis de nous étendre progressivement aux pays africains voisins et, à terme, de faciliter les échanges commerciaux entre les nations africaines.</p>
-                  <p class="panel-copy" data-i18n="vision5">BAZARA est une plateforme de centralisation du commerce local, avec pour ambition de contribuer à la construction d’un marché africain unifié, pensé pour les acteurs locaux.</p>
+                  <p class="subheading" data-i18n="visionTitle">Commencer à Madagascar, puis relier les marchés africains.</p>
+                  <div class="vision-layout">
+                    <ol class="ambitions">
+                      <li class="ambition">
+                        <span class="ambition-num" aria-hidden="true">01</span>
+                        <div>
+                          <h4 data-i18n="amb1">Commerce local</h4>
+                          <p data-i18n="amb1Copy">Donner de la visibilité aux particuliers et aux petits commerçants déjà actifs sur les réseaux sociaux.</p>
+                        </div>
+                      </li>
+                      <li class="ambition">
+                        <span class="ambition-num" aria-hidden="true">02</span>
+                        <div>
+                          <h4 data-i18n="amb2">Marché unifié</h4>
+                          <p data-i18n="amb2Copy">Réunir l’offre malgache sur une seule plateforme, à l’image de la diversité du commerce local.</p>
+                        </div>
+                      </li>
+                      <li class="ambition">
+                        <span class="ambition-num" aria-hidden="true">03</span>
+                        <div>
+                          <h4 data-i18n="amb3">Expansion africaine</h4>
+                          <p data-i18n="amb3Copy">S’étendre aux pays voisins, puis faciliter les échanges entre les nations africaines.</p>
+                        </div>
+                      </li>
+                    </ol>
+                    <figure class="vision-map">
+                      <svg viewBox="688 735 254 215" role="img" aria-labelledby="map-caption" focusable="false">
+                        <path class="map-africa" d="M783 755 L758 758 L745 762 L738 760 L732 770 L723 777 L718 788 L714 803 L717 813 L713 819 L723 829 L732 835 L744 837 L758 833 L768 836 L775 841 L782 841 L780 854 L786 863 L792 877 L787 893 L793 906 L799 923 L804 937 L820 936 L834 927 L839 920 L846 914 L847 902 L860 890 L856 873 L862 859 L874 846 L883 832 L887 820 L881 820 L876 830 L867 825 L863 815 L855 808 L849 793 L842 783 L845 773 L837 770 L823 771 L810 767 L808 774 L794 770 L786 764 Z" />
+                        <path class="map-route" d="M869 890 Q 856 872 836 884" />
+                        <path class="map-route" d="M873 886 Q 872 852 853 838" />
+                        <path class="map-route" d="M868 902 Q 848 926 820 920" />
+                        <path class="map-route map-route--far" d="M868 884 Q 826 812 752 800" />
+                        <circle class="map-dot" cx="836" cy="884" r="2.4" />
+                        <circle class="map-dot" cx="853" cy="838" r="2.4" />
+                        <circle class="map-dot" cx="820" cy="920" r="2.4" />
+                        <circle class="map-dot" cx="752" cy="800" r="2.4" />
+                        <circle class="map-pulse" cx="876" cy="897" r="13" />
+                        <path class="map-mada" d="M882 881 L885 890 L880 906 L875 914 L869 914 L868 904 L873 891 Z" />
+                        <text class="map-label" x="890" y="901" data-i18n="mapMada">Madagascar</text>
+                        <text class="map-label map-label--africa" x="767" y="822" data-i18n="mapAfrica">Afrique</text>
+                      </svg>
+                      <figcaption id="map-caption" data-i18n="mapCaption">De Madagascar vers le reste de l’Afrique</figcaption>
+                    </figure>
+                  </div>
                 </section>
               </div>
             </section>
             <section class="panel" id="panel-details" aria-labelledby="details-title">
               <h2 id="details-title" data-i18n="details">Notre solution</h2>
               <p class="panel-copy" data-i18n="solutions">Tout ce qu’il faut pour acheter et vendre, au même endroit.</p>
-              <dl class="details-list">
-                <div class="detail-row"><dt data-i18n="market">L’application BAZARA</dt><dd><p data-i18n="marketCopy">Une application dédiée à l’achat et à la vente entre particuliers et petits commerçants.</p><p data-i18n="marketCopy2">Les utilisateurs pourront publier des annonces, découvrir des produits et échanger directement avec les vendeurs grâce à une messagerie sécurisée.</p><p data-i18n="marketCopy3">BAZARA prévoit également une fonctionnalité de négociation permettant aux acheteurs de proposer leur propre prix, à la manière des échanges traditionnels sur les marchés.</p></dd><dd class="detail-illustration" aria-hidden="true" style="grid-column:2;grid-row:2;align-self:center;display:grid;place-items:center;"><img src="bazara-application-icon.webp" alt="" width="1263" height="1246" loading="lazy" decoding="async" style="display:block;width:100%;max-width:150px;height:auto;filter:url(#bazara-detail-tint);" /></dd></div>
-                <div class="detail-row"><dt data-i18n="protection">Un achat sécurisé de bout en bout</dt><dd><p data-i18n="protection1">BAZARA souhaite accompagner les utilisateurs tout au long de leur expérience d’achat.</p><p data-i18n="protection2">La plateforme prévoit un suivi des commandes grâce à un code de transaction sécurisé, ainsi qu’un dispositif de protection des acheteurs prévoyant la possibilité d’un remboursement en cas de défaillance, selon les conditions de protection applicables.</p><p data-i18n="protection3">Notre objectif est de renforcer la confiance entre acheteurs et vendeurs et de rendre le commerce en ligne plus accessible et plus sûr à Madagascar.</p></dd><dd class="detail-illustration" aria-hidden="true" style="grid-column:2;grid-row:2;align-self:center;display:grid;place-items:center;"><img src="bazara-security-flower.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" style="display:block;width:100%;max-width:144px;height:auto;filter:url(#bazara-detail-tint);" /></dd></div>
-                <div class="detail-row"><dt data-i18n="payment">Paiement</dt><dd style="align-self:center;"><p data-i18n="paymentCopy">Intégration prévue des moyens de paiement locaux, notamment le Mobile Money, ainsi que du paiement par carte, avec l’objectif de protéger les transactions jusqu’à la confirmation de la remise.</p></dd><dd class="detail-illustration" aria-hidden="true" style="grid-column:2;grid-row:2;align-self:center;display:grid;place-items:center;"><img src="bazara-payment-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" style="display:block;width:100%;max-width:132px;height:auto;filter:url(#bazara-detail-tint);" /></dd></div>
-                <div class="detail-row"><dt data-i18n="ai">BAZARAI – La recherche intelligente</dt><dd><p data-i18n="ai1">Grâce à BAZARAI, les utilisateurs pourront retrouver des produits similaires sur la plateforme en important une image ou en prenant directement une photo.</p><p data-i18n="ai2">Les produits seront présentés sur un fond neutre afin de mettre en valeur l’article lui-même et de faciliter sa reconnaissance visuelle.</p><p data-i18n="ai3">Cette technologie permettra de simplifier la recherche, de faciliter les achats et d’améliorer la visibilité des produits.</p></dd><dd class="detail-illustration" aria-hidden="true" style="grid-column:2;grid-row:2;align-self:center;display:grid;place-items:center;"><img src="bazarai-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" style="display:block;width:100%;max-width:150px;height:auto;filter:url(#bazara-detail-tint);" /></dd></div>
-              </dl>
+              <nav class="feature-tabs" aria-label="Fonctionnalités">
+                <a href="#feat-buy" data-i18n="feat1">Acheter et vendre</a>
+                <a href="#feat-protection" data-i18n="feat2">Protection</a>
+                <a href="#feat-payment" data-i18n="feat3">Paiement</a>
+                <a href="#feat-ai">BAZARAI</a>
+              </nav>
+              <div class="features">
+                <article class="feature" id="feat-buy">
+                  <div class="feature-text">
+                    <img class="feature-icon" src="bazara-application-icon.webp" alt="" width="1263" height="1246" loading="lazy" decoding="async" />
+                    <h3 data-i18n="feat1">Acheter et vendre</h3>
+                    <p data-i18n="feat1Copy">Publiez une annonce en quelques photos, discutez avec le vendeur et proposez votre prix, comme au marché.</p>
+                  </div>
+                  <div class="feature-media">
+                    <figure class="phone"><img src="app-marche.webp" alt="Écran Marché de l’application BAZARA" width="488" height="1058" loading="lazy" decoding="async" /></figure>
+                  </div>
+                </article>
+                <article class="feature feature--reverse" id="feat-protection">
+                  <div class="feature-text">
+                    <img class="feature-icon" src="bazara-security-flower.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
+                    <h3 data-i18n="feat2">Protection</h3>
+                    <p data-i18n="feat2Copy">BAZARA prévoit de protéger votre argent jusqu’à la remise de l’article.</p>
+                    <ol class="steps">
+                      <li><b aria-hidden="true">1</b><div><strong data-i18n="step1">Vous payez</strong><span data-i18n="step1Copy">Le paiement est mis en sécurité.</span></div></li>
+                      <li><b aria-hidden="true">2</b><div><strong data-i18n="step2">Vous recevez l’article</strong><span data-i18n="step2Copy">Vous remettez votre code de transaction au vendeur.</span></div></li>
+                      <li><b aria-hidden="true">3</b><div><strong data-i18n="step3">Le vendeur est payé</strong><span data-i18n="step3Copy">En cas de problème, vous pouvez être remboursé.</span></div></li>
+                    </ol>
+                    <p class="fine-print" data-i18n="stepsNote">Selon les conditions de protection applicables.</p>
+                  </div>
+                  <div class="feature-media">
+                    <figure class="phone"><img src="app-commande.webp" alt="Récapitulatif de commande avec la protection acheteur" width="488" height="1058" loading="lazy" decoding="async" /></figure>
+                  </div>
+                </article>
+                <article class="feature" id="feat-payment">
+                  <div class="feature-text">
+                    <img class="feature-icon" src="bazara-payment-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
+                    <h3 data-i18n="feat3">Paiement</h3>
+                    <p data-i18n="feat3Copy">Intégration prévue des moyens de paiement locaux et de la carte bancaire, directement dans l’application.</p>
+                    <ul class="chips">
+                      <li>MVola</li>
+                      <li>Orange Money</li>
+                      <li>Airtel Money</li>
+                      <li data-i18n="card">Carte bancaire</li>
+                    </ul>
+                  </div>
+                  <div class="feature-media">
+                    <figure class="phone"><img src="app-annonce.webp" alt="Fiche produit avec les boutons Acheter et Faire une offre" width="488" height="1058" loading="lazy" decoding="async" /></figure>
+                  </div>
+                </article>
+                <article class="feature feature--reverse feature--ai" id="feat-ai">
+                  <div class="feature-text">
+                    <img class="feature-icon" src="bazarai-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
+                    <h3>BAZARAI</h3>
+                    <p data-i18n="feat4Copy">Prenez un article en photo : BAZARAI retrouve les produits similaires sur BAZARA.</p>
+                    <div class="ai-steps" role="group" aria-label="BAZARAI">
+                      <button class="ai-step" type="button" data-ai-step="0" aria-pressed="true"><i>1</i><span data-i18n="ai1Step">Photo</span></button>
+                      <button class="ai-step" type="button" data-ai-step="1" aria-pressed="false"><i>2</i><span data-i18n="ai2Step">Analyse</span></button>
+                      <button class="ai-step" type="button" data-ai-step="2" aria-pressed="false"><i>3</i><span data-i18n="ai3Step">Résultat</span></button>
+                    </div>
+                    <p class="ai-caption" id="aiCaption" aria-live="polite" data-i18n="ai1Caption">Prenez une photo ou choisissez-la dans votre galerie.</p>
+                    <button class="ai-play" type="button" id="aiPlay"><span data-i18n="aiPlay">Essayer BAZARAI</span></button>
+                  </div>
+                  <div class="feature-media">
+                    <figure class="phone phone--ai" id="aiPhone">
+                      <img class="ai-screen is-active" src="app-bazarai.webp" alt="BAZARAI : prendre une photo ou choisir dans la galerie" width="488" height="1058" decoding="async" />
+                      <div class="ai-screen ai-screen--scan" aria-hidden="true">
+                        <div class="ai-photo"><img src="app-photo.webp" alt="" width="420" height="420" decoding="async" /><span class="ai-scan"></span></div>
+                        <p data-i18n="aiScanning">Analyse en cours…</p>
+                      </div>
+                      <img class="ai-screen" src="app-annonce.webp" alt="Résultat : la fiche du produit retrouvé" width="488" height="1058" decoding="async" />
+                    </figure>
+                  </div>
+                </article>
+              </div>
             </section>
             <section class="panel" id="panel-categories" aria-labelledby="categories-title">
               <h2 id="categories-title" data-i18n="categories">Catégories de produits</h2>
               <p class="panel-copy" data-i18n="categoriesIntro">Ce que vous trouverez sur BAZARA.</p>
-              <dl class="details-list categories-list">
-                <div class="detail-row"><dt><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3 2 6l2 5 3-1.5V21h10V9.5l3 1.5 2-5-5-3a5 5 0 0 1-10 0Z"/></svg><span data-i18n="cat1">Mode et prêt-à-porter</span></dt><dd><p data-i18n="cat1Copy">Vêtements · Chaussures · Accessoires de mode · Braderie et bonnes affaires</p></dd></div>
-                <div class="detail-row"><dt><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5 14.6 9.4 21.5 12 14.6 14.6 12 21.5 9.4 14.6 2.5 12 9.4 9.4 12 2.5Z"/></svg><span data-i18n="cat2">Beauté et cosmétiques</span></dt><dd><p data-i18n="cat2Copy">Produits cosmétiques · Soins et beauté</p></dd></div>
-                <div class="detail-row"><dt><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14.5a4.5 4.5 0 0 0 8 0M9 9.5h.01M15 9.5h.01"/></svg><span data-i18n="cat3">Mode enfant et bébé</span></dt><dd><p data-i18n="cat3Copy">Vêtements pour enfants · Chaussures et accessoires · Articles pour bébés</p></dd></div>
-                <div class="detail-row"><dt><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg><span data-i18n="cat4">Sport et loisirs</span></dt><dd><p data-i18n="cat4Copy">Équipements sportifs · Accessoires de sport</p></dd></div>
-                <div class="detail-row"><dt><svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M1 21h22"/></svg><span data-i18n="cat5">Électronique et informatique</span></dt><dd><p data-i18n="cat5Copy">Smartphones et téléphones · Ordinateurs · Appareils électroniques · Accessoires technologiques</p></dd></div>
-              </dl>
+              <ul class="category-grid">
+                <li><a class="category-card" data-category="mode" href="https://bazara-staging.onrender.com/#/marche" target="_blank" rel="noopener noreferrer"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 3 2 6l2 5 3-1.5V21h10V9.5l3 1.5 2-5-5-3a5 5 0 0 1-10 0Z"/></svg></span><span class="category-text"><strong data-i18n="cat1">Mode</strong><span class="category-copy" data-i18n="cat1Copy">Vêtements, chaussures, accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></a></li>
+                <li><a class="category-card" data-category="beaute" href="https://bazara-staging.onrender.com/#/marche" target="_blank" rel="noopener noreferrer"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 2.5 14.6 9.4 21.5 12 14.6 14.6 12 21.5 9.4 14.6 2.5 12 9.4 9.4 12 2.5Z"/></svg></span><span class="category-text"><strong data-i18n="cat2">Beauté</strong><span class="category-copy" data-i18n="cat2Copy">Cosmétiques et soins</span></span><span class="category-arrow" aria-hidden="true">→</span></a></li>
+                <li><a class="category-card" data-category="enfants" href="https://bazara-staging.onrender.com/#/marche" target="_blank" rel="noopener noreferrer"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14.5a4.5 4.5 0 0 0 8 0M9 9.5h.01M15 9.5h.01"/></svg></span><span class="category-text"><strong data-i18n="cat3">Enfants</strong><span class="category-copy" data-i18n="cat3Copy">Vêtements et articles pour bébé</span></span><span class="category-arrow" aria-hidden="true">→</span></a></li>
+                <li><a class="category-card" data-category="sport" href="https://bazara-staging.onrender.com/#/marche" target="_blank" rel="noopener noreferrer"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></span><span class="category-text"><strong data-i18n="cat4">Sport</strong><span class="category-copy" data-i18n="cat4Copy">Équipements et accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></a></li>
+                <li><a class="category-card" data-category="tech" href="https://bazara-staging.onrender.com/#/marche" target="_blank" rel="noopener noreferrer"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M1 21h22"/></svg></span><span class="category-text"><strong data-i18n="cat5">Tech</strong><span class="category-copy" data-i18n="cat5Copy">Téléphones, ordinateurs, accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></a></li>
+              </ul>
             </section>
             <section class="panel" id="panel-application" aria-labelledby="application-title">
               <h2 id="application-title" data-i18n="application">Application</h2>
-              <dl class="details-list launch-list">
-                <div class="detail-row">
-                  <dt data-i18n="app">Version de démonstration</dt>
-                  <dd><a data-i18n="demo" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer">Découvrir la version de démonstration</a>.</dd>
+              <p class="panel-copy" data-i18n="appIntro">Un aperçu de BAZARA, écran par écran.</p>
+              <div class="screens">
+                <div class="screens-track" id="screensTrack" tabindex="0" role="region" aria-label="Captures de l’application">
+                  <figure class="screen"><div class="phone"><img src="app-marche.webp" alt="Écran Marché" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMarket">Marché</figcaption></figure>
+                  <figure class="screen"><div class="phone"><img src="app-annonce.webp" alt="Fiche produit" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrListing">Fiche produit</figcaption></figure>
+                  <figure class="screen"><div class="phone"><img src="app-suivi.webp" alt="Écran Suivi" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrFollow">Suivi</figcaption></figure>
+                  <figure class="screen"><div class="phone"><img src="app-messages.webp" alt="Écran Messages" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMessages">Messages</figcaption></figure>
+                  <figure class="screen"><div class="phone"><img src="app-vendre.webp" alt="Écran Vendre" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrSell">Vendre</figcaption></figure>
+                  <figure class="screen"><div class="phone"><img src="app-bazarai.webp" alt="Écran BAZARAI" width="488" height="1058" loading="lazy" decoding="async" /></div><figcaption>BAZARAI</figcaption></figure>
                 </div>
-                <div class="detail-row"><dt data-i18n="drop">Date de lancement</dt><dd><p data-i18n="announced">À annoncer.</p></dd></div>
-              </dl>
+                <div class="screens-nav">
+                  <button type="button" id="screensPrev" aria-label="Écran précédent">←</button>
+                  <button type="button" id="screensNext" aria-label="Écran suivant">→</button>
+                </div>
+              </div>
+              <div class="app-actions">
+                <a class="demo-button" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="demo">Découvrir la version de démonstration</span><span aria-hidden="true">→</span></a>
+                <form class="launch-form" id="launchForm" novalidate>
+                  <h3 data-i18n="notifyTitle">Être informé du lancement</h3>
+                  <p data-i18n="notifyCopy">Date de lancement à annoncer. Laissez votre e-mail : nous vous préviendrons.</p>
+                  <div class="launch-row">
+                    <label class="sr-only" for="launchEmail" data-i18n="emailLabel">Adresse e-mail</label>
+                    <input id="launchEmail" name="email" type="email" required autocomplete="email" placeholder="vous@exemple.com" />
+                    <button type="submit" data-i18n="notifyButton">Me prévenir</button>
+                  </div>
+                  <p class="launch-note" id="launchNote" data-i18n="notifyNote">Votre messagerie s’ouvre avec un e-mail prêt à envoyer à l’équipe BAZARA.</p>
+                </form>
+              </div>
             </section>
             <section class="panel team-section" id="team" aria-labelledby="team-title">
               <h2 id="team-title" data-i18n="about">Nous</h2>
               <p class="panel-copy" data-i18n="identity">BAZARA est une initiative africaine née à Madagascar, portée par une équipe qui croit au potentiel économique du continent.</p>
-              <p class="founders-title" data-i18n="founders">Les cofondateurs</p>
-              <div class="founders">
-                <article class="founder">
-      <div class="portrait-placeholder portrait portrait-kenny"><img src="kenny-profile.webp?v=white-20261203" style="object-position:50% 2%" alt="Tiana Kenny Randriambololotsoa" loading="lazy" decoding="async" /></div>
-      <div class="member-title"><h4>Tiana Kenny Randriambololotsoa</h4><p data-i18n="ceo">Cofondateur · CEO (Chief Executive Officer)</p></div>
-      <div class="member-info"><p data-i18n="ceoBio">Responsable de la vision stratégique et du développement global de BAZARA. Il pilote la stratégie de l’entreprise, son positionnement et sa croissance.</p><p class="member-school">Université Paris 1 Panthéon-Sorbonne</p><a href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-    </article>
-                <article class="founder">
-      <div class="portrait-placeholder portrait portrait-michael"><img src="michael-profile.webp?v=white-20261203" style="object-fit:contain;object-position:center;transform:scale(1.28) translateY(8%)" alt="Michael Lukas Avital" loading="lazy" decoding="async" /></div>
-      <div class="member-title"><h4>Michael Lukas Avital</h4><p data-i18n="architect">Cofondateur · Chief Architect</p></div>
-      <div class="member-info"><p data-i18n="architectBio">Responsable de l’architecture technique et de la conception de l’écosystème numérique de BAZARA. Il supervise les choix technologiques et la structuration de la plateforme.</p><p class="member-school">Université Paris 1 Panthéon-Sorbonne</p><a href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-    </article>
+              <div class="team-group">
+                <p class="team-label team-label--founders" data-i18n="founders">Les cofondateurs</p>
+                <div class="team-grid">
+                  <article class="member">
+                    <div class="member-photo portrait portrait-kenny"><img src="kenny-profile.webp?v=white-20261203" style="object-position:50% 2%" alt="Tiana Kenny Randriambololotsoa" loading="lazy" decoding="async" /></div>
+                    <div class="member-body">
+                      <h4>Tiana Kenny Randriambololotsoa</h4>
+                      <p class="member-role" data-i18n="ceo">Cofondateur · CEO (Chief Executive Officer)</p>
+                      <p class="member-bio" data-i18n="ceoBio">Responsable de la vision stratégique et du développement global de BAZARA. Il pilote la stratégie de l’entreprise, son positionnement et sa croissance.</p>
+                      <p class="member-school">Université Paris 1 Panthéon-Sorbonne</p>
+                      <a class="member-linkedin" href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Tiana Kenny Randriambololotsoa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
+                    </div>
+                  </article>
+                  <article class="member">
+                    <div class="member-photo portrait portrait-michael"><img src="michael-profile.webp?v=white-20261203" style="object-fit:contain;object-position:center;transform:scale(1.28) translateY(8%)" alt="Michael Lukas Avital" loading="lazy" decoding="async" /></div>
+                    <div class="member-body">
+                      <h4>Michael Lukas Avital</h4>
+                      <p class="member-role" data-i18n="architect">Cofondateur · Chief Architect</p>
+                      <p class="member-bio" data-i18n="architectBio">Responsable de l’architecture technique et de la conception de l’écosystème numérique de BAZARA. Il supervise les choix technologiques et la structuration de la plateforme.</p>
+                      <p class="member-school">Université Paris 1 Panthéon-Sorbonne</p>
+                      <a class="member-linkedin" href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Michael Lukas Avital"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
+                    </div>
+                  </article>
+                </div>
               </div>
-              <p class="founders-title associate-title">
-                <span lang="fr">Associé stratégique</span>
-                <span lang="en">Strategic Associate</span>
-                <span lang="mg">Mpiara-miombon'antoka stratejika</span>
-              </p>
-              <article class="founder associate-card">
-      <div class="portrait-placeholder portrait portrait-kais"><img src="kais-profile.webp" style="transform:translateY(9%) rotate(-9deg) scale(.94)" alt="Kais Bentaybi" loading="lazy" decoding="async"></div>
-      <div class="member-title"><h4>Kais Bentaybi</h4><p data-i18n="associate">CBO (Chief Business Officer)</p></div>
-      <div class="member-info"><p data-i18n="cboBio">Responsable du développement commercial, des partenariats stratégiques et de la croissance de l’écosystème commercial de BAZARA.</p><p class="member-school">ESSEC Business School</p><a href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-    </article>
+              <div class="team-group team-group--associate">
+                <p class="team-label team-label--associate" data-i18n="associateTitle">Associé stratégique</p>
+                <article class="member member--associate">
+                  <div class="member-photo portrait portrait-kais"><img src="kais-profile.webp" style="transform:translateY(9%) rotate(-9deg) scale(.94)" alt="Kais Bentaybi" loading="lazy" decoding="async" /></div>
+                  <div class="member-body">
+                    <h4>Kais Bentaybi</h4>
+                    <p class="member-role" data-i18n="associate">CBO (Chief Business Officer)</p>
+                    <p class="member-bio" data-i18n="cboBio">Responsable du développement commercial, des partenariats stratégiques et de la croissance de l’écosystème commercial de BAZARA.</p>
+                    <p class="member-school">ESSEC Business School</p>
+                    <a class="member-linkedin" href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Kais Bentaybi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
+                  </div>
+                </article>
+              </div>
             </section>
             <section class="panel" id="panel-contacts" aria-labelledby="contact-title">
               <h2 id="contact-title" data-i18n="contacts">Contacts</h2>
@@ -512,6 +656,6 @@
       </footer>
       <div class="sr-only" aria-live="polite" id="status"></div>
     </div>
-    <script src="script.js?v=kais-cbo-1"></script>
+    <script src="script.js?v=refonte-1"></script>
   </body>
 </html>

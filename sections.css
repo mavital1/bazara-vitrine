@@ -140,12 +140,10 @@
 
 /* 06 — Nous : portraits harmonisés, textes centrés, associé distingué. */
 #team .team-group { margin-top: clamp(28px, 4vw, 44px); }
-#team .team-label { display: inline-block; margin: 0 0 16px; padding: 7px 16px; border-radius: 999px; font-size: 0.92rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-#team .team-label--founders { background: var(--brand-orange); color: #fff; }
-#team .team-label--associate { border: 1px solid var(--brand-orange); color: var(--brand-orange); }
-#team .team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-#team .member { --photo: clamp(132px, 12vw, 168px); display: grid; grid-template-columns: var(--photo) minmax(0, 1fr); gap: clamp(18px, 2.4vw, 28px); align-items: center; height: 100%; padding: clamp(20px, 2.6vw, 30px); border: 1px solid var(--card-line); border-radius: 28px; background: var(--card-bg); }
-#team .member--associate { max-width: calc((100% - 18px) / 2); border-style: dashed; background: transparent; }
+#team .team-label { display: block; margin: 0 0 18px; padding: 0; border: 0; background: none; color: var(--brand-orange); font-size: 0.95rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+#team .team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; }
+#team .member { --photo: clamp(132px, 12vw, 168px); display: grid; grid-template-columns: var(--photo) minmax(0, 1fr); gap: clamp(18px, 2.4vw, 28px); align-items: center; }
+#team .member--associate { max-width: calc((100% - 48px) / 2); }
 #team .member-photo { width: var(--photo); height: var(--photo); border: 4px solid #fff; border-radius: 50%; background: #fffcf6; box-shadow: 0 0 0 1px var(--card-line); overflow: hidden; isolation: isolate; }
 #team .member-photo img { mix-blend-mode: darken; }
 #team .member h4 { margin: 0; font-size: clamp(1.18rem, 1.6vw, 1.34rem); font-weight: 700; line-height: 1.25; }

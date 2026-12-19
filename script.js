@@ -411,10 +411,17 @@ window.addEventListener('resize', scheduleScrollState, { passive: true });
 function scrollBehavior() {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
 }
+let pageTimer = 0;
 function goToPage(name) {
   closeMenu();
-  if (name === 'home') window.scrollTo({ top: 0, behavior: scrollBehavior() });
-  else pageTargets[name]?.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
+  const go = () => {
+    if (name === 'home') window.scrollTo({ top: 0, behavior: scrollBehavior() });
+    else pageTargets[name]?.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
+  };
+  go();
+  // Les captures absentes sont masquées pendant le défilement : on se recale ensuite.
+  clearTimeout(pageTimer);
+  pageTimer = setTimeout(go, 700);
 }
 tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.panel)));
 heroDiscover?.addEventListener('click', () => goToPage('application'));

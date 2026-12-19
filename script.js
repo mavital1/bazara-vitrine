@@ -417,15 +417,7 @@ function goToPage(name) {
   else pageTargets[name]?.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
 }
 tabs.forEach((tab) => tab.addEventListener('click', () => goToPage(tab.dataset.panel)));
-heroDiscover?.addEventListener('click', () => {
-  const opening = heroPreview.hidden;
-  heroPreview.hidden = !opening;
-  heroDiscover.setAttribute('aria-expanded', String(opening));
-  if (opening) {
-    heroPreviewTitle.focus({ preventScroll: true });
-    heroPreview.scrollIntoView({ block: 'start', behavior: scrollBehavior() });
-  }
-});
+heroDiscover?.addEventListener('click', () => goToPage('application'));
 try {
   const saved = localStorage.getItem('bazara-language');
   if (saved && translations[saved]) lang = saved;

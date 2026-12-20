@@ -444,7 +444,7 @@ let aiCurrent = 0,
 function showAiStep(index) {
   aiCurrent = index;
   aiSteps.forEach((step, i) => step.setAttribute('aria-pressed', String(i === index)));
-  [...aiPhone.querySelectorAll('.ai-screen')].forEach((screen, i) => screen.classList.toggle('is-active', i === index));
+  [...(aiPhone ? aiPhone.querySelectorAll('.ai-screen') : [])].forEach((screen, i) => screen.classList.toggle('is-active', i === index));
   aiCaption.dataset.i18n = aiCaptions[index];
   aiCaption.textContent = tr(aiCaptions[index]);
 }

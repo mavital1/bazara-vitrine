@@ -496,7 +496,7 @@ syncScreens();
 const launchForm = document.getElementById('launchForm');
 const launchEmail = document.getElementById('launchEmail');
 const launchNote = document.getElementById('launchNote');
-launchForm.addEventListener('submit', (e) => {
+if (launchForm) launchForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const email = launchEmail.value.trim();
   if (!launchEmail.checkValidity() || !email) {

@@ -1,630 +1,632 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex,nofollow" />
-    <meta name="theme-color" content="#fff0cf" />
-    <meta
-      name="description"
-      content="BAZARA — Par l’Afrique, pour l’Afrique — Centraliser le commerce en ligne à Madagascar."
-    />
-    <title>BAZARA — Par l’Afrique, pour l’Afrique</title>
-    <link rel="icon" type="image/svg+xml" href="bazara-b.svg?v=2" />
-        <link rel="stylesheet" href="styles.css?v=palette-restauree-1" />
-    <style>
-      :root {
-        --page-bg: var(--section-cream);
-        --brand-orange: #fa4616;
-        --ink: var(--section-ink);
-        --orange: var(--section-heading);
-      }
-      .slide.info,
-      .slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
-      .side-nav .side-link span {
-        color: var(--section-heading);
-      }
-      .side-nav .side-link:hover {
-        color: var(--section-heading);
-        background: color-mix(in srgb, var(--section-heading) 13%, var(--page-bg));
-      }
-      /* Logo d’origine sans yeux et petite signature Afrique à droite des langues. */
-      .mission-section { position: relative; }
-      .site-header .logo-toggle img { transform: none; }
-      .site-header .header-right {
-        flex-direction: row;
-        align-items: center;
-        gap: clamp(14px, 1.8vw, 24px);
-      }
-      .site-header .header-africa {
-        display: block;
-        width: clamp(23px, 2.1vw, 30px);
-        height: auto;
-        aspect-ratio: 1;
-        flex: 0 0 auto;
-        object-fit: contain;
-        transform: translateX(clamp(9px, 1.3vw, 19px)) scale(1.18);
-        filter: url(#bazara-detail-tint);
-      }
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<meta name="theme-color" content="#fff0cf" />
+<meta
+name="description"
+content="BAZARA — Par l’Afrique, pour l’Afrique — Centraliser le commerce en ligne à Madagascar."
+/>
+<title>BAZARA — Par l’Afrique, pour l’Afrique</title>
+<link rel="icon" type="image/svg+xml" href="bazara-b.svg?v=2" />
+<link rel="stylesheet" href="styles.css?v=palette-restauree-1" />
+<style>
+:root {
+--page-bg: var(--section-cream);
+--brand-orange: #fa4616;
+--ink: var(--section-ink);
+--orange: var(--section-heading);
+}
+.slide.info,
+.slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
+.side-nav .side-link span {
+color: var(--section-heading);
+}
+.side-nav .side-link:hover {
+color: var(--section-heading);
+background: color-mix(in srgb, var(--section-heading) 13%, var(--page-bg));
+}
+/* Logo d’origine sans yeux et petite signature Afrique à droite des langues. */
+.mission-section { position: relative; }
+.site-header .logo-toggle img { transform: none; }
+.site-header .header-right {
+flex-direction: row;
+align-items: center;
+gap: clamp(14px, 1.8vw, 24px);
+}
+.site-header .header-africa {
+display: block;
+width: clamp(23px, 2.1vw, 30px);
+height: auto;
+aspect-ratio: 1;
+flex: 0 0 auto;
+object-fit: contain;
+transform: translateX(clamp(9px, 1.3vw, 19px)) scale(1.18);
+filter: url(#bazara-detail-tint);
+}
 
-      /* Fonds crème des portraits, sans modifier les couleurs sombres des photos. */
-      #team .portrait-placeholder {
-        background: #fffcf6;
-        border-color: #fffcf6;
-        isolation: isolate;
-      }
-      #team .portrait-placeholder img {
-        mix-blend-mode: darken;
-      }
+/* Fonds crème des portraits, sans modifier les couleurs sombres des photos. */
+#team .portrait-placeholder {
+background: #fffcf6;
+border-color: #fffcf6;
+isolation: isolate;
+}
+#team .portrait-placeholder img {
+mix-blend-mode: darken;
+}
 
-      /* Portraits agrandis et blocs de présentation alignés sur leur centre. */
-      #team .founder {
-        --portrait-size: clamp(104px, 11vw, 132px);
-        grid-template-columns: var(--portrait-size) minmax(0, 1fr);
-        grid-template-rows: auto auto;
-        grid-template-areas: "portrait title" "info info";
-        grid-row: auto;
-        column-gap: 22px;
-        row-gap: 14px;
-        align-items: center;
-        align-content: center;
-      }
-      #team .founder .portrait-placeholder {
-        grid-area: portrait;
-        width: var(--portrait-size);
-        height: var(--portrait-size);
-        align-self: center;
-      }
-      #team .founder .member-title,
-      #team .founders > .founder .member-title {
-        grid-area: title;
-        display: block;
-        align-self: center;
-      }
-      #team .founder .member-info {
-        grid-area: info;
-        display: block;
-        padding-top: 0;
-        min-width: 0;
-      }
-      @media (min-width: 1050px) {
-        #team .founder {
-          grid-template-areas: "portrait title" "portrait info";
-          row-gap: 10px;
-        }
-        #team .founder .member-title,
-        #team .founders > .founder .member-title { align-self: end; }
-        #team .founder .member-info { align-self: start; }
-      }
-      @media (max-width: 620px) {
-        #team .founder { --portrait-size: 98px; column-gap: 15px; }
-      }
+/* Portraits agrandis et blocs de présentation alignés sur leur centre. */
+#team .founder {
+--portrait-size: clamp(104px, 11vw, 132px);
+grid-template-columns: var(--portrait-size) minmax(0, 1fr);
+grid-template-rows: auto auto;
+grid-template-areas: "portrait title" "info info";
+grid-row: auto;
+column-gap: 22px;
+row-gap: 14px;
+align-items: center;
+align-content: center;
+}
+#team .founder .portrait-placeholder {
+grid-area: portrait;
+width: var(--portrait-size);
+height: var(--portrait-size);
+align-self: center;
+}
+#team .founder .member-title,
+#team .founders > .founder .member-title {
+grid-area: title;
+display: block;
+align-self: center;
+}
+#team .founder .member-info {
+grid-area: info;
+display: block;
+padding-top: 0;
+min-width: 0;
+}
+@media (min-width: 1050px) {
+#team .founder {
+grid-template-areas: "portrait title" "portrait info";
+row-gap: 10px;
+}
+#team .founder .member-title,
+#team .founders > .founder .member-title { align-self: end; }
+#team .founder .member-info { align-self: start; }
+}
+@media (max-width: 620px) {
+#team .founder { --portrait-size: 98px; column-gap: 15px; }
+}
 
-      /* Pied de page BAZARA : une signature pleine largeur, responsive. */
-      .bazara-footer {
-        --footer-ink: var(--section-heading);
-        background: var(--page-bg);
-        color: var(--footer-ink);
-        --footer-line-gap: clamp(36px, 5vw, 72px);
-        padding: var(--footer-line-gap) clamp(22px, 3.6vw, 64px) 25px;
-      }
-      .bazara-footer,
-      .bazara-footer__signature { position: relative; }
-      .bazara-footer::before,
-      .bazara-footer__signature::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 50%;
-        width: var(--page-divider-width);
-        height: 1px;
-        transform: translateX(-50%);
-        background: var(--divider-color);
-        pointer-events: none;
-      }
-      .bazara-footer__links {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.3fr);
-        gap: clamp(22px, 5vw, 80px);
-        align-items: start;
-      }
-      .bazara-footer__group {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-        min-width: 0;
-      }
-      .bazara-footer__group h2 {
-        margin: 0 0 6px;
-        font-size: .79rem;
-        line-height: 1.4;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: .10em;
-      }
-      .bazara-footer__group a {
-        color: inherit;
-        text-decoration: none;
-        font-size: clamp(.92rem, 1.15vw, 1.08rem);
-        line-height: 1.45;
-        overflow-wrap: anywhere;
-      }
-      .bazara-footer__group a:hover { text-decoration: underline; text-underline-offset: 4px; }
-      .bazara-footer__group .bazara-footer__email { font-weight: 600; }
-      .bazara-footer__signature {
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
-        min-height: calc(100svh - 25px);
-        margin-top: var(--footer-line-gap);
-      }
-      .bazara-footer__brand {
-        display: block;
-        margin: clamp(52px, 7vw, 110px) 0 clamp(20px, 3vw, 44px);
-      }
-      .bazara-footer__brand img {
-        display: block;
-        width: 100%;
-        height: auto;
-        filter: brightness(0) invert(1);
-      }
-      .bazara-footer__bottom {
-        display: flex;
-        justify-content: space-between;
-        align-items: baseline;
-        flex-wrap: wrap;
-        gap: 12px 24px;
-        border-top: 1px solid var(--divider-color);
-        padding-top: 19px;
-        font-size: .87rem;
-        line-height: 1.45;
-      }
-      .bazara-footer__slogan {
-        letter-spacing: .07em;
-        word-spacing: .25em;
-      }
-      @media (max-width: 680px) {
-        .bazara-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 29px 20px; }
-        .bazara-footer__group:last-child { grid-column: 1 / -1; }
-        .bazara-footer__brand { margin-top: 45px; }
-        .bazara-footer__bottom { font-size: .78rem; }
-      }
+/* Pied de page BAZARA : une signature pleine largeur, responsive. */
+.bazara-footer {
+--footer-ink: var(--section-heading);
+background: var(--page-bg);
+color: var(--footer-ink);
+--footer-line-gap: clamp(36px, 5vw, 72px);
+padding: var(--footer-line-gap) clamp(22px, 3.6vw, 64px) 25px;
+}
+.bazara-footer,
+.bazara-footer__signature { position: relative; }
+.bazara-footer::before,
+.bazara-footer__signature::before {
+content: '';
+position: absolute;
+top: 0;
+left: 50%;
+width: var(--page-divider-width);
+height: 1px;
+transform: translateX(-50%);
+background: var(--divider-color);
+pointer-events: none;
+}
+.bazara-footer__links {
+display: grid;
+grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.3fr);
+gap: clamp(22px, 5vw, 80px);
+align-items: start;
+}
+.bazara-footer__group {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 12px;
+min-width: 0;
+}
+.bazara-footer__group h2 {
+margin: 0 0 6px;
+font-size: .79rem;
+line-height: 1.4;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: .10em;
+}
+.bazara-footer__group a {
+color: inherit;
+text-decoration: none;
+font-size: clamp(.92rem, 1.15vw, 1.08rem);
+line-height: 1.45;
+overflow-wrap: anywhere;
+}
+.bazara-footer__group a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.bazara-footer__group .bazara-footer__email { font-weight: 600; }
+.bazara-footer__signature {
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+min-height: calc(100svh - 25px);
+margin-top: var(--footer-line-gap);
+}
+.bazara-footer__brand {
+display: block;
+margin: clamp(52px, 7vw, 110px) 0 clamp(20px, 3vw, 44px);
+}
+.bazara-footer__brand img {
+display: block;
+width: 100%;
+height: auto;
+filter: brightness(0) invert(1);
+}
+.bazara-footer__bottom {
+display: flex;
+justify-content: space-between;
+align-items: baseline;
+flex-wrap: wrap;
+gap: 12px 24px;
+border-top: 1px solid var(--divider-color);
+padding-top: 19px;
+font-size: .87rem;
+line-height: 1.45;
+}
+.bazara-footer__slogan {
+letter-spacing: .07em;
+word-spacing: .25em;
+}
+@media (max-width: 680px) {
+.bazara-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 29px 20px; }
+.bazara-footer__group:last-child { grid-column: 1 / -1; }
+.bazara-footer__brand { margin-top: 45px; }
+.bazara-footer__bottom { font-size: .78rem; }
+}
 
-      /* Palette des sections éditoriales et du pied de page. */
-      :root {
-        --section-cream: #fff0cf;
-        --section-ink: #111;
-        --section-heading: var(--brand-orange);
-        --section-font: Calibri, Carlito, 'Segoe UI', sans-serif;
-      }
-      .slide.info,
-      .bazara-footer,
-      :is(.site-header, .side-nav) {
-        --page-bg: var(--section-cream);
-        --ink: var(--section-ink);
-        --orange: var(--section-heading);
-        background: var(--page-bg);
-        color: var(--section-ink);
-        font-family: var(--section-font);
-      }
-      .slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
-      :is(.lang-nav .lang-button, .side-nav .side-link span) {
-        color: var(--section-ink);
-        font-family: var(--section-font);
-      }
-      .slide.info :is(h1, h2, h3, h4, h5, h6, dt),
-      .bazara-footer__group h2 {
-        color: var(--brand-orange);
-      }
-      #presentation .site-header .lang-nav .lang-button {
-        color: var(--section-ink);
-      }
-      #presentation .site-header .lang-nav .lang-button[aria-pressed='true'] {
-        color: var(--brand-orange);
-        font-weight: 700;
-      }
-      .bazara-footer { --footer-ink: var(--section-ink); }
-      .logo-toggle:focus-visible,
-      .side-link:focus-visible,
-      .lang-button:focus-visible {
-        outline: 2px solid var(--section-heading);
-        outline-offset: 4px;
-      }
-      .side-nav .side-link:hover span,
-      .side-nav .side-link[aria-current='page'] span,
-      .bazara-footer a:hover {
-        color: var(--section-heading);
-      }
-      #team .founders-title {
-        color: var(--brand-orange);
-        font-size: 1.24rem;
-      }
-      #panel-categories .detail-row > dt {
-        position: relative;
-      }
-      #panel-categories .detail-row > dt > span {
-        color: var(--brand-orange);
-        font-size: 1.12em;
-      }
-      #panel-categories .category-icon {
-        inset: 50% auto auto -49px;
-        transform: translateY(-50%);
-      }
-      @media (min-width: 621px) {
-        #panel-categories .detail-row {
-          grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-          align-items: center;
-        }
-      }
-      @media (max-width: 620px) {
-        #panel-categories .category-icon { left: -41px; }
-      }
-      #panel-application .launch-list .detail-row dt {
-        font-size: 1.24rem;
-      }
-      #team .associate-title { margin-top: clamp(48px, 7vw, 96px); }
-      #team .associate-title > span { display: none; color: inherit; }
-      :root:lang(fr) #team .associate-title > [lang="fr"],
-      :root:lang(en) #team .associate-title > [lang="en"],
-      :root:lang(mg) #team .associate-title > [lang="mg"] { display: inline; }
-    </style>
-    <link rel="stylesheet" href="sections.css?v=demo-haut-1" />
-  </head>
-  <body>
-    <!-- Teinte commune des quatre illustrations : orange rouge BAZARA.
-         La composante bleue conserve les détails blancs et la transparence. -->
-    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
-      <defs>
-        <filter id="bazara-detail-tint" color-interpolation-filters="sRGB">
-          <feColorMatrix type="matrix" values="0 0 .019608 0 .980392  0 0 .725490 0 .274510  0 0 .913725 0 .086275  0 0 0 1 0" />
-        </filter>
-        <filter id="bazara-wordmark-orange" color-interpolation-filters="sRGB">
-          <feFlood style="flood-color: var(--brand-orange);" result="orange" />
-          <feComposite in="orange" in2="SourceAlpha" operator="in" />
-        </filter>
-        <filter id="bazara-wordmark-vermilion" color-interpolation-filters="sRGB">
-          <feFlood style="flood-color: var(--section-heading);" result="vermilion" />
-          <feComposite in="vermilion" in2="SourceAlpha" operator="in" />
-        </filter>
-      </defs>
-    </svg>
-    <div class="presentation" data-step="0" id="presentation">
-      <header class="site-header">
-        <button
-          class="logo-toggle"
-          id="menuToggle"
-          aria-label="Ouvrir ou fermer le menu"
-          aria-controls="sidebar"
-          aria-expanded="false"
-          type="button"
-          title="Menu BAZARA"
-        >
-          <img src="bazara-b.svg?v=2" alt="BAZARA" />
-        </button>
-        <img class="mobile-header-brand" src="bazara-b.svg?v=2" alt="" width="40" height="40" />
-        <div class="header-right">
-          <nav class="lang-nav" aria-label="Langues">
-            <button
-              class="lang-button"
-              type="button"
-              data-lang="mg"
-              lang="mg"
-              aria-label="Malagasy"
-              aria-pressed="false"
-              title="Malagasy"
-            >
-              MG
-            </button>
-            <button
-              class="lang-button"
-              type="button"
-              data-lang="en"
-              lang="en"
-              aria-label="English"
-              aria-pressed="false"
-              title="English"
-            >
-              EN
-            </button>
-            <button
-              class="lang-button"
-              type="button"
-              data-lang="fr"
-              lang="fr"
-              aria-label="Français"
-              aria-pressed="true"
-              title="Français"
-            >
-              FR
-            </button>
-          </nav>
-          <img class="header-africa" src="bazarai-icon.webp" alt="" aria-hidden="true" />
-        </div>
-      </header>
-      <div class="drawer-region" id="drawer" data-expanded="false">
-        <aside class="sidebar" id="sidebar" aria-hidden="true" inert>
-          <nav class="side-nav" aria-label="Navigation du site">
-            <button class="side-link" data-panel="home" aria-current="page" type="button">
-              <svg viewBox="696 741 205 208" aria-hidden="true">
-                <path
-                  d="M783 755 L758 758 L745 762 L738 760 L732 770 L723 777 L718 788 L714 803 L717 813 L713 819 L723 829 L732 835 L744 837 L758 833 L768 836 L775 841 L782 841 L780 854 L786 863 L792 877 L787 893 L793 906 L799 923 L804 937 L820 936 L834 927 L839 920 L846 914 L847 902 L860 890 L856 873 L862 859 L874 846 L883 832 L887 820 L881 820 L876 830 L867 825 L863 815 L855 808 L849 793 L842 783 L845 773 L837 770 L823 771 L810 767 L808 774 L794 770 L786 764 Z M882 881 L885 890 L880 906 L875 914 L869 914 L868 904 L873 891 Z"
-                  fill="currentColor"
-                  stroke="none"
-                /></svg
-              ><span>BAZARA</span>
-            </button>
-            <button class="side-link" data-panel="about" type="button">
-              <span data-i18n="mission">Notre mission</span>
-            </button>
-            <button class="side-link" data-panel="details" type="button">
-              <span data-i18n="details">Notre solution</span>
-            </button>
-            <button class="side-link" data-panel="categories" type="button">
-              <span data-i18n="categories">Catégories de produits</span>
-            </button>
-            <button class="side-link" data-panel="application" type="button">
-              <span data-i18n="application">Application</span>
-            </button>
-            <button class="side-link" data-panel="responsables" type="button">
-              <span data-i18n="teamNav">Nous</span>
-            </button>
-            <button class="side-link" data-panel="contacts" type="button">
-              <span data-i18n="contacts">Contacts</span>
-            </button>
-          </nav>
-        </aside>
-      </div>
-      <main class="stage" id="stage" aria-label="Présentation de BAZARA">
-        <div class="intro-track" id="intro-track">
-          <p class="slogan home-slogan" id="slogan" data-i18n="heroSlogan" style="color: var(--section-heading);">Par l’Afrique pour l’Afrique</p>
-          <section class="slide intro" data-slide="0" aria-label="BAZARA">
-            <div class="intro-lockup">
-              <h1 class="hero-title">
-                <img class="hero-wordmark" style="filter: url(#bazara-wordmark-orange);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
-                <button class="hero-discover" id="heroDiscover" type="button" aria-label="Découvrir BAZARA"></button>
-              </h1>
-              <p class="hero-tagline" data-i18n="heroTagline" style="color: var(--section-heading);">Le marché unifié de Madagascar</p>
-            </div>
-          </section>
-        </div>
-        <section class="slide info" data-slide="2" aria-label="Site BAZARA">
-          <div class="content-area">
+/* Palette des sections éditoriales et du pied de page. */
+:root {
+--section-cream: #fff0cf;
+--section-ink: #111;
+--section-heading: var(--brand-orange);
+--section-font: Calibri, Carlito, 'Segoe UI', sans-serif;
+}
+.slide.info,
+.bazara-footer,
+:is(.site-header, .side-nav) {
+--page-bg: var(--section-cream);
+--ink: var(--section-ink);
+--orange: var(--section-heading);
+background: var(--page-bg);
+color: var(--section-ink);
+font-family: var(--section-font);
+}
+.slide.info :is(h1, h2, h3, h4, h5, h6, p, dt, dd, li, a, span, strong, small, b, em, button, footer),
+:is(.lang-nav .lang-button, .side-nav .side-link span) {
+color: var(--section-ink);
+font-family: var(--section-font);
+}
+.slide.info :is(h1, h2, h3, h4, h5, h6, dt),
+.bazara-footer__group h2 {
+color: var(--brand-orange);
+}
+#presentation .site-header .lang-nav .lang-button {
+color: var(--section-ink);
+}
+#presentation .site-header .lang-nav .lang-button[aria-pressed='true'] {
+color: var(--brand-orange);
+font-weight: 700;
+}
+.bazara-footer { --footer-ink: var(--section-ink); }
+.logo-toggle:focus-visible,
+.side-link:focus-visible,
+.lang-button:focus-visible {
+outline: 2px solid var(--section-heading);
+outline-offset: 4px;
+}
+.side-nav .side-link:hover span,
+.side-nav .side-link[aria-current='page'] span,
+.bazara-footer a:hover {
+color: var(--section-heading);
+}
+#team .founders-title {
+color: var(--brand-orange);
+font-size: 1.24rem;
+}
+#panel-categories .detail-row > dt {
+position: relative;
+}
+#panel-categories .detail-row > dt > span {
+color: var(--brand-orange);
+font-size: 1.12em;
+}
+#panel-categories .category-icon {
+inset: 50% auto auto -49px;
+transform: translateY(-50%);
+}
+@media (min-width: 621px) {
+#panel-categories .detail-row {
+grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+align-items: center;
+}
+}
+@media (max-width: 620px) {
+#panel-categories .category-icon { left: -41px; }
+}
+#panel-application .launch-list .detail-row dt {
+font-size: 1.24rem;
+}
+#team .associate-title { margin-top: clamp(48px, 7vw, 96px); }
+#team .associate-title > span { display: none; color: inherit; }
+:root:lang(fr) #team .associate-title > [lang="fr"],
+:root:lang(en) #team .associate-title > [lang="en"],
+:root:lang(mg) #team .associate-title > [lang="mg"] { display: inline; }
+</style>
+<link rel="stylesheet" href="sections.css?v=captures-hd-1" />
+</head>
+<body>
+<!-- Teinte commune des quatre illustrations : orange rouge BAZARA.
+La composante bleue conserve les détails blancs et la transparence. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
+<defs>
+<filter id="bazara-detail-tint" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 .019608 0 .980392  0 0 .725490 0 .274510  0 0 .913725 0 .086275  0 0 0 1 0" />
+</filter>
+<filter id="bazara-wordmark-orange" color-interpolation-filters="sRGB">
+<feFlood style="flood-color: var(--brand-orange);" result="orange" />
+<feComposite in="orange" in2="SourceAlpha" operator="in" />
+</filter>
+<filter id="bazara-wordmark-vermilion" color-interpolation-filters="sRGB">
+<feFlood style="flood-color: var(--section-heading);" result="vermilion" />
+<feComposite in="vermilion" in2="SourceAlpha" operator="in" />
+</filter>
+</defs>
+</svg>
+<div class="presentation" data-step="0" id="presentation">
+<header class="site-header">
+<button
+class="logo-toggle"
+id="menuToggle"
+aria-label="Ouvrir ou fermer le menu"
+aria-controls="sidebar"
+aria-expanded="false"
+type="button"
+title="Menu BAZARA"
+>
+<img src="bazara-b.svg?v=2" alt="BAZARA" />
+</button>
+<img class="mobile-header-brand" src="bazara-b.svg?v=2" alt="" width="40" height="40" />
+<div class="header-right">
+<nav class="lang-nav" aria-label="Langues">
+<button
+class="lang-button"
+type="button"
+data-lang="mg"
+lang="mg"
+aria-label="Malagasy"
+aria-pressed="false"
+title="Malagasy"
+>
+MG
+</button>
+<button
+class="lang-button"
+type="button"
+data-lang="en"
+lang="en"
+aria-label="English"
+aria-pressed="false"
+title="English"
+>
+EN
+</button>
+<button
+class="lang-button"
+type="button"
+data-lang="fr"
+lang="fr"
+aria-label="Français"
+aria-pressed="true"
+title="Français"
+>
+FR
+</button>
+</nav>
+<img class="header-africa" src="bazarai-icon.webp" alt="" aria-hidden="true" />
+</div>
+</header>
+<div class="drawer-region" id="drawer" data-expanded="false">
+<aside class="sidebar" id="sidebar" aria-hidden="true" inert>
+<nav class="side-nav" aria-label="Navigation du site">
+<button class="side-link" data-panel="home" aria-current="page" type="button">
+<svg viewBox="696 741 205 208" aria-hidden="true">
+<path
+d="M783 755 L758 758 L745 762 L738 760 L732 770 L723 777 L718 788 L714 803 L717 813 L713 819 L723 829 L732 835 L744 837 L758 833 L768 836 L775 841 L782 841 L780 854 L786 863 L792 877 L787 893 L793 906 L799 923 L804 937 L820 936 L834 927 L839 920 L846 914 L847 902 L860 890 L856 873 L862 859 L874 846 L883 832 L887 820 L881 820 L876 830 L867 825 L863 815 L855 808 L849 793 L842 783 L845 773 L837 770 L823 771 L810 767 L808 774 L794 770 L786 764 Z M882 881 L885 890 L880 906 L875 914 L869 914 L868 904 L873 891 Z"
+fill="currentColor"
+stroke="none"
+/></svg
+><span>BAZARA</span>
+</button>
+<button class="side-link" data-panel="about" type="button">
+<span data-i18n="mission">Notre mission</span>
+</button>
+<button class="side-link" data-panel="details" type="button">
+<span data-i18n="details">Notre solution</span>
+</button>
+<button class="side-link" data-panel="categories" type="button">
+<span data-i18n="categories">Catégories de produits</span>
+</button>
+<button class="side-link" data-panel="application" type="button">
+<span data-i18n="application">Application</span>
+</button>
+<button class="side-link" data-panel="responsables" type="button">
+<span data-i18n="teamNav">Nous</span>
+</button>
+<button class="side-link" data-panel="contacts" type="button">
+<span data-i18n="contacts">Contacts</span>
+</button>
+</nav>
+</aside>
+</div>
+<main class="stage" id="stage" aria-label="Présentation de BAZARA">
+<div class="intro-track" id="intro-track">
+<p class="slogan home-slogan" id="slogan" data-i18n="heroSlogan" style="color: var(--section-heading);">Par l’Afrique pour l’Afrique</p>
+<section class="slide intro" data-slide="0" aria-label="BAZARA">
+<div class="intro-lockup">
+<h1 class="hero-title">
+<img class="hero-wordmark" style="filter: url(#bazara-wordmark-orange);" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" />
+<button class="hero-discover" id="heroDiscover" type="button" aria-label="Découvrir BAZARA"></button>
+</h1>
+<p class="hero-tagline" data-i18n="heroTagline" style="color: var(--section-heading);">Le marché unifié de Madagascar</p>
+</div>
+</section>
+</div>
+<section class="slide info" data-slide="2" aria-label="Site BAZARA">
+<div class="content-area">
 
-            <section class="panel" id="panel-about" aria-labelledby="about-title">
-              <div class="mission-vision">
-                <header class="about-lead mission-section">
-                  <h2 id="about-title" data-i18n="mission">Notre mission</h2>
-                  <p class="panel-copy" data-i18n="missionCopy">Les petits commerçants africains restent souvent à l’écart d’une économie dominée par les grandes entreprises internationales. BAZARA leur offre un marché en ligne qui leur est dédié.</p>
-                  <p class="panel-copy" data-i18n="whatWeDoCopy">Nous facilitons le commerce en ligne entre particuliers et petits commerçants à Madagascar.</p>
-                </header>
-                <section class="vision-section" id="vision" aria-labelledby="vision-title">
-                  <h3 id="vision-title" data-i18n="vision">Notre vision</h3>
-                  <p class="subheading" data-i18n="visionTitle">Commencer à Madagascar, puis relier les marchés africains.</p>
-                  <div class="vision-layout">
-                    <ol class="ambitions">
-                      <li class="ambition">
-                        <div>
-                          <h4 data-i18n="amb1">Commerce local</h4>
-                          <p data-i18n="amb1Copy">Donner de la visibilité aux particuliers et aux petits commerçants déjà actifs sur les réseaux sociaux.</p>
-                        </div>
-                      </li>
-                      <li class="ambition">
-                        <div>
-                          <h4 data-i18n="amb2">Marché unifié</h4>
-                          <p data-i18n="amb2Copy">Réunir l’offre malgache sur une seule plateforme, à l’image de la diversité du commerce local.</p>
-                        </div>
-                      </li>
-                      <li class="ambition">
-                        <div>
-                          <h4 data-i18n="amb3">Expansion africaine</h4>
-                          <p data-i18n="amb3Copy">S’étendre aux pays voisins, puis faciliter les échanges entre les nations africaines.</p>
-                        </div>
-                      </li>
-                    </ol>
-                    <figure class="vision-map">
-                      <svg viewBox="688 735 254 215" role="img" aria-labelledby="map-caption" focusable="false">
-                        <path class="map-africa" d="M783 755 L758 758 L745 762 L738 760 L732 770 L723 777 L718 788 L714 803 L717 813 L713 819 L723 829 L732 835 L744 837 L758 833 L768 836 L775 841 L782 841 L780 854 L786 863 L792 877 L787 893 L793 906 L799 923 L804 937 L820 936 L834 927 L839 920 L846 914 L847 902 L860 890 L856 873 L862 859 L874 846 L883 832 L887 820 L881 820 L876 830 L867 825 L863 815 L855 808 L849 793 L842 783 L845 773 L837 770 L823 771 L810 767 L808 774 L794 770 L786 764 Z" />
-                        <path class="map-route" d="M869 890 Q 856 872 836 884" />
-                        <path class="map-route" d="M873 886 Q 872 852 853 838" />
-                        <path class="map-route" d="M868 902 Q 848 926 820 920" />
-                        <path class="map-route map-route--far" d="M868 884 Q 826 812 752 800" />
-                        <circle class="map-dot" cx="836" cy="884" r="2.4" />
-                        <circle class="map-dot" cx="853" cy="838" r="2.4" />
-                        <circle class="map-dot" cx="820" cy="920" r="2.4" />
-                        <circle class="map-dot" cx="752" cy="800" r="2.4" />
-                        <circle class="map-pulse" cx="876" cy="897" r="13" />
-                        <path class="map-mada" d="M882 881 L885 890 L880 906 L875 914 L869 914 L868 904 L873 891 Z" />
-                        <text class="map-label" x="890" y="901" data-i18n="mapMada">Madagascar</text>
+<section class="panel" id="panel-about" aria-labelledby="about-title">
+<div class="mission-vision">
+<header class="about-lead mission-section">
+<h2 id="about-title" data-i18n="mission">Notre mission</h2>
+<p class="panel-copy" data-i18n="missionCopy">Les petits commerçants africains restent souvent à l’écart d’une économie dominée par les grandes entreprises internationales. BAZARA leur offre un marché en ligne qui leur est dédié.</p>
+<p class="panel-copy" data-i18n="whatWeDoCopy">Nous facilitons le commerce en ligne entre particuliers et petits commerçants à Madagascar.</p>
+<figure class="mission-phone"><div class="phone"><img src="app-marche.svg?v=hd-1" alt="Écran Marché de BAZARA" width="540" height="1170" loading="lazy" decoding="async" /></div></figure>
+</header>
+<section class="vision-section" id="vision" aria-labelledby="vision-title">
+<h3 id="vision-title" data-i18n="vision">Notre vision</h3>
+<p class="subheading" data-i18n="visionTitle">Commencer à Madagascar, puis relier les marchés africains.</p>
+<div class="vision-layout">
+<ol class="ambitions">
+<li class="ambition">
+<div>
+<h4 data-i18n="amb1">Commerce local</h4>
+<p data-i18n="amb1Copy">Donner de la visibilité aux particuliers et aux petits commerçants déjà actifs sur les réseaux sociaux.</p>
+</div>
+</li>
+<li class="ambition">
+<div>
+<h4 data-i18n="amb2">Marché unifié</h4>
+<p data-i18n="amb2Copy">Réunir l’offre malgache sur une seule plateforme, à l’image de la diversité du commerce local.</p>
+</div>
+</li>
+<li class="ambition">
+<div>
+<h4 data-i18n="amb3">Expansion africaine</h4>
+<p data-i18n="amb3Copy">S’étendre aux pays voisins, puis faciliter les échanges entre les nations africaines.</p>
+</div>
+</li>
+</ol>
+<figure class="vision-map">
+<svg viewBox="688 735 254 215" role="img" aria-labelledby="map-caption" focusable="false">
+<path class="map-africa" d="M783 755 L758 758 L745 762 L738 760 L732 770 L723 777 L718 788 L714 803 L717 813 L713 819 L723 829 L732 835 L744 837 L758 833 L768 836 L775 841 L782 841 L780 854 L786 863 L792 877 L787 893 L793 906 L799 923 L804 937 L820 936 L834 927 L839 920 L846 914 L847 902 L860 890 L856 873 L862 859 L874 846 L883 832 L887 820 L881 820 L876 830 L867 825 L863 815 L855 808 L849 793 L842 783 L845 773 L837 770 L823 771 L810 767 L808 774 L794 770 L786 764 Z" />
+<path class="map-route" d="M869 890 Q 856 872 836 884" />
+<path class="map-route" d="M873 886 Q 872 852 853 838" />
+<path class="map-route" d="M868 902 Q 848 926 820 920" />
+<path class="map-route map-route--far" d="M868 884 Q 826 812 752 800" />
+<circle class="map-dot" cx="836" cy="884" r="2.4" />
+<circle class="map-dot" cx="853" cy="838" r="2.4" />
+<circle class="map-dot" cx="820" cy="920" r="2.4" />
+<circle class="map-dot" cx="752" cy="800" r="2.4" />
+<circle class="map-pulse" cx="876" cy="897" r="13" />
+<path class="map-mada" d="M882 881 L885 890 L880 906 L875 914 L869 914 L868 904 L873 891 Z" />
+<text class="map-label" x="890" y="901" data-i18n="mapMada">Madagascar</text>
 
-                      </svg>
-                      <figcaption id="map-caption" data-i18n="mapCaption">De Madagascar vers le reste de l’Afrique</figcaption>
-                    </figure>
-                  </div>
-                </section>
-              </div>
-            </section>
-            <section class="panel" id="panel-details" aria-labelledby="details-title">
-              <h2 id="details-title" data-i18n="details">Notre solution</h2>
-              <p class="panel-copy" data-i18n="solutions">Tout ce qu’il faut pour acheter et vendre, au même endroit.</p>
-              <nav class="feature-tabs" aria-label="Fonctionnalités">
-                <a href="#feat-buy" data-i18n="feat1">Acheter et vendre</a>
-                <a href="#feat-protection" data-i18n="feat2">Protection</a>
-                <a href="#feat-payment" data-i18n="feat3">Paiement</a>
-                <a href="#feat-ai">BAZARAI</a>
-              </nav>
-              <div class="features">
-                <article class="feature" id="feat-buy">
-                  <div class="feature-text">
-                    <img class="feature-icon" src="bazara-application-icon.webp" alt="" width="1263" height="1246" loading="lazy" decoding="async" />
-                    <h3 data-i18n="feat1">Acheter et vendre</h3>
-                    <p data-i18n="feat1Copy">Publiez une annonce en quelques photos, discutez avec le vendeur et proposez votre prix, comme au marché.</p>
-                  </div>
-                </article>
-                <article class="feature feature--reverse" id="feat-protection">
-                  <div class="feature-text">
-                    <img class="feature-icon" src="bazara-security-flower.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
-                    <h3 data-i18n="feat2">Protection</h3>
-                    <p data-i18n="feat2Copy">BAZARA prévoit de protéger votre argent jusqu’à la remise de l’article.</p>
-                    <ol class="steps">
-                      <li><b aria-hidden="true">1</b><div><strong data-i18n="step1">Vous payez</strong><span data-i18n="step1Copy">Le paiement est mis en sécurité.</span></div></li>
-                      <li><b aria-hidden="true">2</b><div><strong data-i18n="step2">Vous recevez l’article</strong><span data-i18n="step2Copy">Vous remettez votre code de transaction au vendeur.</span></div></li>
-                      <li><b aria-hidden="true">3</b><div><strong data-i18n="step3">Le vendeur est payé</strong><span data-i18n="step3Copy">En cas de problème, vous pouvez être remboursé.</span></div></li>
-                    </ol>
-                    <p class="fine-print" data-i18n="stepsNote">Selon les conditions de protection applicables.</p>
-                  </div>
-                </article>
-                <article class="feature" id="feat-payment">
-                  <div class="feature-text">
-                    <img class="feature-icon" src="bazara-payment-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
-                    <h3 data-i18n="feat3">Paiement</h3>
-                    <p data-i18n="feat3Copy">Intégration prévue des moyens de paiement locaux et de la carte bancaire, directement dans l’application.</p>
-                    <ul class="chips">
-                      <li>MVola</li>
-                      <li>Orange Money</li>
-                      <li>Airtel Money</li>
-                      <li data-i18n="card">Carte bancaire</li>
-                    </ul>
-                  </div>
-                </article>
-                <article class="feature feature--reverse feature--ai" id="feat-ai">
-                  <div class="feature-text">
-                    <img class="feature-icon" src="bazarai-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
-                    <h3>BAZARAI</h3>
-                    <p data-i18n="feat4Copy">Prenez un article en photo : BAZARAI retrouve les produits similaires sur BAZARA.</p>
-                    <div class="ai-steps" role="group" aria-label="BAZARAI">
-                      <button class="ai-step" type="button" data-ai-step="0" aria-pressed="true"><span data-i18n="ai1Step">Photo</span></button>
-                      <button class="ai-step" type="button" data-ai-step="1" aria-pressed="false"><span data-i18n="ai2Step">Analyse</span></button>
-                      <button class="ai-step" type="button" data-ai-step="2" aria-pressed="false"><span data-i18n="ai3Step">Résultat</span></button>
-                      <button class="ai-play" type="button" id="aiPlay"><span data-i18n="aiPlay">Essayer BAZARAI</span></button>
-                    </div>
-                    <p class="ai-caption" id="aiCaption" aria-live="polite" data-i18n="ai1Caption">Prenez une photo ou choisissez-la dans votre galerie.</p>
-                  </div>
-                </article>
-              </div>
-            </section>
-            <section class="panel" id="panel-categories" aria-labelledby="categories-title">
-              <h2 id="categories-title" data-i18n="categories">Catégories de produits</h2>
-              <p class="panel-copy" data-i18n="categoriesIntro">Ce que vous trouverez sur BAZARA.</p>
-              <ul class="category-grid">
-                <li><div class="category-card" data-category="mode"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 3 2 6l2 5 3-1.5V21h10V9.5l3 1.5 2-5-5-3a5 5 0 0 1-10 0Z"/></svg></span><span class="category-text"><strong data-i18n="cat1">Mode</strong><span class="category-copy" data-i18n="cat1Copy">Vêtements, chaussures, accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
-                <li><div class="category-card" data-category="beaute"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 2.5 14.6 9.4 21.5 12 14.6 14.6 12 21.5 9.4 14.6 2.5 12 9.4 9.4 12 2.5Z"/></svg></span><span class="category-text"><strong data-i18n="cat2">Beauté</strong><span class="category-copy" data-i18n="cat2Copy">Cosmétiques et soins</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
-                <li><div class="category-card" data-category="enfants"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14.5a4.5 4.5 0 0 0 8 0M9 9.5h.01M15 9.5h.01"/></svg></span><span class="category-text"><strong data-i18n="cat3">Enfants</strong><span class="category-copy" data-i18n="cat3Copy">Vêtements et articles pour bébé</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
-                <li><div class="category-card" data-category="sport"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></span><span class="category-text"><strong data-i18n="cat4">Sport</strong><span class="category-copy" data-i18n="cat4Copy">Équipements et accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
-                <li><div class="category-card" data-category="tech"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M1 21h22"/></svg></span><span class="category-text"><strong data-i18n="cat5">Tech</strong><span class="category-copy" data-i18n="cat5Copy">Téléphones, ordinateurs, accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
-              </ul>
-            </section>
-            <section class="panel" id="panel-application" aria-labelledby="application-title">
-              <h2 id="application-title" data-i18n="application">Application</h2>
-              <p class="panel-copy" data-i18n="appIntro">Un aperçu de BAZARA, écran par écran.</p>
-              <div class="app-actions">
-                <div class="demo-card"><a class="demo-button" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="demo">Découvrir la démo</span><span aria-hidden="true">→</span></a></div>
-              </div>
-              <div class="screens">
-                <div class="screens-track" id="screensTrack" tabindex="0" role="region" aria-label="Captures de l’application">
-                  <figure class="screen"><div class="phone"><img src="app-marche.svg" alt="Écran Marché" width="360" height="780" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMarket">Marché</figcaption></figure>
-                  <figure class="screen"><div class="phone"><img src="app-suivi.svg" alt="Écran Suivi" width="360" height="780" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrFollow">Suivi</figcaption></figure>
-                  <figure class="screen"><div class="phone"><img src="app-vendre.svg" alt="Écran Vendre" width="360" height="780" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrSell">Vendre</figcaption></figure>
-                  <figure class="screen"><div class="phone"><img src="app-messages.svg" alt="Écran Messages" width="360" height="780" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMessages">Messages</figcaption></figure>
-                  <figure class="screen"><div class="phone"><img src="app-bazarai.svg" alt="Écran BAZARAI" width="360" height="780" loading="lazy" decoding="async" /></div><figcaption>BAZARAI</figcaption></figure>
-                </div>
-                <div class="screens-nav">
-                  <button type="button" id="screensPrev" aria-label="Écran précédent">←</button>
-                  <button type="button" id="screensNext" aria-label="Écran suivant">→</button>
-                </div>
-              </div>
-            </section>
-            <section class="panel team-section" id="team" aria-labelledby="team-title">
-              <h2 id="team-title" data-i18n="about">Nous</h2>
-              <p class="panel-copy" data-i18n="identity">BAZARA est une initiative africaine née à Madagascar, portée par une équipe qui croit au potentiel économique du continent.</p>
-              <div class="team-group">
-                <p class="team-label team-label--founders" data-i18n="founders">Les cofondateurs</p>
-                <div class="team-grid">
-                  <article class="member">
-                    <div class="member-photo portrait portrait-kenny"><img src="kenny-profile.webp?v=white-20261203" style="object-position:50% 2%" alt="Tiana Kenny Randriambololotsoa" loading="lazy" decoding="async" /></div>
-                    <div class="member-body">
-                      <h4>Tiana Kenny Randriambololotsoa</h4>
-                      <p class="member-role" data-i18n="ceo">Cofondateur · CEO (Chief Executive Officer)</p>
-                      <p class="member-bio" data-i18n="ceoBio">Responsable de la vision stratégique et du développement global de BAZARA. Il pilote la stratégie de l’entreprise, son positionnement et sa croissance.</p>
-                      <p class="member-school">Université Paris 1 Panthéon-Sorbonne</p>
-                      <a class="member-linkedin" href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Tiana Kenny Randriambololotsoa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
-                    </div>
-                  </article>
-                  <article class="member">
-                    <div class="member-photo portrait portrait-michael"><img src="michael-profile.webp?v=white-20261203" style="object-fit:contain;object-position:center;transform:scale(1.28) translateY(8%)" alt="Michael Lukas Avital" loading="lazy" decoding="async" /></div>
-                    <div class="member-body">
-                      <h4>Michael Lukas Avital</h4>
-                      <p class="member-role" data-i18n="architect">Cofondateur · Chief Architect</p>
-                      <p class="member-bio" data-i18n="architectBio">Responsable de l’architecture technique et de la conception de l’écosystème numérique de BAZARA. Il supervise les choix technologiques et la structuration de la plateforme.</p>
-                      <p class="member-school">Université Paris 1 Panthéon-Sorbonne</p>
-                      <a class="member-linkedin" href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Michael Lukas Avital"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
-                    </div>
-                  </article>
-                </div>
-              </div>
-              <div class="team-group team-group--associate">
-                <p class="team-label team-label--associate" data-i18n="associateTitle">Associé stratégique</p>
-                <article class="member member--associate">
-                  <div class="member-photo portrait portrait-kais"><img src="kais-profile.webp" style="transform:translateY(9%) rotate(-9deg) scale(.94)" alt="Kais Bentaybi" loading="lazy" decoding="async" /></div>
-                  <div class="member-body">
-                    <h4>Kais Bentaybi</h4>
-                    <p class="member-role" data-i18n="associate">CBO (Chief Business Officer)</p>
-                    <p class="member-bio" data-i18n="cboBio">Responsable du développement commercial, des partenariats stratégiques et de la croissance de l’écosystème commercial de BAZARA.</p>
-                    <p class="member-school">ESSEC Business School</p>
-                    <a class="member-linkedin" href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Kais Bentaybi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
-                  </div>
-                </article>
-              </div>
-            </section>
-            <section class="panel" id="panel-contacts" aria-labelledby="contact-title">
-              <h2 id="contact-title" data-i18n="contacts">Contacts</h2>
-              <div class="contact-links">
-                <div class="contact-group">
-                  <h3 class="contact-group-title" data-i18n="contactEmailLabel">E-mail de BAZARA</h3>
-                  <a class="contact-email" href="mailto:bazar.a.contact@gmail.com">bazar.a.contact@gmail.com</a>
-                </div>
-                <div class="contact-group">
-                  <h3 class="contact-group-title" data-i18n="contactTeamLabel">Notre équipe sur LinkedIn</h3>
-                  <a href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer">Tiana Kenny Randriambololotsoa · LinkedIn</a>
-                  <a href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer">Michael Lukas Avital · LinkedIn</a>
-                  <a href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer">Kais Bentaybi · LinkedIn</a>
-                </div>
-              </div>
-            </section>
-          </div>
-        </section>
-      </main>
-      <footer class="bazara-footer">
-        <nav class="bazara-footer__links">
-          <div class="bazara-footer__group">
-            <h2>BAZARA</h2>
-            <a href="#panel-about" data-i18n="mission">Notre mission</a>
-            <a href="#panel-details" data-i18n="details">Notre solution</a>
-            <a href="#panel-categories" data-i18n="categories">Catégories de produits</a>
-          </div>
-          <div class="bazara-footer__group">
-            <h2 data-i18n="application">Application</h2>
-            <a href="#panel-application" data-i18n="app">Version de démonstration</a>
-            <a href="#team" data-i18n="teamNav">Nous</a>
-          </div>
-          <div class="bazara-footer__group">
-            <h2 data-i18n="contacts">Contacts</h2>
-            <a class="bazara-footer__email" href="mailto:bazar.a.contact@gmail.com">bazar.a.contact@gmail.com</a>
-            <a href="#panel-contacts" data-i18n="contactTeamLabel">Notre équipe sur LinkedIn</a>
-          </div>
-        </nav>
-        <div class="bazara-footer__signature">
-          <a class="bazara-footer__brand" draggable="false" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer">
-            <img draggable="false" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" loading="lazy" decoding="async" />
-          </a>
-          <div class="bazara-footer__bottom">
-            <span>© 2026, BAZARA</span>
-            <span class="bazara-footer__slogan" data-i18n="slogan">Par l’Afrique, pour l’Afrique</span>
-          </div>
-        </div>
-      </footer>
-      <div class="sr-only" aria-live="polite" id="status"></div>
-    </div>
-    <script src="script.js?v=sans-capture-ai-1"></script>
-  </body>
+</svg>
+<figcaption id="map-caption" data-i18n="mapCaption">De Madagascar vers le reste de l’Afrique</figcaption>
+</figure>
+</div>
+</section>
+</div>
+</section>
+<section class="panel" id="panel-details" aria-labelledby="details-title">
+<h2 id="details-title" data-i18n="details">Notre solution</h2>
+<p class="panel-copy" data-i18n="solutions">Tout ce qu’il faut pour acheter et vendre, au même endroit.</p>
+<nav class="feature-tabs" aria-label="Fonctionnalités">
+<a href="#feat-buy" data-i18n="feat1">Acheter et vendre</a>
+<a href="#feat-protection" data-i18n="feat2">Protection</a>
+<a href="#feat-payment" data-i18n="feat3">Paiement</a>
+<a href="#feat-ai">BAZARAI</a>
+</nav>
+<div class="features">
+<article class="feature" id="feat-buy">
+<div class="feature-text">
+<img class="feature-icon" src="bazara-application-icon.webp" alt="" width="1263" height="1246" loading="lazy" decoding="async" />
+<h3 data-i18n="feat1">Acheter et vendre</h3>
+<p data-i18n="feat1Copy">Publiez une annonce en quelques photos, discutez avec le vendeur et proposez votre prix, comme au marché.</p>
+</div>
+<div class="feature-media"><div class="phone"><img src="app-annonce.svg?v=hd-1" alt="Écran d’une annonce BAZARA" width="540" height="1170" loading="lazy" decoding="async" /></div></div>
+</article>
+<article class="feature feature--reverse" id="feat-protection">
+<div class="feature-text">
+<img class="feature-icon" src="bazara-security-flower.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
+<h3 data-i18n="feat2">Protection</h3>
+<p data-i18n="feat2Copy">BAZARA prévoit de protéger votre argent jusqu’à la remise de l’article.</p>
+<ol class="steps">
+<li><b aria-hidden="true">1</b><div><strong data-i18n="step1">Vous payez</strong><span data-i18n="step1Copy">Le paiement est mis en sécurité.</span></div></li>
+<li><b aria-hidden="true">2</b><div><strong data-i18n="step2">Vous recevez l’article</strong><span data-i18n="step2Copy">Vous remettez votre code de transaction au vendeur.</span></div></li>
+<li><b aria-hidden="true">3</b><div><strong data-i18n="step3">Le vendeur est payé</strong><span data-i18n="step3Copy">En cas de problème, vous pouvez être remboursé.</span></div></li>
+</ol>
+<p class="fine-print" data-i18n="stepsNote">Selon les conditions de protection applicables.</p>
+</div>
+</article>
+<article class="feature" id="feat-payment">
+<div class="feature-text">
+<img class="feature-icon" src="bazara-payment-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
+<h3 data-i18n="feat3">Paiement</h3>
+<p data-i18n="feat3Copy">Intégration prévue des moyens de paiement locaux et de la carte bancaire, directement dans l’application.</p>
+<ul class="chips">
+<li>MVola</li>
+<li>Orange Money</li>
+<li>Airtel Money</li>
+<li data-i18n="card">Carte bancaire</li>
+</ul>
+</div>
+</article>
+<article class="feature feature--reverse feature--ai" id="feat-ai">
+<div class="feature-text">
+<img class="feature-icon" src="bazarai-icon.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" />
+<h3>BAZARAI</h3>
+<p data-i18n="feat4Copy">Prenez un article en photo : BAZARAI retrouve les produits similaires sur BAZARA.</p>
+<div class="ai-steps" role="group" aria-label="BAZARAI">
+<button class="ai-step" type="button" data-ai-step="0" aria-pressed="true"><span data-i18n="ai1Step">Photo</span></button>
+<button class="ai-step" type="button" data-ai-step="1" aria-pressed="false"><span data-i18n="ai2Step">Analyse</span></button>
+<button class="ai-step" type="button" data-ai-step="2" aria-pressed="false"><span data-i18n="ai3Step">Résultat</span></button>
+<button class="ai-play" type="button" id="aiPlay"><span data-i18n="aiPlay">Essayer BAZARAI</span></button>
+</div>
+<p class="ai-caption" id="aiCaption" aria-live="polite" data-i18n="ai1Caption">Prenez une photo ou choisissez-la dans votre galerie.</p>
+</div>
+<div class="feature-media"><div class="phone"><img src="app-bazarai.svg?v=hd-1" alt="Résultats de recherche BAZARAI" width="540" height="1170" loading="lazy" decoding="async" /></div></div>
+</article>
+</div>
+</section>
+<section class="panel" id="panel-categories" aria-labelledby="categories-title">
+<h2 id="categories-title" data-i18n="categories">Catégories de produits</h2>
+<p class="panel-copy" data-i18n="categoriesIntro">Ce que vous trouverez sur BAZARA.</p>
+<ul class="category-grid">
+<li><div class="category-card" data-category="mode"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 3 2 6l2 5 3-1.5V21h10V9.5l3 1.5 2-5-5-3a5 5 0 0 1-10 0Z"/></svg></span><span class="category-text"><strong data-i18n="cat1">Mode</strong><span class="category-copy" data-i18n="cat1Copy">Vêtements, chaussures, accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
+<li><div class="category-card" data-category="beaute"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 2.5 14.6 9.4 21.5 12 14.6 14.6 12 21.5 9.4 14.6 2.5 12 9.4 9.4 12 2.5Z"/></svg></span><span class="category-text"><strong data-i18n="cat2">Beauté</strong><span class="category-copy" data-i18n="cat2Copy">Cosmétiques et soins</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
+<li><div class="category-card" data-category="enfants"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14.5a4.5 4.5 0 0 0 8 0M9 9.5h.01M15 9.5h.01"/></svg></span><span class="category-text"><strong data-i18n="cat3">Enfants</strong><span class="category-copy" data-i18n="cat3Copy">Vêtements et articles pour bébé</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
+<li><div class="category-card" data-category="sport"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></span><span class="category-text"><strong data-i18n="cat4">Sport</strong><span class="category-copy" data-i18n="cat4Copy">Équipements et accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
+<li><div class="category-card" data-category="tech"><span class="category-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M1 21h22"/></svg></span><span class="category-text"><strong data-i18n="cat5">Tech</strong><span class="category-copy" data-i18n="cat5Copy">Téléphones, ordinateurs, accessoires</span></span><span class="category-arrow" aria-hidden="true">→</span></div></li>
+</ul>
+</section>
+<section class="panel" id="panel-application" aria-labelledby="application-title">
+<h2 id="application-title" data-i18n="application">Application</h2>
+<p class="panel-copy" data-i18n="appIntro">Un aperçu de BAZARA, écran par écran.</p>
+<div class="app-actions">
+<div class="demo-card"><a class="demo-button" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="demo">Découvrir la démo</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="screens">
+<div class="screens-track" id="screensTrack" tabindex="0" role="region" aria-label="Captures de l’application">
+<figure class="screen"><div class="phone"><img src="app-suivi.svg?v=hd-1" alt="Écran Suivi" width="540" height="1170" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrFollow">Suivi</figcaption></figure>
+<figure class="screen"><div class="phone"><img src="app-vendre.svg?v=hd-1" alt="Écran Vendre" width="540" height="1170" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrSell">Vendre</figcaption></figure>
+<figure class="screen"><div class="phone"><img src="app-messages.svg?v=hd-1" alt="Écran Messages" width="540" height="1170" loading="lazy" decoding="async" /></div><figcaption data-i18n="scrMessages">Messages</figcaption></figure>
+<figure class="screen"><div class="phone"><img src="app-profil.svg?v=hd-1" alt="Écran Profil" width="540" height="1170" loading="lazy" decoding="async" /></div><figcaption>Profil</figcaption></figure>
+</div>
+<div class="screens-nav">
+<button type="button" id="screensPrev" aria-label="Écran précédent">←</button>
+<button type="button" id="screensNext" aria-label="Écran suivant">→</button>
+</div>
+</div>
+</section>
+<section class="panel team-section" id="team" aria-labelledby="team-title">
+<h2 id="team-title" data-i18n="about">Nous</h2>
+<p class="panel-copy" data-i18n="identity">BAZARA est une initiative africaine née à Madagascar, portée par une équipe qui croit au potentiel économique du continent.</p>
+<div class="team-group">
+<p class="team-label team-label--founders" data-i18n="founders">Les cofondateurs</p>
+<div class="team-grid">
+<article class="member">
+<div class="member-photo portrait portrait-kenny"><img src="kenny-profile.webp?v=white-20261203" style="object-position:50% 2%" alt="Tiana Kenny Randriambololotsoa" loading="lazy" decoding="async" /></div>
+<div class="member-body">
+<h4>Tiana Kenny Randriambololotsoa</h4>
+<p class="member-role" data-i18n="ceo">Cofondateur · CEO (Chief Executive Officer)</p>
+<p class="member-bio" data-i18n="ceoBio">Responsable de la vision stratégique et du développement global de BAZARA. Il pilote la stratégie de l’entreprise, son positionnement et sa croissance.</p>
+<p class="member-school">Université Paris 1 Panthéon-Sorbonne</p>
+<a class="member-linkedin" href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Tiana Kenny Randriambololotsoa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.550h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
+</div>
+</article>
+<article class="member">
+<div class="member-photo portrait portrait-michael"><img src="michael-profile.webp?v=white-20261203" style="object-fit:contain;object-position:center;transform:scale(1.28) translateY(8%)" alt="Michael Lukas Avital" loading="lazy" decoding="async" /></div>
+<div class="member-body">
+<h4>Michael Lukas Avital</h4>
+<p class="member-role" data-i18n="architect">Cofondateur · Chief Architect</p>
+<p class="member-bio" data-i18n="architectBio">Responsable de l’architecture technique et de la conception de l’écosystème numérique de BAZARA. Il supervise les choix technologiques et la structuration de la plateforme.</p>
+<p class="member-school">Université Paris 1 Panthéon-Sorbonne</p>
+<a class="member-linkedin" href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Michael Lukas Avital"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
+</div>
+</article>
+</div>
+</div>
+<div class="team-group team-group--associate">
+<p class="team-label team-label--associate" data-i18n="associateTitle">Associé stratégique</p>
+<article class="member member--associate">
+<div class="member-photo portrait portrait-kais"><img src="kais-profile.webp" style="transform:translateY(9%) rotate(-9deg) scale(.94)" alt="Kais Bentaybi" loading="lazy" decoding="async" /></div>
+<div class="member-body">
+<h4>Kais Bentaybi</h4>
+<p class="member-role" data-i18n="associate">CBO (Chief Business Officer)</p>
+<p class="member-bio" data-i18n="cboBio">Responsable du développement commercial, des partenariats stratégiques et de la croissance de l’écosystème commercial de BAZARA.</p>
+<p class="member-school">ESSEC Business School</p>
+<a class="member-linkedin" href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn · Kais Bentaybi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.55h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9.75Z"/></svg><span>LinkedIn</span></a>
+</div>
+</article>
+</div>
+</section>
+<section class="panel" id="panel-contacts" aria-labelledby="contact-title">
+<h2 id="contact-title" data-i18n="contacts">Contacts</h2>
+<div class="contact-links">
+<div class="contact-group">
+<h3 class="contact-group-title" data-i18n="contactEmailLabel">E-mail de BAZARA</h3>
+<a class="contact-email" href="mailto:bazar.a.contact@gmail.com">bazar.a.contact@gmail.com</a>
+</div>
+<div class="contact-group">
+<h3 class="contact-group-title" data-i18n="contactTeamLabel">Notre équipe sur LinkedIn</h3>
+<a href="https://www.linkedin.com/in/kenny-randriambololotsoa-92553426a" target="_blank" rel="noopener noreferrer">Tiana Kenny Randriambololotsoa · LinkedIn</a>
+<a href="https://www.linkedin.com/in/michael-lukas-avital-108350256" target="_blank" rel="noopener noreferrer">Michael Lukas Avital · LinkedIn</a>
+<a href="https://www.linkedin.com/in/ka%C3%AFs-bentaybi-647a04425" target="_blank" rel="noopener noreferrer">Kais Bentaybi · LinkedIn</a>
+</div>
+</div>
+</section>
+</div>
+</section>
+</main>
+<footer class="bazara-footer">
+<nav class="bazara-footer__links">
+<div class="bazara-footer__group">
+<h2>BAZARA</h2>
+<a href="#panel-about" data-i18n="mission">Notre mission</a>
+<a href="#panel-details" data-i18n="details">Notre solution</a>
+<a href="#panel-categories" data-i18n="categories">Catégories de produits</a>
+</div>
+<div class="bazara-footer__group">
+<h2 data-i18n="application">Application</h2>
+<a href="#panel-application" data-i18n="app">Version de démonstration</a>
+<a href="#team" data-i18n="teamNav">Nous</a>
+</div>
+<div class="bazara-footer__group">
+<h2 data-i18n="contacts">Contacts</h2>
+<a class="bazara-footer__email" href="mailto:bazar.a.contact@gmail.com">bazar.a.contact@gmail.com</a>
+<a href="#panel-contacts" data-i18n="contactTeamLabel">Notre équipe sur LinkedIn</a>
+</div>
+</nav>
+<div class="bazara-footer__signature">
+<a class="bazara-footer__brand" draggable="false" href="https://bazara-staging.onrender.com/" target="_blank" rel="noopener noreferrer">
+<img draggable="false" src="bazara-wordmark.svg?v=orange-vif-2" alt="BAZARA" width="863" height="277" loading="lazy" decoding="async" />
+</a>
+<div class="bazara-footer__bottom">
+<span>© 2026, BAZARA</span>
+<span class="bazara-footer__slogan" data-i18n="slogan">Par l’Afrique, pour l’Afrique</span>
+</div>
+</div>
+</footer>
+<div class="sr-only" aria-live="polite" id="status"></div>
+</div>
+<script src="script.js?v=sans-capture-ai-1"></script>
+</body>
 </html>

@@ -231,3 +231,23 @@
   .contact-links a, .bazara-footer__group a { overflow-wrap: anywhere; max-width: 100%; }
   .bazara-footer { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
 }
+
+/* Captures haute définition réparties dans le site, chacune une seule fois. */
+.phone { max-width: 270px; border-radius: 30px; box-shadow: 0 22px 48px rgba(120, 45, 0, 0.16); }
+#panel-about .mission-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 270px); column-gap: clamp(32px, 6vw, 96px); align-items: center; }
+#panel-about .mission-section > * { grid-column: 1; }
+#panel-about .mission-phone { grid-column: 2; grid-row: 1 / span 3; justify-self: center; width: 100%; margin: 0; }
+@media (min-width: 761px) {
+  #panel-details .feature { grid-template-columns: minmax(0, 1fr) minmax(200px, 270px); }
+  #panel-details .feature--reverse { grid-template-columns: minmax(200px, 270px) minmax(0, 1fr); }
+}
+#panel-details .feature-media .phone { width: 100%; }
+#panel-application .screen { flex: 0 0 calc((100% - 3 * clamp(16px, 2.4vw, 32px)) / 4); max-width: 270px; }
+#panel-application .screen .phone { max-width: 270px; }
+@media (max-width: 900px) {
+  #panel-application .screen { flex-basis: calc((100% - clamp(16px, 2.4vw, 32px)) / 2); }
+}
+@media (max-width: 760px) {
+  #panel-about .mission-section { grid-template-columns: minmax(0, 1fr); }
+  #panel-about .mission-phone { grid-column: 1; grid-row: auto; max-width: 230px; margin-top: 30px; }
+}

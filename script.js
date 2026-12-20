@@ -38,7 +38,7 @@ const translations = {
     "cat5": "Tech",
     "cat5Copy": "Téléphones, ordinateurs, accessoires",
     "app": "Version de démonstration",
-    "demo": "Découvrir la version de démonstration",
+    "demo": "Découvrir la démo",
     "contactEmailLabel": "E-mail de BAZARA",
     "contactTeamLabel": "Notre équipe sur LinkedIn",
     "menu": "Ouvrir ou fermer le menu",
@@ -129,7 +129,7 @@ const translations = {
     "cat5": "Tech",
     "cat5Copy": "Phones, computers, accessories",
     "app": "Demo version",
-    "demo": "Explore the demonstration version",
+    "demo": "Explore the demo",
     "contactEmailLabel": "BAZARA email",
     "contactTeamLabel": "Our team on LinkedIn",
     "menu": "Open or close the menu",
@@ -507,8 +507,8 @@ launchForm.addEventListener('submit', (e) => {
     return;
   }
   launchEmail.removeAttribute('aria-invalid');
-  launchNote.dataset.i18n = 'notifyNote';
-  launchNote.textContent = tr('notifyNote');
+  delete launchNote.dataset.i18n;
+  launchNote.textContent = '';
   window.location.href =
     'mailto:bazar.a.contact@gmail.com?subject=' +
     encodeURIComponent(tr('notifySubject')) +

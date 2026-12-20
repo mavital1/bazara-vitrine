@@ -125,7 +125,7 @@
 #panel-application .screens-nav button { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--card-line); border-radius: 50%; background: var(--card-bg); color: var(--brand-orange); font-size: 1.3rem; transition: background 0.2s, color 0.2s, opacity 0.2s; }
 #panel-application .screens-nav button:hover:not(:disabled) { background: var(--brand-orange); color: #fff; }
 #panel-application .screens-nav button:disabled { opacity: 0.35; cursor: default; }
-#panel-application .app-actions { display: flex; justify-content: flex-start; margin-top: clamp(36px, 5vw, 64px); }
+#panel-application .app-actions { display: flex; justify-content: center; text-align: center; margin: clamp(28px, 4vw, 48px) 0 clamp(4px, 1vw, 12px); } #panel-application .app-actions .demo-card { justify-content: center; }
 #panel-application .demo-button { display: inline-flex; align-items: center; gap: 0.4em; padding: 0; border-radius: 0; background: none; box-shadow: none; color: var(--brand-orange); font-size: clamp(2.1rem, 4.6vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; text-decoration: none; }
 #panel-application .demo-button span { color: var(--brand-orange); } #panel-application .demo-button span[aria-hidden='true'] { display: inline-grid; place-items: center; width: 1.2em; height: 1.2em; border-radius: 50%; background: var(--brand-orange); color: #fff; font-size: 0.62em; font-weight: 700; transition: transform 0.25s ease; }
 #panel-application .demo-button:hover span:first-child { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; } #panel-application .demo-button:hover span[aria-hidden='true'] { transform: translateX(8px); }
